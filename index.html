@@ -1,0 +1,3424 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="images/trsyat-logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مناقصات رابط النمو</title>
+    <meta
+      name="description"
+      content=" شركة رائدة متخصصة في تطوير حلول المناقصات المتكاملة"
+    />
+
+    <!-- Bootstrap 5 RTL CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="dashboard">
+    <div
+      class="modal fade"
+      id="filterModal"
+      tabindex="-1"
+      aria-labelledby="centeredModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="centeredModalLabel">
+              Centered Modal
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            This modal is vertically centered using
+            <code>.modal-dialog-centered</code>.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn-secondary" data-bs-dismiss="modal">
+              Close
+            </button>
+            <button type="button" class="btn-primary">Save changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Top Navigation Bar -->
+    <nav class="navbar navbar-dark top-navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html"
+          ><img src="images/trsyat-white-logo.svg" alt="Trsyat"
+        /></a>
+        <span class="seperator d-none d-lg-inline-block"></span>
+        <!-- Hamburger toggle -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarContent"
+          aria-controls="navbarContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <!-- Collapsible Menu -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <div class="navbar-nav d-flex flex-lg-row flex-column w-100">
+            <div class="search-box position-relative flex-grow-1">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="البحث في الداشبورد"
+                name="Search"
+              />
+              <span class="search-icon position-absolute">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="21"
+                  height="20"
+                  viewBox="0 0 21 20"
+                  fill="none"
+                >
+                  <path
+                    d="M10.0273 17.5001C14.3995 17.5001 17.9439 13.9557 17.9439 9.58341C17.9439 5.21116 14.3995 1.66675 10.0273 1.66675C5.65501 1.66675 2.1106 5.21116 2.1106 9.58341C2.1106 13.9557 5.65501 17.5001 10.0273 17.5001Z"
+                    stroke="#C9C9C9"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    opacity="0.4"
+                    d="M18.7773 18.3334L17.1106 16.6667"
+                    stroke="#C9C9C9"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+            </div>
+            <button class="nav-link">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M9.99992 15.4166C12.9915 15.4166 15.4166 12.9915 15.4166 9.99992C15.4166 7.00838 12.9915 4.58325 9.99992 4.58325C7.00838 4.58325 4.58325 7.00838 4.58325 9.99992C4.58325 12.9915 7.00838 15.4166 9.99992 15.4166Z"
+                  fill="#C9C9C9"
+                  stroke="#C9C9C9"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  opacity="0.4"
+                  d="M15.9501 15.9501L15.8417 15.8417M15.8417 4.15841L15.9501 4.05008L15.8417 4.15841ZM4.05008 15.9501L4.15841 15.8417L4.05008 15.9501ZM10.0001 1.73341V1.66675V1.73341ZM10.0001 18.3334V18.2667V18.3334ZM1.73341 10.0001H1.66675H1.73341ZM18.3334 10.0001H18.2667H18.3334ZM4.15841 4.15841L4.05008 4.05008L4.15841 4.15841Z"
+                  stroke="#C9C9C9"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>الوضع النهاري</span>
+            </button>
+            <button class="nav-link">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g opacity="0.4">
+                  <path d="M14.1582 7.4668H5.84155H14.1582Z" fill="#C9C9C9" />
+                  <path
+                    d="M14.1582 7.4668H5.84155"
+                    stroke="#C9C9C9"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M10 6.06665V7.46664"
+                    stroke="#C9C9C9"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M12.0833 7.44995C12.0833 11.0333 9.28325 13.9333 5.83325 13.9333"
+                    stroke="#C9C9C9"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M14.1669 13.9333C12.6669 13.9333 11.3336 13.1333 10.3752 11.875"
+                    stroke="#C9C9C9"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </g>
+                <path
+                  d="M10.0001 18.3334C14.6025 18.3334 18.3334 14.6025 18.3334 10.0001C18.3334 5.39771 14.6025 1.66675 10.0001 1.66675C5.39771 1.66675 1.66675 5.39771 1.66675 10.0001C1.66675 14.6025 5.39771 18.3334 10.0001 18.3334Z"
+                  stroke="#C9C9C9"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>اللغه العربيه</span>
+            </button>
+
+            <a href="notification.html" class="nav-link position-relative">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10.0167 2.42505C7.25841 2.42505 5.01674 4.66672 5.01674 7.42505V9.83338C5.01674 10.3417 4.80007 11.1167 4.54174 11.55L3.58341 13.1417C2.99174 14.125 3.40007 15.2167 4.48341 15.5834C8.07507 16.7834 11.9501 16.7834 15.5417 15.5834C16.5501 15.25 16.9917 14.0584 16.4417 13.1417L15.4834 11.55C15.2334 11.1167 15.0167 10.3417 15.0167 9.83338V7.42505C15.0167 4.67505 12.7667 2.42505 10.0167 2.42505Z"
+                  fill="#C9C9C9"
+                  stroke="#C9C9C9"
+                  stroke-width="1.5"
+                  stroke-miterlimit="10"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M11.5584 2.6667C11.3001 2.5917 11.0334 2.53337 10.7584 2.50003C9.95843 2.40003 9.19176 2.45837 8.4751 2.6667C8.71676 2.05003 9.31676 1.6167 10.0168 1.6167C10.7168 1.6167 11.3168 2.05003 11.5584 2.6667Z"
+                  stroke="#C9C9C9"
+                  stroke-width="1.5"
+                  stroke-miterlimit="10"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  opacity="0.4"
+                  d="M12.5166 15.8833C12.5166 17.2583 11.3916 18.3833 10.0166 18.3833C9.33327 18.3833 8.69993 18.1 8.24993 17.65C7.79993 17.2 7.5166 16.5666 7.5166 15.8833"
+                  stroke="#C9C9C9"
+                  stroke-width="1.5"
+                  stroke-miterlimit="10"
+                />
+              </svg>
+              الاشعارات
+            </a>
+
+            <a href="settings.html" class="nav-link">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                fill="none"
+              >
+                <path
+                  opacity="0.34"
+                  d="M10 12.5C11.3807 12.5 12.5 11.3807 12.5 10C12.5 8.61929 11.3807 7.5 10 7.5C8.61929 7.5 7.5 8.61929 7.5 10C7.5 11.3807 8.61929 12.5 10 12.5Z"
+                  fill="#C9C9C9"
+                  stroke="#C9C9C9"
+                  stroke-width="1.5"
+                  stroke-miterlimit="10"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M1.66675 10.7334V9.2667C1.66675 8.40003 2.37508 7.68336 3.25008 7.68336C4.75841 7.68336 5.37508 6.6167 4.61675 5.30836C4.18341 4.55836 4.44175 3.58336 5.20008 3.15003L6.64175 2.32503C7.30008 1.93336 8.15008 2.1667 8.54175 2.82503L8.63341 2.98336C9.38341 4.2917 10.6167 4.2917 11.3751 2.98336L11.4667 2.82503C11.8584 2.1667 12.7084 1.93336 13.3667 2.32503L14.8084 3.15003C15.5667 3.58336 15.8251 4.55836 15.3917 5.30836C14.6334 6.6167 15.2501 7.68336 16.7584 7.68336C17.6251 7.68336 18.3417 8.3917 18.3417 9.2667V10.7334C18.3417 11.6 17.6334 12.3167 16.7584 12.3167C15.2501 12.3167 14.6334 13.3834 15.3917 14.6917C15.8251 15.45 15.5667 16.4167 14.8084 16.85L13.3667 17.675C12.7084 18.0667 11.8584 17.8334 11.4667 17.175L11.3751 17.0167C10.6251 15.7084 9.39175 15.7084 8.63341 17.0167L8.54175 17.175C8.15008 17.8334 7.30008 18.0667 6.64175 17.675L5.20008 16.85C4.44175 16.4167 4.18341 15.4417 4.61675 14.6917C5.37508 13.3834 4.75841 12.3167 3.25008 12.3167C2.37508 12.3167 1.66675 11.6 1.66675 10.7334Z"
+                  stroke="#C9C9C9"
+                  stroke-width="1.5"
+                  stroke-miterlimit="10"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>الاعدادات</span>
+            </a>
+            <span class="seperator d-none d-lg-inline-block"></span>
+
+            <div class="dropdown">
+              <button
+                class="dropdown-toggle nav-link"
+                type="button"
+                id="dropdownMenuButtonheader"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                <img
+                  src="images/header-profile-user.png"
+                  class="user-avatar rounded-circle"
+                  alt="Header Avatar"
+                />
+                <span class="text-white">Rafat salah</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="9"
+                  viewBox="0 0 16 9"
+                  fill="none"
+                >
+                  <path
+                    d="M14.6 1.45825L9.16669 6.89159C8.52502 7.53325 7.47503 7.53325 6.83336 6.89159L1.40002 1.45825"
+                    stroke="white"
+                    stroke-width="1.5"
+                    stroke-miterlimit="10"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <ul
+                class="dropdown-menu"
+                aria-labelledby="dropdownMenuButtonheader"
+              >
+                <li>
+                  <a class="dropdown-item b-dash" href="#">الملف الشخصي </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#"> تسجيل الخروج </a>
+                </li>
+              </ul>
+            </div>
+            <a href="support.html" class="nav-link">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M18.3083 15.2751C18.3083 15.5751 18.2416 15.8834 18.1 16.1834C17.9583 16.4834 17.775 16.7667 17.5333 17.0334C17.125 17.4834 16.675 17.8084 16.1666 18.0168C15.6666 18.2251 15.125 18.3334 14.5416 18.3334C13.6916 18.3334 12.7833 18.1334 11.825 17.7251C10.8666 17.3167 9.90829 16.7667 8.95829 16.0751C7.99996 15.3751 7.09163 14.6001 6.22496 13.7417C5.36663 12.8751 4.59163 11.9667 3.89996 11.0167C3.21663 10.0667 2.66663 9.11675 2.26663 8.17508C1.86663 7.22508 1.66663 6.31675 1.66663 5.45008C1.66663 4.88341 1.76663 4.34175 1.96663 3.84175C2.16663 3.33341 2.48329 2.86675 2.92496 2.45008C3.45829 1.92508 4.04163 1.66675 4.65829 1.66675C4.89163 1.66675 5.12496 1.71675 5.33329 1.81675C5.54996 1.91675 5.74163 2.06675 5.89163 2.28341L7.82496 5.00841C7.97496 5.21675 8.08329 5.40841 8.15829 5.59175C8.23329 5.76675 8.27496 5.94175 8.27496 6.10008C8.27496 6.30008 8.21663 6.50008 8.09996 6.69175C7.99163 6.88341 7.83329 7.08341 7.63329 7.28341L6.99996 7.94175C6.90829 8.03341 6.86663 8.14175 6.86663 8.27508C6.86663 8.34175 6.87496 8.40008 6.89163 8.46675C6.91663 8.53341 6.94163 8.58341 6.95829 8.63341C7.10829 8.90841 7.36663 9.26675 7.73329 9.70008C8.10829 10.1334 8.50829 10.5751 8.94163 11.0167C9.39163 11.4584 9.82496 11.8667 10.2666 12.2417C10.7 12.6084 11.0583 12.8584 11.3416 13.0084C11.3833 13.0251 11.4333 13.0501 11.4916 13.0751C11.5583 13.1001 11.625 13.1084 11.7 13.1084C11.8416 13.1084 11.95 13.0584 12.0416 12.9667L12.675 12.3417C12.8833 12.1334 13.0833 11.9751 13.275 11.8751C13.4666 11.7584 13.6583 11.7001 13.8666 11.7001C14.025 11.7001 14.1916 11.7334 14.375 11.8084C14.5583 11.8834 14.75 11.9917 14.9583 12.1334L17.7166 14.0917C17.9333 14.2417 18.0833 14.4167 18.175 14.6251C18.2583 14.8334 18.3083 15.0417 18.3083 15.2751Z"
+                  fill="#C9C9C9"
+                  stroke="#C9C9C9"
+                  stroke-width="1.5"
+                  stroke-miterlimit="10"
+                />
+                <path
+                  opacity="0.4"
+                  d="M15.4167 7.49992C15.4167 6.99992 15.025 6.23325 14.4417 5.60825C13.9083 5.03325 13.2 4.58325 12.5 4.58325"
+                  stroke="#C9C9C9"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  opacity="0.4"
+                  d="M18.3333 7.50008C18.3333 4.27508 15.725 1.66675 12.5 1.66675"
+                  stroke="#C9C9C9"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+
+              الدعم الفني
+            </a>
+            <button class="btn-primary-shadowed">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="position-absolute btn-shadow-top"
+                width="79"
+                height="20"
+                viewBox="0 0 79 20"
+                fill="none"
+              >
+                <g filter="url(#filter0_f_4057_14007)">
+                  <ellipse cx="66" rx="49" ry="3" fill="white" />
+                </g>
+                <defs>
+                  <filter
+                    id="filter0_f_4057_14007"
+                    x="0"
+                    y="-20"
+                    width="132"
+                    height="40"
+                    filterUnits="userSpaceOnUse"
+                    color-interpolation-filters="sRGB"
+                  >
+                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                    <feBlend
+                      mode="normal"
+                      in="SourceGraphic"
+                      in2="BackgroundImageFix"
+                      result="shape"
+                    />
+                    <feGaussianBlur
+                      stdDeviation="8.5"
+                      result="effect1_foregroundBlur_4057_14007"
+                    />
+                  </filter>
+                </defs>
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="position-absolute btn-shadow-bottom"
+                width="78"
+                height="19"
+                viewBox="0 0 78 19"
+                fill="none"
+              >
+                <g filter="url(#filter0_f_4057_14006)">
+                  <ellipse cx="12" cy="20" rx="49" ry="3" fill="white" />
+                </g>
+                <defs>
+                  <filter
+                    id="filter0_f_4057_14006"
+                    x="-54"
+                    y="0"
+                    width="132"
+                    height="40"
+                    filterUnits="userSpaceOnUse"
+                    color-interpolation-filters="sRGB"
+                  >
+                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                    <feBlend
+                      mode="normal"
+                      in="SourceGraphic"
+                      in2="BackgroundImageFix"
+                      result="shape"
+                    />
+                    <feGaussianBlur
+                      stdDeviation="8.5"
+                      result="effect1_foregroundBlur_4057_14006"
+                    />
+                  </filter>
+                </defs>
+              </svg>
+              <img src="images/programming-arrow.svg" alt="upgrading" />
+              ترقية الحساب
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Main Tab Navigation -->
+    <div class="container-fluid main-content">
+      <nav>
+        <div class="nav nav-tabs page-tabs" id="tabsContainer" role="tablist">
+          <button
+            class="nav-link"
+            id="nav-home-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#nav-home"
+            type="button"
+            role="tab"
+            aria-controls="nav-home"
+            aria-selected="true"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="17"
+              height="16"
+              viewBox="0 0 17 16"
+              fill="none"
+            >
+              <path
+                opacity="0.4"
+                d="M2.11108 14.6667H14.1111"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M3.8444 5.58667H2.77775C2.41108 5.58667 2.11108 5.88667 2.11108 6.25334V12C2.11108 12.3667 2.41108 12.6667 2.77775 12.6667H3.8444C4.21107 12.6667 4.51107 12.3667 4.51107 12V6.25334C4.51107 5.88667 4.21107 5.58667 3.8444 5.58667Z"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M8.64445 3.45996H7.5778C7.21113 3.45996 6.91113 3.75996 6.91113 4.12663V12C6.91113 12.3666 7.21113 12.6666 7.5778 12.6666H8.64445C9.01112 12.6666 9.31112 12.3666 9.31112 12V4.12663C9.31112 3.75996 9.01112 3.45996 8.64445 3.45996Z"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M13.4445 1.33325H12.3778C12.0112 1.33325 11.7112 1.63325 11.7112 1.99992V11.9999C11.7112 12.3666 12.0112 12.6666 12.3778 12.6666H13.4445C13.8112 12.6666 14.1112 12.3666 14.1112 11.9999V1.99992C14.1112 1.63325 13.8112 1.33325 13.4445 1.33325Z"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>الرئيسيه</span>
+          </button>
+          <button
+            class="nav-link"
+            id="nav-profile-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#nav-profile"
+            type="button"
+            role="tab"
+            aria-controls="nav-profile"
+            aria-selected="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="17"
+              height="16"
+              viewBox="0 0 17 16"
+              fill="none"
+            >
+              <path
+                d="M11.92 6.92008V9.07341C11.92 10.8667 11.2 11.5868 9.40666 11.5868H7.25332C5.45999 11.5868 4.73999 10.8667 4.73999 9.07341V6.92008C4.73999 5.12675 5.45999 4.40674 7.25332 4.40674H9.40666C11.2067 4.4134 11.92 5.12675 11.92 6.92008Z"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M14.9998 3.84658V5.99992C14.9998 7.79325 14.2798 8.51324 12.4865 8.51324H11.9198V6.92659C11.9198 5.13326 11.1998 4.41325 9.40649 4.41325H7.81982V3.84658C7.81982 2.05324 8.53982 1.33325 10.3332 1.33325H12.4865C14.2798 1.33325 14.9998 2.05324 14.9998 3.84658Z"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M1.6665 12.1532V9.9999C1.6665 8.20656 2.3865 7.48657 4.17984 7.48657H4.7465V9.07322C4.7465 10.8666 5.4665 11.5866 7.25984 11.5866H8.8465V12.1532C8.8465 13.9466 8.1265 14.6666 6.33317 14.6666H4.17984C2.3865 14.6666 1.6665 13.9466 1.6665 12.1532Z"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>جميع المنافسات</span>
+          </button>
+          <button
+            class="nav-link"
+            id="nav-manage-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#nav-manage"
+            type="button"
+            role="tab"
+            aria-controls="nav-manage"
+            aria-selected="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="17"
+              height="16"
+              viewBox="0 0 17 16"
+              fill="none"
+            >
+              <path
+                d="M12.0821 2.75991L12.0354 5.28657C12.0287 5.63323 12.2488 6.09325 12.5288 6.29991L14.1821 7.55323C15.2421 8.35323 15.0688 9.33324 13.8021 9.73324L11.6488 10.4066C11.2888 10.5199 10.9088 10.9132 10.8154 11.2799L10.3021 13.2399C9.89543 14.7866 8.88209 14.9399 8.04209 13.5799L6.86875 11.6799C6.65541 11.3332 6.14875 11.0732 5.74875 11.0932L3.52211 11.2066C1.92878 11.2866 1.47544 10.3666 2.51544 9.15324L3.83542 7.6199C4.08209 7.33323 4.19542 6.79991 4.08209 6.43991L3.40879 4.28657C3.01545 3.0199 3.72211 2.31991 4.98211 2.73324L6.94878 3.37991C7.28212 3.48658 7.78211 3.41324 8.06211 3.20657L10.1155 1.72657C11.2221 0.926569 12.1088 1.39325 12.0821 2.75991Z"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M15.1621 14.6667L13.1421 12.6467"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>إدارة المنافسات</span>
+          </button>
+          <button
+            class="nav-link"
+            id="nav-taswyat-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#nav-taswyat"
+            type="button"
+            role="tab"
+            aria-controls="nav-taswyat"
+            aria-selected="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="17"
+              height="16"
+              viewBox="0 0 17 16"
+              fill="none"
+            >
+              <path
+                d="M1.44458 14.6667H16.1112"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-miterlimit="10"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M13.9646 14.6733V11.7"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-miterlimit="10"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M13.9779 7.26001C13.1646 7.26001 12.5112 7.91335 12.5112 8.72668V10.24C12.5112 11.0533 13.1646 11.7067 13.9779 11.7067C14.7912 11.7067 15.4446 11.0533 15.4446 10.24V8.72668C15.4446 7.91335 14.7912 7.26001 13.9779 7.26001Z"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-miterlimit="10"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M2.17773 14.6666V4.01994C2.17773 2.67994 2.84444 2.00659 4.1711 2.00659H8.32442C9.65109 2.00659 10.3111 2.67994 10.3111 4.01994V14.6666"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-miterlimit="10"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M4.64453 5.5H7.94454"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-miterlimit="10"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M4.64453 8H7.94454"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-miterlimit="10"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M6.27783 14.6667V12.1667"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-miterlimit="10"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>تسويات الموردين</span>
+          </button>
+          <button
+            class="nav-link"
+            id="nav-private-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#nav-private"
+            type="button"
+            role="tab"
+            aria-controls="nav-private"
+            aria-selected="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+            >
+              <path
+                d="M14.6666 8.66659V5.99992C14.6666 2.66659 13.3333 1.33325 9.99992 1.33325H5.99992C2.66659 1.33325 1.33325 2.66659 1.33325 5.99992V9.99992C1.33325 13.3333 2.66659 14.6666 5.99992 14.6666H8.66659"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M10.6667 12.9533L11.7201 13.9999L14.0001 11.3333"
+                stroke="#292D32"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M4.66675 7V9"
+                stroke="#292D32"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M8 7V9"
+                stroke="#292D32"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M11.3333 7V9"
+                stroke="#292D32"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>مناقصاتي الخاصه</span>
+          </button>
+          <button
+            class="nav-link active"
+            id="nav-growth-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#nav-growth"
+            type="button"
+            role="tab"
+            aria-controls="nav-growth"
+            aria-selected="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="17"
+              height="16"
+              viewBox="0 0 17 16"
+              fill="none"
+            >
+              <path
+                d="M2.5555 13.6676C3.10884 14.2209 4.00217 14.2209 4.5555 13.6676L13.2222 5.00094C13.7755 4.4476 13.7755 3.55427 13.2222 3.00094C12.6688 2.4476 11.7755 2.4476 11.2222 3.00094L2.5555 11.6676C2.00217 12.2209 2.00217 13.1143 2.5555 13.6676Z"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M12.2289 5.99414L10.2289 3.99414"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M5.88879 1.62732L6.88879 1.33398L6.59546 2.33398L6.88879 3.33398L5.88879 3.04065L4.88879 3.33398L5.18213 2.33398L4.88879 1.33398L5.88879 1.62732Z"
+                stroke="#6F6F6F"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M3.22217 5.62732L4.22217 5.33398L3.92883 6.33398L4.22217 7.33398L3.22217 7.04065L2.22217 7.33398L2.5155 6.33398L2.22217 5.33398L3.22217 5.62732Z"
+                stroke="#6F6F6F"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M13.2222 8.95935L14.2222 8.66602L13.9288 9.66602L14.2222 10.666L13.2222 10.3727L12.2222 10.666L12.5155 9.66602L12.2222 8.66602L13.2222 8.95935Z"
+                stroke="#6F6F6F"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>مناقصات رابط النمو</span>
+          </button>
+          <button
+            class="nav-link"
+            id="nav-consultation-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#nav-consultation"
+            type="button"
+            role="tab"
+            aria-controls="nav-consultation"
+            aria-selected="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="17"
+              height="16"
+              viewBox="0 0 17 16"
+              fill="none"
+            >
+              <path
+                opacity="0.4"
+                d="M12.6312 6.50663V8.59995C12.6312 8.73329 12.6245 8.86662 12.6112 8.99329C12.4912 10.4066 11.6578 11.1133 10.1245 11.1133H9.91783C9.78449 11.1133 9.65783 11.1733 9.58449 11.28L8.95782 12.12C8.67782 12.4933 8.23117 12.4933 7.95117 12.12L7.3245 11.28C7.25784 11.1933 7.1045 11.1133 6.99117 11.1133H6.78451C5.11117 11.1133 4.27783 10.7 4.27783 8.60663V6.51328C4.27783 4.97995 4.98449 4.14663 6.39783 4.02663C6.52449 4.0133 6.65782 4.00663 6.79116 4.00663H10.1445C11.7912 3.99996 12.6312 4.83996 12.6312 6.50663Z"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-miterlimit="10"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M6.4445 14.6666H10.4445C13.7778 14.6666 15.1112 13.3333 15.1112 9.99992V5.99992C15.1112 2.66659 13.7778 1.33325 10.4445 1.33325H6.4445C3.11117 1.33325 1.77783 2.66659 1.77783 5.99992V9.99992C1.77783 13.3333 3.11117 14.6666 6.4445 14.6666Z"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span> العروض والاستشارات</span>
+          </button>
+          <button
+            class="nav-link"
+            id="nav-competetive-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#nav-competetive"
+            type="button"
+            role="tab"
+            aria-controls="nav-competetive"
+            aria-selected="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="17"
+              height="16"
+              viewBox="0 0 17 16"
+              fill="none"
+            >
+              <g opacity="0.4">
+                <path
+                  d="M6.448 9.55331C6.448 10.4133 7.108 11.1066 7.928 11.1066H9.60133C10.3147 11.1066 10.8947 10.5 10.8947 9.75331C10.8947 8.93998 10.5413 8.65331 10.0147 8.46664L7.328 7.53331C6.80133 7.34664 6.448 7.05998 6.448 6.24664C6.448 5.49998 7.028 4.89331 7.74133 4.89331H9.41466C10.2347 4.89331 10.8947 5.58664 10.8947 6.44664"
+                  stroke="#6F6F6F"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M8.66675 4V12"
+                  stroke="#6F6F6F"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </g>
+              <path
+                d="M8.66679 14.6666C12.3487 14.6666 15.3335 11.6818 15.3335 7.99992C15.3335 4.31802 12.3487 1.33325 8.66679 1.33325C4.98489 1.33325 2.00012 4.31802 2.00012 7.99992C2.00012 11.6818 4.98489 14.6666 8.66679 14.6666Z"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>تسعيرات المنافسه</span>
+          </button>
+          <button
+            class="nav-link"
+            id="nav-fav-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#nav-fav"
+            type="button"
+            role="tab"
+            aria-controls="nav-fav"
+            aria-selected="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="17"
+              height="16"
+              viewBox="0 0 17 16"
+              fill="none"
+            >
+              <path
+                d="M8.88896 14.6666C12.5709 14.6666 15.5556 11.6818 15.5556 7.99992C15.5556 4.31802 12.5709 1.33325 8.88896 1.33325C5.20706 1.33325 2.22229 4.31802 2.22229 7.99992C2.22229 11.6818 5.20706 14.6666 8.88896 14.6666Z"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                opacity="0.4"
+                d="M9.10894 11.6333C8.98894 11.6733 8.78227 11.6733 8.66227 11.6333C7.62227 11.28 5.28894 9.79334 5.28894 7.27334C5.28894 6.16 6.18227 5.26001 7.28894 5.26001C7.94227 5.26001 8.52227 5.57334 8.88894 6.06667C9.24894 5.58 9.8356 5.26001 10.4889 5.26001C11.5956 5.26001 12.4889 6.16 12.4889 7.27334C12.4889 9.79334 10.1556 11.28 9.10894 11.6333Z"
+                stroke="#6F6F6F"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>المفضلة</span>
+          </button>
+
+          <!-- More Button (Ellipsis) -->
+          <div class="dropdown">
+            <button
+              id="moreMenuBtn"
+              class="nav-link more-btn dropdown-toggle"
+              style="display: none"
+              onclick="toggleDropdown()"
+            >
+              ...
+            </button>
+            <div id="moreMenu" class="dropdown-menu"></div>
+          </div>
+        </div>
+      </nav>
+      <div class="tab-content" id="nav-tabContent">
+        <div
+          class="tab-pane fade"
+          id="nav-home"
+          role="tabpanel"
+          aria-labelledby="nav-home-tab"
+        ></div>
+        <div
+          class="tab-pane fade"
+          id="nav-profile"
+          role="tabpanel"
+          aria-labelledby="nav-profile-tab"
+        ></div>
+        <div
+          class="tab-pane fade"
+          id="nav-manage"
+          role="tabpanel"
+          aria-labelledby="nav-manage-tab"
+        ></div>
+        <div
+          class="tab-pane fade"
+          id="nav-taswyat"
+          role="tabpanel"
+          aria-labelledby="nav-taswyat-tab"
+        ></div>
+        <div
+          class="tab-pane fade"
+          id="nav-private"
+          role="tabpanel"
+          aria-labelledby="nav-private-tab"
+        ></div>
+        <div
+          class="tab-pane fade active show"
+          id="nav-growth"
+          role="tabpanel"
+          aria-labelledby="nav-growth-tab"
+        >
+          <!-- Page Header -->
+          <div class="page-header d-flex align-items-center">
+            <h2 class="page-title">مناقصات رابط النمو</h2>
+            <button class="btn-outline-primary-gray">
+              <span>فيديو شرح</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+              >
+                <path
+                  d="M12.7134 12.7133C15.32 10.1066 15.32 5.88662 12.7134 3.28662"
+                  stroke="#6BAFB8"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M3.28654 3.28662C0.679876 5.89329 0.679876 10.1133 3.28654 12.7133"
+                  stroke="#6BAFB8"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M5.80005 14.2734C6.51338 14.5201 7.25337 14.6401 8.00004 14.6401C8.74671 14.6335 9.4867 14.5201 10.2 14.2734"
+                  stroke="#6BAFB8"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M5.80005 1.72656C6.51338 1.4799 7.25337 1.35986 8.00004 1.35986C8.74671 1.35986 9.4867 1.4799 10.2 1.72656"
+                  stroke="#6BAFB8"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  opacity="0.4"
+                  d="M5.82666 7.99993V6.88661C5.82666 5.49994 6.80667 4.93326 8.00667 5.6266L8.97333 6.18662L9.94 6.74659C11.14 7.43993 11.14 8.57328 9.94 9.26661L8.97333 9.82659L8.00667 10.3866C6.80667 11.0799 5.82666 10.5133 5.82666 9.1266V7.99993Z"
+                  stroke="#6BAFB8"
+                  stroke-width="1.5"
+                  stroke-miterlimit="10"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Sub Tabs -->
+          <div class="sub-tabs">
+            <nav class="d-lg-flex align-items-center justify-content-between">
+              <div
+                class="nav nav-tabs sub-nav-tabs"
+                id="sub-nav-tab"
+                role="tablist"
+              >
+                <button
+                  class="nav-link active"
+                  id="nav-uploaded-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#nav-uploaded"
+                  type="button"
+                  role="tab"
+                  aria-controls="nav-uploaded"
+                  aria-selected="true"
+                >
+                  المناقصات المرفوعه <span>(قائمه مناقصات رابط النمو)</span>
+                </button>
+                <button
+                  class="nav-link"
+                  id="nav-tender-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#nav-tender"
+                  type="button"
+                  role="tab"
+                  aria-controls="nav-tender"
+                  aria-selected="false"
+                >
+                  طلبات رفع مناقصه
+                </button>
+              </div>
+              <button class="btn-base btn-base-12-text">
+                قائمه المناقصات المقدم عليها
+              </button>
+            </nav>
+            <div class="tab-content" id="Sub-nav-tabContent">
+              <div
+                class="tab-pane fade active show"
+                id="nav-uploaded"
+                role="tabpanel"
+                aria-labelledby="nav-uploaded-tab"
+              >
+                <!-- Stats Cards -->
+                <div class="row stats-row">
+                  <div class="col-md-4">
+                    <div class="stat-card stat-card-primary">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="21"
+                        height="21"
+                        viewBox="0 0 21 21"
+                        fill="none"
+                      >
+                        <path
+                          d="M8.33333 18.8334H13.3333C17.5 18.8334 19.1667 17.1667 19.1667 13.0001V8.00008C19.1667 3.83341 17.5 2.16675 13.3333 2.16675H8.33333C4.16667 2.16675 2.5 3.83341 2.5 8.00008V13.0001C2.5 17.1667 4.16667 18.8334 8.33333 18.8334Z"
+                          stroke="#397D86"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <g opacity="0.4">
+                          <path
+                            d="M15.8333 6.95841V12.5834C15.8333 11.6667 15.0833 10.9167 14.1666 10.9167H7.49992C6.58325 10.9167 5.83325 11.6667 5.83325 12.5834V6.95841C5.83325 6.04175 6.58325 5.29175 7.49992 5.29175H14.1666C15.0833 5.29175 15.8333 6.04175 15.8333 6.95841Z"
+                            stroke="#C9C9C9"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M16.6666 13.625H15.8333"
+                            stroke="#C9C9C9"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M5.83333 13.625H5"
+                            stroke="#397D86"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M15.8333 12.1667V9.66667C15.8333 8.75 15.0833 8 14.1666 8H7.49992C6.58325 8 5.83325 8.75 5.83325 9.66667V12.1667"
+                            stroke="#397D86"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M15.8333 12.5834V13.6251H12.9166C12.9166 14.7751 11.9833 15.7084 10.8333 15.7084C9.68325 15.7084 8.74992 14.7751 8.74992 13.6251H5.83325V12.5834C5.83325 11.6667 6.58325 10.9167 7.49992 10.9167H14.1666C15.0833 10.9167 15.8333 11.6667 15.8333 12.5834Z"
+                            stroke="#397D86"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </g>
+                      </svg>
+                      <span class="stat-label">منافسات نشطة</span>
+                      <span class="stat-value">12123</span>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="stat-card">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="21"
+                        height="21"
+                        viewBox="0 0 21 21"
+                        fill="none"
+                      >
+                        <path
+                          d="M2.33325 7.58325H11.9166"
+                          stroke="#C9C9C9"
+                          stroke-width="1.5"
+                          stroke-miterlimit="10"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          opacity="0.4"
+                          d="M5.66663 14.25H7.33329"
+                          stroke="#C9C9C9"
+                          stroke-width="1.5"
+                          stroke-miterlimit="10"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          opacity="0.4"
+                          d="M9.41663 14.25H12.75"
+                          stroke="#C9C9C9"
+                          stroke-width="1.5"
+                          stroke-miterlimit="10"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M18.9999 10.5251V13.9251C18.9999 16.8501 18.2583 17.5834 15.2999 17.5834H6.03325C3.07492 17.5834 2.33325 16.8501 2.33325 13.9251V7.07508C2.33325 4.15008 3.07492 3.41675 6.03325 3.41675H11.9166"
+                          stroke="#397D86"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <g opacity="0.4">
+                          <path
+                            d="M14.4166 5.70825H19"
+                            stroke="#397D86"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                          />
+                          <path
+                            d="M16.7083 8.00008V3.41675"
+                            stroke="#397D86"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                          />
+                        </g>
+                      </svg>
+                      <span class="stat-label">منافسات تم ترسيتها</span>
+                      <span class="stat-value">12123</span>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="stat-card">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="21"
+                        height="21"
+                        viewBox="0 0 21 21"
+                        fill="none"
+                      >
+                        <path
+                          d="M8.33333 18.8334H13.3333C17.5 18.8334 19.1667 17.1667 19.1667 13.0001V8.00008C19.1667 3.83341 17.5 2.16675 13.3333 2.16675H8.33333C4.16667 2.16675 2.5 3.83341 2.5 8.00008V13.0001C2.5 17.1667 4.16667 18.8334 8.33333 18.8334Z"
+                          stroke="#397D86"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <g opacity="0.4">
+                          <path
+                            d="M15.8333 6.95841V12.5834C15.8333 11.6667 15.0833 10.9167 14.1666 10.9167H7.49992C6.58325 10.9167 5.83325 11.6667 5.83325 12.5834V6.95841C5.83325 6.04175 6.58325 5.29175 7.49992 5.29175H14.1666C15.0833 5.29175 15.8333 6.04175 15.8333 6.95841Z"
+                            stroke="#C9C9C9"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M16.6666 13.625H15.8333"
+                            stroke="#C9C9C9"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M5.83333 13.625H5"
+                            stroke="#397D86"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M15.8333 12.1667V9.66667C15.8333 8.75 15.0833 8 14.1666 8H7.49992C6.58325 8 5.83325 8.75 5.83325 9.66667V12.1667"
+                            stroke="#397D86"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M15.8333 12.5834V13.6251H12.9166C12.9166 14.7751 11.9833 15.7084 10.8333 15.7084C9.68325 15.7084 8.74992 14.7751 8.74992 13.6251H5.83325V12.5834C5.83325 11.6667 6.58325 10.9167 7.49992 10.9167H14.1666C15.0833 10.9167 15.8333 11.6667 15.8333 12.5834Z"
+                            stroke="#397D86"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </g>
+                      </svg>
+                      <span class="stat-label">عرض مقدم</span>
+                      <span class="stat-value">12123</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="dash-widget">
+                  <!-- Search and Filter -->
+                  <div
+                    class="d-flex justify-content-between align-items-center search-filter-bar"
+                  >
+                    <div class="search-box w-100 position-relative">
+                      <input
+                        type="text"
+                        class="form-control"
+                        placeholder="البحث في المسابقات"
+                        name="Search"
+                      />
+                      <span class="search-icon position-absolute">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="20"
+                          height="20"
+                          viewBox="0 0 20 20"
+                          fill="none"
+                        >
+                          <path
+                            d="M9.58341 17.5001C13.9557 17.5001 17.5001 13.9557 17.5001 9.58341C17.5001 5.21116 13.9557 1.66675 9.58341 1.66675C5.21116 1.66675 1.66675 5.21116 1.66675 9.58341C1.66675 13.9557 5.21116 17.5001 9.58341 17.5001Z"
+                            fill="white"
+                            stroke="#0C2030"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            opacity="0.4"
+                            d="M18.3334 18.3334L16.6667 16.6667"
+                            stroke="#0C2030"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </span>
+                    </div>
+                    <button
+                      class="sort-btn"
+                      type="button"
+                      data-bs-toggle="modal"
+                      data-bs-target="#filterModal"
+                    >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 20 20"
+                        fill="none"
+                      >
+                        <path d="M2.5 5.83325H17.5H2.5Z" fill="white" />
+                        <path
+                          d="M2.5 5.83325H17.5"
+                          stroke="#0C2030"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                        />
+                        <path
+                          opacity="0.34"
+                          d="M5 10H15"
+                          stroke="#0C2030"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                        />
+                        <path
+                          d="M8.33337 14.1667H11.6667"
+                          stroke="#0C2030"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                        />
+                      </svg>
+                      <span>تصفية</span>
+                    </button>
+                  </div>
+                  <!-- Tender Cards Grid -->
+                  <div class="row">
+                    <div class="col-md-6 col-lg-4">
+                      <div class="tender-card">
+                        <div class="tender-header">
+                          <label
+                            class="form-check-label tender-number d-flex align-items-center"
+                            for="tender-card-seven"
+                          >
+                            <input
+                              type="checkbox"
+                              class="form-check-input mt-0"
+                              id="tender-card-seven"
+                            />
+                            <span>رقم/رمز المناقصة </span>
+                            <span class="meduim-black-14-text"
+                              >250739020709</span
+                            >
+                          </label>
+                          <div class="tender-actions">
+                            <button>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="17"
+                                height="16"
+                                viewBox="0 0 17 16"
+                                fill="none"
+                              >
+                                <path
+                                  d="M9.07976 13.8733C8.85309 13.9533 8.47976 13.9533 8.25309 13.8733C6.31976 13.2133 1.99976 10.46 1.99976 5.79332C1.99976 3.73332 3.65976 2.06665 5.70642 2.06665C6.91976 2.06665 7.99309 2.65332 8.66642 3.55998C9.33976 2.65332 10.4198 2.06665 11.6264 2.06665C13.6731 2.06665 15.3331 3.73332 15.3331 5.79332C15.3331 10.46 11.0131 13.2133 9.07976 13.8733Z"
+                                  stroke="#292D32"
+                                  stroke-width="1.5"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                />
+                              </svg>
+                            </button>
+                            <div class="dropdown">
+                              <button
+                                class="dropdown-toggle"
+                                type="button"
+                                id="dropdownMenuButton1"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                              >
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="14"
+                                  height="4"
+                                  viewBox="0 0 14 4"
+                                  fill="none"
+                                >
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M0.833496 2.00008C0.833496 0.987559 1.65431 0.166748 2.66683 0.166748C3.67935 0.166748 4.50016 0.987559 4.50016 2.00008C4.50016 3.0126 3.67935 3.83341 2.66683 3.83341C1.65431 3.83341 0.833496 3.0126 0.833496 2.00008ZM2.66683 1.16675C2.20659 1.16675 1.8335 1.53984 1.8335 2.00008C1.8335 2.46032 2.20659 2.83341 2.66683 2.83341C3.12707 2.83341 3.50016 2.46032 3.50016 2.00008C3.50016 1.53984 3.12707 1.16675 2.66683 1.16675Z"
+                                    fill="black"
+                                  />
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M5.50016 2.00008C5.50016 0.987559 6.32097 0.166748 7.3335 0.166748C8.34602 0.166748 9.16683 0.987559 9.16683 2.00008C9.16683 3.0126 8.34602 3.83341 7.3335 3.83341C6.32097 3.83341 5.50016 3.0126 5.50016 2.00008ZM7.3335 1.16675C6.87326 1.16675 6.50016 1.53984 6.50016 2.00008C6.50016 2.46032 6.87326 2.83341 7.3335 2.83341C7.79373 2.83341 8.16683 2.46032 8.16683 2.00008C8.16683 1.53984 7.79373 1.16675 7.3335 1.16675Z"
+                                    fill="black"
+                                  />
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M12.0002 0.166748C10.9876 0.166748 10.1668 0.987559 10.1668 2.00008C10.1668 3.0126 10.9876 3.83341 12.0002 3.83341C13.0127 3.83341 13.8335 3.0126 13.8335 2.00008C13.8335 0.987559 13.0127 0.166748 12.0002 0.166748ZM11.1668 2.00008C11.1668 1.53984 11.5399 1.16675 12.0002 1.16675C12.4604 1.16675 12.8335 1.53984 12.8335 2.00008C12.8335 2.46032 12.4604 2.83341 12.0002 2.83341C11.5399 2.83341 11.1668 2.46032 11.1668 2.00008Z"
+                                    fill="black"
+                                  />
+                                </svg>
+                              </button>
+                              <ul
+                                class="dropdown-menu"
+                                aria-labelledby="dropdownMenuButton1"
+                              >
+                                <li>
+                                  <a class="dropdown-item b-dash" href="#"
+                                    >option 1
+                                  </a>
+                                </li>
+                                <li>
+                                  <a class="dropdown-item" href="#">
+                                    option 2
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="tender-sections">
+                          <div
+                            class="tender-section d-flex align-items-start justify-content-between position-relative"
+                          >
+                            <div>
+                              <div
+                                class="d-lg-flex align-items-center tender-details"
+                              >
+                                <span class="tender-status">متاحه</span>
+                                <div>
+                                  <span class="sm-gray-text">تاريخ النشر</span>
+                                  <span class="meduim-black-14-text"
+                                    >05-12-2025</span
+                                  >
+                                </div>
+                              </div>
+
+                              <div class="tender-title">
+                                تجهيز المكاتب وأثاثها
+                              </div>
+                              <div class="tender-subtitle">منصة رابط النمو</div>
+                              <div class="tender-price">
+                                <span class="sm-gray-text">سعر الوثائق</span>
+                                <span class="meduim-black-14-text"
+                                  >200.50
+                                  <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="13"
+                                    height="17"
+                                    viewBox="0 0 13 17"
+                                    fill="none"
+                                  >
+                                    <path
+                                      d="M7.52626 3.01847C8.06877 2.36599 8.40218 2.07305 9.05702 1.7027V12.5678L7.52626 12.9067V3.01847Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 8.48092C12.7346 7.76323 12.7719 7.44425 12.8569 6.708L1.12319 9.43785C0.84494 10.1019 0.755374 10.4731 0.712494 11.1324L12.4172 8.48092Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 11.8088C12.7346 11.0912 12.7719 10.7722 12.8569 10.0359L7.58226 11.2321C7.54493 11.89 7.58781 12.2275 7.54493 12.8868L12.4172 11.8088Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 15.1363C12.7346 14.4186 12.7719 14.0996 12.8569 13.3634L8.04896 14.4816C7.80628 14.8405 7.65694 15.4386 7.54493 16.2142L12.4172 15.1363Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M4.78209 14.0032C5.24879 13.3852 5.73415 12.6077 6.07017 11.9697L0.410452 13.2841C0.132202 13.9482 0.0426358 14.3194 -0.000244141 14.9787L4.78209 14.0032Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M4.53941 2.10142C5.08192 1.44893 5.41532 1.156 6.07017 0.785645V12.0096L4.53941 12.3485V2.10142Z"
+                                      fill="black"
+                                    />
+                                  </svg>
+                                </span>
+                              </div>
+                            </div>
+
+                            <div class="d-flex justify-content-center">
+                              <div class="position-relative">
+                                <svg class="rotate-180" width="96" height="96">
+                                  <circle
+                                    cx="50"
+                                    cy="50"
+                                    r="42"
+                                    stroke="#F7F7F7"
+                                    stroke-width="4"
+                                    fill="none"
+                                  ></circle>
+                                  <circle
+                                    cx="50"
+                                    cy="50"
+                                    r="42"
+                                    stroke="#6BAFB8"
+                                    stroke-width="4"
+                                    fill="none"
+                                    stroke-dasharray="134.6 125.6"
+                                  ></circle>
+                                </svg>
+
+                                <div
+                                  class="position-absolute top-50 start-50 translate-middle text-center"
+                                >
+                                  <div>200</div>
+                                  <div>يوم</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="tender-section d-flex align-items-center justify-content-between position-relative company-details"
+                          >
+                            <div
+                              class="tender-company d-flex align-items-center"
+                            >
+                              <img
+                                src="images/company-logo.png"
+                                class="company-logo"
+                                alt="company"
+                              />
+                              <div>
+                                <span class="sm-gray-text">الجهة المعلنة</span>
+                                <div class="black-14-text">شركة الراجحي</div>
+                              </div>
+                            </div>
+                            <div class="pe-1">
+                              <span class="sm-gray-text">النشاط الأساسي</span>
+                              <div class="black-14-text">
+                                التصميم الداخلي والتجهيزات
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="tender-section d-flex align-items-center justify-content-between"
+                          >
+                            <div class="date-item d-flex align-items-center">
+                              <div class="date-icon">
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="16"
+                                  height="16"
+                                  viewBox="0 0 16 16"
+                                  fill="none"
+                                >
+                                  <path
+                                    d="M14.6663 7.99992C14.6663 11.6799 11.6797 14.6666 7.99967 14.6666C4.31967 14.6666 1.33301 11.6799 1.33301 7.99992C1.33301 4.31992 4.31967 1.33325 7.99967 1.33325C11.6797 1.33325 14.6663 4.31992 14.6663 7.99992Z"
+                                    fill="white"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                  <path
+                                    opacity="0.4"
+                                    d="M10.4732 10.1199L8.40651 8.88659C8.04651 8.67326 7.75317 8.15992 7.75317 7.73992V5.00659"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                </svg>
+                              </div>
+                              <div>
+                                <span class="sm-gray-text"
+                                  >الموعد النهائي لتقديم العروض</span
+                                >
+                                <div>
+                                  <span
+                                    class="meduim-black-12-text d-inline-block me-1"
+                                  >
+                                    04:30 pm
+                                  </span>
+                                  <span class="meduim-black-12-text">
+                                    05-12-2025
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="date-item d-flex align-items-center">
+                              <div class="date-icon">
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="16"
+                                  height="16"
+                                  viewBox="0 0 16 16"
+                                  fill="none"
+                                >
+                                  <path
+                                    d="M14.6663 7.99992C14.6663 11.6799 11.6797 14.6666 7.99967 14.6666C4.31967 14.6666 1.33301 11.6799 1.33301 7.99992C1.33301 4.31992 4.31967 1.33325 7.99967 1.33325C11.6797 1.33325 14.6663 4.31992 14.6663 7.99992Z"
+                                    fill="white"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                  <path
+                                    opacity="0.4"
+                                    d="M10.4732 10.1199L8.40651 8.88659C8.04651 8.67326 7.75317 8.15992 7.75317 7.73992V5.00659"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                </svg>
+                              </div>
+                              <div>
+                                <span class="sm-gray-text"
+                                  >تاريخ الاعلان عن النتائج</span
+                                >
+                                <div>
+                                  <span
+                                    class="meduim-black-12-text d-inline-block me-1"
+                                  >
+                                    09:00 am
+                                  </span>
+                                  <span class="meduim-black-12-text">
+                                    12-12-2025
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="tender-footer">
+                          <button class="btn-main btn-primary">التفاصيل</button>
+                          <button
+                            class="btn-main btn-primary-outline purchase-btn"
+                          >
+                            <span>شراء المناقصه</span>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="21"
+                              height="21"
+                              viewBox="0 0 21 21"
+                              fill="none"
+                            >
+                              <path
+                                d="M8.47485 15.5583L3.41652 10.5L8.47485 5.44165"
+                                stroke="#6BAFB8"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                opacity="0.4"
+                                d="M17.583 10.5H3.55801"
+                                stroke="#6BAFB8"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                      <div class="tender-card">
+                        <div class="tender-header">
+                          <label
+                            class="form-check-label tender-number d-flex align-items-center"
+                            for="tender-card-two"
+                          >
+                            <input
+                              type="checkbox"
+                              class="form-check-input mt-0"
+                              id="tender-card-two"
+                            />
+                            <span>رقم/رمز المناقصة </span>
+                            <span class="meduim-black-14-text"
+                              >250739020709</span
+                            >
+                          </label>
+                          <div class="tender-actions">
+                            <button>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="17"
+                                height="16"
+                                viewBox="0 0 17 16"
+                                fill="none"
+                              >
+                                <path
+                                  d="M9.07976 13.8733C8.85309 13.9533 8.47976 13.9533 8.25309 13.8733C6.31976 13.2133 1.99976 10.46 1.99976 5.79332C1.99976 3.73332 3.65976 2.06665 5.70642 2.06665C6.91976 2.06665 7.99309 2.65332 8.66642 3.55998C9.33976 2.65332 10.4198 2.06665 11.6264 2.06665C13.6731 2.06665 15.3331 3.73332 15.3331 5.79332C15.3331 10.46 11.0131 13.2133 9.07976 13.8733Z"
+                                  stroke="#292D32"
+                                  stroke-width="1.5"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                />
+                              </svg>
+                            </button>
+                            <div class="dropdown">
+                              <button
+                                class="dropdown-toggle"
+                                type="button"
+                                id="dropdownMenuButton1"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                              >
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="14"
+                                  height="4"
+                                  viewBox="0 0 14 4"
+                                  fill="none"
+                                >
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M0.833496 2.00008C0.833496 0.987559 1.65431 0.166748 2.66683 0.166748C3.67935 0.166748 4.50016 0.987559 4.50016 2.00008C4.50016 3.0126 3.67935 3.83341 2.66683 3.83341C1.65431 3.83341 0.833496 3.0126 0.833496 2.00008ZM2.66683 1.16675C2.20659 1.16675 1.8335 1.53984 1.8335 2.00008C1.8335 2.46032 2.20659 2.83341 2.66683 2.83341C3.12707 2.83341 3.50016 2.46032 3.50016 2.00008C3.50016 1.53984 3.12707 1.16675 2.66683 1.16675Z"
+                                    fill="black"
+                                  />
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M5.50016 2.00008C5.50016 0.987559 6.32097 0.166748 7.3335 0.166748C8.34602 0.166748 9.16683 0.987559 9.16683 2.00008C9.16683 3.0126 8.34602 3.83341 7.3335 3.83341C6.32097 3.83341 5.50016 3.0126 5.50016 2.00008ZM7.3335 1.16675C6.87326 1.16675 6.50016 1.53984 6.50016 2.00008C6.50016 2.46032 6.87326 2.83341 7.3335 2.83341C7.79373 2.83341 8.16683 2.46032 8.16683 2.00008C8.16683 1.53984 7.79373 1.16675 7.3335 1.16675Z"
+                                    fill="black"
+                                  />
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M12.0002 0.166748C10.9876 0.166748 10.1668 0.987559 10.1668 2.00008C10.1668 3.0126 10.9876 3.83341 12.0002 3.83341C13.0127 3.83341 13.8335 3.0126 13.8335 2.00008C13.8335 0.987559 13.0127 0.166748 12.0002 0.166748ZM11.1668 2.00008C11.1668 1.53984 11.5399 1.16675 12.0002 1.16675C12.4604 1.16675 12.8335 1.53984 12.8335 2.00008C12.8335 2.46032 12.4604 2.83341 12.0002 2.83341C11.5399 2.83341 11.1668 2.46032 11.1668 2.00008Z"
+                                    fill="black"
+                                  />
+                                </svg>
+                              </button>
+                              <ul
+                                class="dropdown-menu"
+                                aria-labelledby="dropdownMenuButton1"
+                              >
+                                <li>
+                                  <a class="dropdown-item b-dash" href="#"
+                                    >option 1
+                                  </a>
+                                </li>
+                                <li>
+                                  <a class="dropdown-item" href="#">
+                                    option 2
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="tender-sections">
+                          <div
+                            class="tender-section d-flex align-items-start justify-content-between position-relative"
+                          >
+                            <div>
+                              <div
+                                class="d-lg-flex align-items-center tender-details"
+                              >
+                                <span class="tender-status">متاحه</span>
+                                <div>
+                                  <span class="sm-gray-text">تاريخ النشر</span>
+                                  <span class="meduim-black-14-text"
+                                    >05-12-2025</span
+                                  >
+                                </div>
+                              </div>
+
+                              <div class="tender-title">
+                                تجهيز المكاتب وأثاثها
+                              </div>
+                              <div class="tender-subtitle">منصة رابط النمو</div>
+                              <div class="tender-price">
+                                <span class="sm-gray-text">سعر الوثائق</span>
+                                <span class="meduim-black-14-text"
+                                  >200.50
+                                  <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="13"
+                                    height="17"
+                                    viewBox="0 0 13 17"
+                                    fill="none"
+                                  >
+                                    <path
+                                      d="M7.52626 3.01847C8.06877 2.36599 8.40218 2.07305 9.05702 1.7027V12.5678L7.52626 12.9067V3.01847Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 8.48092C12.7346 7.76323 12.7719 7.44425 12.8569 6.708L1.12319 9.43785C0.84494 10.1019 0.755374 10.4731 0.712494 11.1324L12.4172 8.48092Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 11.8088C12.7346 11.0912 12.7719 10.7722 12.8569 10.0359L7.58226 11.2321C7.54493 11.89 7.58781 12.2275 7.54493 12.8868L12.4172 11.8088Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 15.1363C12.7346 14.4186 12.7719 14.0996 12.8569 13.3634L8.04896 14.4816C7.80628 14.8405 7.65694 15.4386 7.54493 16.2142L12.4172 15.1363Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M4.78209 14.0032C5.24879 13.3852 5.73415 12.6077 6.07017 11.9697L0.410452 13.2841C0.132202 13.9482 0.0426358 14.3194 -0.000244141 14.9787L4.78209 14.0032Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M4.53941 2.10142C5.08192 1.44893 5.41532 1.156 6.07017 0.785645V12.0096L4.53941 12.3485V2.10142Z"
+                                      fill="black"
+                                    />
+                                  </svg>
+                                </span>
+                              </div>
+                            </div>
+
+                            <div class="d-flex justify-content-center">
+                              <div class="position-relative">
+                                <svg class="rotate-180" width="96" height="96">
+                                  <circle
+                                    cx="50"
+                                    cy="50"
+                                    r="42"
+                                    stroke="#F7F7F7"
+                                    stroke-width="4"
+                                    fill="none"
+                                  ></circle>
+                                  <circle
+                                    cx="50"
+                                    cy="50"
+                                    r="42"
+                                    stroke="#6BAFB8"
+                                    stroke-width="4"
+                                    fill="none"
+                                    stroke-dasharray="134.6 125.6"
+                                  ></circle>
+                                </svg>
+                                <div
+                                  class="position-absolute top-50 start-50 translate-middle text-center"
+                                >
+                                  <div>200</div>
+                                  <div>يوم</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="tender-section d-flex align-items-center justify-content-between position-relative company-details"
+                          >
+                            <div
+                              class="tender-company d-flex align-items-center"
+                            >
+                              <img
+                                src="images/company-logo.png"
+                                class="company-logo"
+                                alt="company"
+                              />
+                              <div>
+                                <span class="sm-gray-text">الجهة المعلنة</span>
+                                <div class="black-14-text">شركة الراجحي</div>
+                              </div>
+                            </div>
+                            <div class="pe-1">
+                              <span class="sm-gray-text">النشاط الأساسي</span>
+                              <div class="black-14-text">
+                                التصميم الداخلي والتجهيزات
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="tender-section d-flex align-items-center justify-content-between"
+                          >
+                            <div class="date-item d-flex align-items-center">
+                              <div class="date-icon">
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="16"
+                                  height="16"
+                                  viewBox="0 0 16 16"
+                                  fill="none"
+                                >
+                                  <path
+                                    d="M14.6663 7.99992C14.6663 11.6799 11.6797 14.6666 7.99967 14.6666C4.31967 14.6666 1.33301 11.6799 1.33301 7.99992C1.33301 4.31992 4.31967 1.33325 7.99967 1.33325C11.6797 1.33325 14.6663 4.31992 14.6663 7.99992Z"
+                                    fill="white"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                  <path
+                                    opacity="0.4"
+                                    d="M10.4732 10.1199L8.40651 8.88659C8.04651 8.67326 7.75317 8.15992 7.75317 7.73992V5.00659"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                </svg>
+                              </div>
+                              <div>
+                                <span class="sm-gray-text"
+                                  >الموعد النهائي لتقديم العروض</span
+                                >
+                                <div>
+                                  <span
+                                    class="meduim-black-12-text d-inline-block me-1"
+                                  >
+                                    04:30 pm
+                                  </span>
+                                  <span class="meduim-black-12-text">
+                                    05-12-2025
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="date-item d-flex align-items-center">
+                              <div class="date-icon">
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="16"
+                                  height="16"
+                                  viewBox="0 0 16 16"
+                                  fill="none"
+                                >
+                                  <path
+                                    d="M14.6663 7.99992C14.6663 11.6799 11.6797 14.6666 7.99967 14.6666C4.31967 14.6666 1.33301 11.6799 1.33301 7.99992C1.33301 4.31992 4.31967 1.33325 7.99967 1.33325C11.6797 1.33325 14.6663 4.31992 14.6663 7.99992Z"
+                                    fill="white"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                  <path
+                                    opacity="0.4"
+                                    d="M10.4732 10.1199L8.40651 8.88659C8.04651 8.67326 7.75317 8.15992 7.75317 7.73992V5.00659"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                </svg>
+                              </div>
+                              <div>
+                                <span class="sm-gray-text"
+                                  >تاريخ الاعلان عن النتائج</span
+                                >
+                                <div>
+                                  <span
+                                    class="meduim-black-12-text d-inline-block me-1"
+                                  >
+                                    09:00 am
+                                  </span>
+                                  <span class="meduim-black-12-text">
+                                    12-12-2025
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="tender-footer">
+                          <button class="btn-main btn-primary">التفاصيل</button>
+                          <button
+                            class="btn-main btn-primary-outline purchase-btn"
+                          >
+                            <span>شراء المناقصه</span>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="21"
+                              height="21"
+                              viewBox="0 0 21 21"
+                              fill="none"
+                            >
+                              <path
+                                d="M8.47485 15.5583L3.41652 10.5L8.47485 5.44165"
+                                stroke="#6BAFB8"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                opacity="0.4"
+                                d="M17.583 10.5H3.55801"
+                                stroke="#6BAFB8"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                      <div class="tender-card">
+                        <div class="tender-header">
+                          <label
+                            class="form-check-label tender-number d-flex align-items-center"
+                            for="tender-card-three"
+                          >
+                            <input
+                              type="checkbox"
+                              class="form-check-input mt-0"
+                              id="tender-card-three"
+                            />
+                            <span>رقم/رمز المناقصة </span>
+                            <span class="meduim-black-14-text"
+                              >250739020709</span
+                            >
+                          </label>
+                          <div class="tender-actions">
+                            <button>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="17"
+                                height="16"
+                                viewBox="0 0 17 16"
+                                fill="none"
+                              >
+                                <path
+                                  d="M9.07976 13.8733C8.85309 13.9533 8.47976 13.9533 8.25309 13.8733C6.31976 13.2133 1.99976 10.46 1.99976 5.79332C1.99976 3.73332 3.65976 2.06665 5.70642 2.06665C6.91976 2.06665 7.99309 2.65332 8.66642 3.55998C9.33976 2.65332 10.4198 2.06665 11.6264 2.06665C13.6731 2.06665 15.3331 3.73332 15.3331 5.79332C15.3331 10.46 11.0131 13.2133 9.07976 13.8733Z"
+                                  stroke="#292D32"
+                                  stroke-width="1.5"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                />
+                              </svg>
+                            </button>
+                            <div class="dropdown">
+                              <button
+                                class="dropdown-toggle"
+                                type="button"
+                                id="dropdownMenuButton1"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                              >
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="14"
+                                  height="4"
+                                  viewBox="0 0 14 4"
+                                  fill="none"
+                                >
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M0.833496 2.00008C0.833496 0.987559 1.65431 0.166748 2.66683 0.166748C3.67935 0.166748 4.50016 0.987559 4.50016 2.00008C4.50016 3.0126 3.67935 3.83341 2.66683 3.83341C1.65431 3.83341 0.833496 3.0126 0.833496 2.00008ZM2.66683 1.16675C2.20659 1.16675 1.8335 1.53984 1.8335 2.00008C1.8335 2.46032 2.20659 2.83341 2.66683 2.83341C3.12707 2.83341 3.50016 2.46032 3.50016 2.00008C3.50016 1.53984 3.12707 1.16675 2.66683 1.16675Z"
+                                    fill="black"
+                                  />
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M5.50016 2.00008C5.50016 0.987559 6.32097 0.166748 7.3335 0.166748C8.34602 0.166748 9.16683 0.987559 9.16683 2.00008C9.16683 3.0126 8.34602 3.83341 7.3335 3.83341C6.32097 3.83341 5.50016 3.0126 5.50016 2.00008ZM7.3335 1.16675C6.87326 1.16675 6.50016 1.53984 6.50016 2.00008C6.50016 2.46032 6.87326 2.83341 7.3335 2.83341C7.79373 2.83341 8.16683 2.46032 8.16683 2.00008C8.16683 1.53984 7.79373 1.16675 7.3335 1.16675Z"
+                                    fill="black"
+                                  />
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M12.0002 0.166748C10.9876 0.166748 10.1668 0.987559 10.1668 2.00008C10.1668 3.0126 10.9876 3.83341 12.0002 3.83341C13.0127 3.83341 13.8335 3.0126 13.8335 2.00008C13.8335 0.987559 13.0127 0.166748 12.0002 0.166748ZM11.1668 2.00008C11.1668 1.53984 11.5399 1.16675 12.0002 1.16675C12.4604 1.16675 12.8335 1.53984 12.8335 2.00008C12.8335 2.46032 12.4604 2.83341 12.0002 2.83341C11.5399 2.83341 11.1668 2.46032 11.1668 2.00008Z"
+                                    fill="black"
+                                  />
+                                </svg>
+                              </button>
+                              <ul
+                                class="dropdown-menu"
+                                aria-labelledby="dropdownMenuButton1"
+                              >
+                                <li>
+                                  <a class="dropdown-item b-dash" href="#"
+                                    >option 1
+                                  </a>
+                                </li>
+                                <li>
+                                  <a class="dropdown-item" href="#">
+                                    option 2
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="tender-sections">
+                          <div
+                            class="tender-section d-flex align-items-start justify-content-between position-relative"
+                          >
+                            <div>
+                              <div
+                                class="d-lg-flex align-items-center tender-details"
+                              >
+                                <span class="tender-status">متاحه</span>
+                                <div>
+                                  <span class="sm-gray-text">تاريخ النشر</span>
+                                  <span class="meduim-black-14-text"
+                                    >05-12-2025</span
+                                  >
+                                </div>
+                              </div>
+
+                              <div class="tender-title">
+                                تجهيز المكاتب وأثاثها
+                              </div>
+                              <div class="tender-subtitle">منصة رابط النمو</div>
+                              <div class="tender-price">
+                                <span class="sm-gray-text">سعر الوثائق</span>
+                                <span class="meduim-black-14-text"
+                                  >200.50
+                                  <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="13"
+                                    height="17"
+                                    viewBox="0 0 13 17"
+                                    fill="none"
+                                  >
+                                    <path
+                                      d="M7.52626 3.01847C8.06877 2.36599 8.40218 2.07305 9.05702 1.7027V12.5678L7.52626 12.9067V3.01847Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 8.48092C12.7346 7.76323 12.7719 7.44425 12.8569 6.708L1.12319 9.43785C0.84494 10.1019 0.755374 10.4731 0.712494 11.1324L12.4172 8.48092Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 11.8088C12.7346 11.0912 12.7719 10.7722 12.8569 10.0359L7.58226 11.2321C7.54493 11.89 7.58781 12.2275 7.54493 12.8868L12.4172 11.8088Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 15.1363C12.7346 14.4186 12.7719 14.0996 12.8569 13.3634L8.04896 14.4816C7.80628 14.8405 7.65694 15.4386 7.54493 16.2142L12.4172 15.1363Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M4.78209 14.0032C5.24879 13.3852 5.73415 12.6077 6.07017 11.9697L0.410452 13.2841C0.132202 13.9482 0.0426358 14.3194 -0.000244141 14.9787L4.78209 14.0032Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M4.53941 2.10142C5.08192 1.44893 5.41532 1.156 6.07017 0.785645V12.0096L4.53941 12.3485V2.10142Z"
+                                      fill="black"
+                                    />
+                                  </svg>
+                                </span>
+                              </div>
+                            </div>
+
+                            <div class="d-flex justify-content-center">
+                              <div class="position-relative">
+                                <svg class="rotate-180" width="96" height="96">
+                                  <circle
+                                    cx="50"
+                                    cy="50"
+                                    r="42"
+                                    stroke="#F7F7F7"
+                                    stroke-width="4"
+                                    fill="none"
+                                  ></circle>
+                                  <circle
+                                    cx="50"
+                                    cy="50"
+                                    r="42"
+                                    stroke="#6BAFB8"
+                                    stroke-width="4"
+                                    fill="none"
+                                    stroke-dasharray="134.6 125.6"
+                                  ></circle>
+                                </svg>
+                                <div
+                                  class="position-absolute top-50 start-50 translate-middle text-center"
+                                >
+                                  <div>200</div>
+                                  <div>يوم</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="tender-section d-flex align-items-center justify-content-between position-relative company-details"
+                          >
+                            <div
+                              class="tender-company d-flex align-items-center"
+                            >
+                              <img
+                                src="images/company-logo.png"
+                                class="company-logo"
+                                alt="company"
+                              />
+                              <div>
+                                <span class="sm-gray-text">الجهة المعلنة</span>
+                                <div class="black-14-text">شركة الراجحي</div>
+                              </div>
+                            </div>
+                            <div class="pe-1">
+                              <span class="sm-gray-text">النشاط الأساسي</span>
+                              <div class="black-14-text">
+                                التصميم الداخلي والتجهيزات
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="tender-section d-flex align-items-center justify-content-between"
+                          >
+                            <div class="date-item d-flex align-items-center">
+                              <div class="date-icon">
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="16"
+                                  height="16"
+                                  viewBox="0 0 16 16"
+                                  fill="none"
+                                >
+                                  <path
+                                    d="M14.6663 7.99992C14.6663 11.6799 11.6797 14.6666 7.99967 14.6666C4.31967 14.6666 1.33301 11.6799 1.33301 7.99992C1.33301 4.31992 4.31967 1.33325 7.99967 1.33325C11.6797 1.33325 14.6663 4.31992 14.6663 7.99992Z"
+                                    fill="white"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                  <path
+                                    opacity="0.4"
+                                    d="M10.4732 10.1199L8.40651 8.88659C8.04651 8.67326 7.75317 8.15992 7.75317 7.73992V5.00659"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                </svg>
+                              </div>
+                              <div>
+                                <span class="sm-gray-text"
+                                  >الموعد النهائي لتقديم العروض</span
+                                >
+                                <div>
+                                  <span
+                                    class="meduim-black-12-text d-inline-block me-1"
+                                  >
+                                    04:30 pm
+                                  </span>
+                                  <span class="meduim-black-12-text">
+                                    05-12-2025
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="date-item d-flex align-items-center">
+                              <div class="date-icon">
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="16"
+                                  height="16"
+                                  viewBox="0 0 16 16"
+                                  fill="none"
+                                >
+                                  <path
+                                    d="M14.6663 7.99992C14.6663 11.6799 11.6797 14.6666 7.99967 14.6666C4.31967 14.6666 1.33301 11.6799 1.33301 7.99992C1.33301 4.31992 4.31967 1.33325 7.99967 1.33325C11.6797 1.33325 14.6663 4.31992 14.6663 7.99992Z"
+                                    fill="white"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                  <path
+                                    opacity="0.4"
+                                    d="M10.4732 10.1199L8.40651 8.88659C8.04651 8.67326 7.75317 8.15992 7.75317 7.73992V5.00659"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                </svg>
+                              </div>
+                              <div>
+                                <span class="sm-gray-text"
+                                  >تاريخ الاعلان عن النتائج</span
+                                >
+                                <div>
+                                  <span
+                                    class="meduim-black-12-text d-inline-block me-1"
+                                  >
+                                    09:00 am
+                                  </span>
+                                  <span class="meduim-black-12-text">
+                                    12-12-2025
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="tender-footer">
+                          <button class="btn-main btn-primary">التفاصيل</button>
+                          <button
+                            class="btn-main btn-primary-outline purchase-btn"
+                          >
+                            <span>شراء المناقصه</span>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="21"
+                              height="21"
+                              viewBox="0 0 21 21"
+                              fill="none"
+                            >
+                              <path
+                                d="M8.47485 15.5583L3.41652 10.5L8.47485 5.44165"
+                                stroke="#6BAFB8"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                opacity="0.4"
+                                d="M17.583 10.5H3.55801"
+                                stroke="#6BAFB8"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                      <div class="tender-card">
+                        <div class="tender-header">
+                          <label
+                            class="form-check-label tender-number d-flex align-items-center"
+                            for="tender-card-four"
+                          >
+                            <input
+                              type="checkbox"
+                              class="form-check-input mt-0"
+                              id="tender-card-four"
+                            />
+                            <span>رقم/رمز المناقصة </span>
+                            <span class="meduim-black-14-text"
+                              >250739020709</span
+                            >
+                          </label>
+                          <div class="tender-actions">
+                            <button>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="17"
+                                height="16"
+                                viewBox="0 0 17 16"
+                                fill="none"
+                              >
+                                <path
+                                  d="M9.07976 13.8733C8.85309 13.9533 8.47976 13.9533 8.25309 13.8733C6.31976 13.2133 1.99976 10.46 1.99976 5.79332C1.99976 3.73332 3.65976 2.06665 5.70642 2.06665C6.91976 2.06665 7.99309 2.65332 8.66642 3.55998C9.33976 2.65332 10.4198 2.06665 11.6264 2.06665C13.6731 2.06665 15.3331 3.73332 15.3331 5.79332C15.3331 10.46 11.0131 13.2133 9.07976 13.8733Z"
+                                  stroke="#292D32"
+                                  stroke-width="1.5"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                />
+                              </svg>
+                            </button>
+                            <div class="dropdown">
+                              <button
+                                class="dropdown-toggle"
+                                type="button"
+                                id="dropdownMenuButton1"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                              >
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="14"
+                                  height="4"
+                                  viewBox="0 0 14 4"
+                                  fill="none"
+                                >
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M0.833496 2.00008C0.833496 0.987559 1.65431 0.166748 2.66683 0.166748C3.67935 0.166748 4.50016 0.987559 4.50016 2.00008C4.50016 3.0126 3.67935 3.83341 2.66683 3.83341C1.65431 3.83341 0.833496 3.0126 0.833496 2.00008ZM2.66683 1.16675C2.20659 1.16675 1.8335 1.53984 1.8335 2.00008C1.8335 2.46032 2.20659 2.83341 2.66683 2.83341C3.12707 2.83341 3.50016 2.46032 3.50016 2.00008C3.50016 1.53984 3.12707 1.16675 2.66683 1.16675Z"
+                                    fill="black"
+                                  />
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M5.50016 2.00008C5.50016 0.987559 6.32097 0.166748 7.3335 0.166748C8.34602 0.166748 9.16683 0.987559 9.16683 2.00008C9.16683 3.0126 8.34602 3.83341 7.3335 3.83341C6.32097 3.83341 5.50016 3.0126 5.50016 2.00008ZM7.3335 1.16675C6.87326 1.16675 6.50016 1.53984 6.50016 2.00008C6.50016 2.46032 6.87326 2.83341 7.3335 2.83341C7.79373 2.83341 8.16683 2.46032 8.16683 2.00008C8.16683 1.53984 7.79373 1.16675 7.3335 1.16675Z"
+                                    fill="black"
+                                  />
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M12.0002 0.166748C10.9876 0.166748 10.1668 0.987559 10.1668 2.00008C10.1668 3.0126 10.9876 3.83341 12.0002 3.83341C13.0127 3.83341 13.8335 3.0126 13.8335 2.00008C13.8335 0.987559 13.0127 0.166748 12.0002 0.166748ZM11.1668 2.00008C11.1668 1.53984 11.5399 1.16675 12.0002 1.16675C12.4604 1.16675 12.8335 1.53984 12.8335 2.00008C12.8335 2.46032 12.4604 2.83341 12.0002 2.83341C11.5399 2.83341 11.1668 2.46032 11.1668 2.00008Z"
+                                    fill="black"
+                                  />
+                                </svg>
+                              </button>
+                              <ul
+                                class="dropdown-menu"
+                                aria-labelledby="dropdownMenuButton1"
+                              >
+                                <li>
+                                  <a class="dropdown-item b-dash" href="#"
+                                    >option 1
+                                  </a>
+                                </li>
+                                <li>
+                                  <a class="dropdown-item" href="#">
+                                    option 2
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="tender-sections">
+                          <div
+                            class="tender-section d-flex align-items-start justify-content-between position-relative"
+                          >
+                            <div>
+                              <div
+                                class="d-lg-flex align-items-center tender-details"
+                              >
+                                <span class="tender-status">متاحه</span>
+                                <div>
+                                  <span class="sm-gray-text">تاريخ النشر</span>
+                                  <span class="meduim-black-14-text"
+                                    >05-12-2025</span
+                                  >
+                                </div>
+                              </div>
+
+                              <div class="tender-title">
+                                تجهيز المكاتب وأثاثها
+                              </div>
+                              <div class="tender-subtitle">منصة رابط النمو</div>
+                              <div class="tender-price">
+                                <span class="sm-gray-text">سعر الوثائق</span>
+                                <span class="meduim-black-14-text"
+                                  >200.50
+                                  <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="13"
+                                    height="17"
+                                    viewBox="0 0 13 17"
+                                    fill="none"
+                                  >
+                                    <path
+                                      d="M7.52626 3.01847C8.06877 2.36599 8.40218 2.07305 9.05702 1.7027V12.5678L7.52626 12.9067V3.01847Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 8.48092C12.7346 7.76323 12.7719 7.44425 12.8569 6.708L1.12319 9.43785C0.84494 10.1019 0.755374 10.4731 0.712494 11.1324L12.4172 8.48092Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 11.8088C12.7346 11.0912 12.7719 10.7722 12.8569 10.0359L7.58226 11.2321C7.54493 11.89 7.58781 12.2275 7.54493 12.8868L12.4172 11.8088Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 15.1363C12.7346 14.4186 12.7719 14.0996 12.8569 13.3634L8.04896 14.4816C7.80628 14.8405 7.65694 15.4386 7.54493 16.2142L12.4172 15.1363Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M4.78209 14.0032C5.24879 13.3852 5.73415 12.6077 6.07017 11.9697L0.410452 13.2841C0.132202 13.9482 0.0426358 14.3194 -0.000244141 14.9787L4.78209 14.0032Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M4.53941 2.10142C5.08192 1.44893 5.41532 1.156 6.07017 0.785645V12.0096L4.53941 12.3485V2.10142Z"
+                                      fill="black"
+                                    />
+                                  </svg>
+                                </span>
+                              </div>
+                            </div>
+
+                            <div class="d-flex justify-content-center">
+                              <div class="position-relative">
+                                <svg class="rotate-180" width="96" height="96">
+                                  <circle
+                                    cx="50"
+                                    cy="50"
+                                    r="42"
+                                    stroke="#F7F7F7"
+                                    stroke-width="4"
+                                    fill="none"
+                                  ></circle>
+                                  <circle
+                                    cx="50"
+                                    cy="50"
+                                    r="42"
+                                    stroke="#6BAFB8"
+                                    stroke-width="4"
+                                    fill="none"
+                                    stroke-dasharray="134.6 125.6"
+                                  ></circle>
+                                </svg>
+                                <div
+                                  class="position-absolute top-50 start-50 translate-middle text-center"
+                                >
+                                  <div>200</div>
+                                  <div>يوم</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="tender-section d-flex align-items-center justify-content-between position-relative company-details"
+                          >
+                            <div
+                              class="tender-company d-flex align-items-center"
+                            >
+                              <img
+                                src="images/company-logo.png"
+                                class="company-logo"
+                                alt="company"
+                              />
+                              <div>
+                                <span class="sm-gray-text">الجهة المعلنة</span>
+                                <div class="black-14-text">شركة الراجحي</div>
+                              </div>
+                            </div>
+                            <div class="pe-1">
+                              <span class="sm-gray-text">النشاط الأساسي</span>
+                              <div class="black-14-text">
+                                التصميم الداخلي والتجهيزات
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="tender-section d-flex align-items-center justify-content-between"
+                          >
+                            <div class="date-item d-flex align-items-center">
+                              <div class="date-icon">
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="16"
+                                  height="16"
+                                  viewBox="0 0 16 16"
+                                  fill="none"
+                                >
+                                  <path
+                                    d="M14.6663 7.99992C14.6663 11.6799 11.6797 14.6666 7.99967 14.6666C4.31967 14.6666 1.33301 11.6799 1.33301 7.99992C1.33301 4.31992 4.31967 1.33325 7.99967 1.33325C11.6797 1.33325 14.6663 4.31992 14.6663 7.99992Z"
+                                    fill="white"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                  <path
+                                    opacity="0.4"
+                                    d="M10.4732 10.1199L8.40651 8.88659C8.04651 8.67326 7.75317 8.15992 7.75317 7.73992V5.00659"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                </svg>
+                              </div>
+                              <div>
+                                <span class="sm-gray-text"
+                                  >الموعد النهائي لتقديم العروض</span
+                                >
+                                <div>
+                                  <span
+                                    class="meduim-black-12-text d-inline-block me-1"
+                                  >
+                                    04:30 pm
+                                  </span>
+                                  <span class="meduim-black-12-text">
+                                    05-12-2025
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="date-item d-flex align-items-center">
+                              <div class="date-icon">
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="16"
+                                  height="16"
+                                  viewBox="0 0 16 16"
+                                  fill="none"
+                                >
+                                  <path
+                                    d="M14.6663 7.99992C14.6663 11.6799 11.6797 14.6666 7.99967 14.6666C4.31967 14.6666 1.33301 11.6799 1.33301 7.99992C1.33301 4.31992 4.31967 1.33325 7.99967 1.33325C11.6797 1.33325 14.6663 4.31992 14.6663 7.99992Z"
+                                    fill="white"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                  <path
+                                    opacity="0.4"
+                                    d="M10.4732 10.1199L8.40651 8.88659C8.04651 8.67326 7.75317 8.15992 7.75317 7.73992V5.00659"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                </svg>
+                              </div>
+                              <div>
+                                <span class="sm-gray-text"
+                                  >تاريخ الاعلان عن النتائج</span
+                                >
+                                <div>
+                                  <span
+                                    class="meduim-black-12-text d-inline-block me-1"
+                                  >
+                                    09:00 am
+                                  </span>
+                                  <span class="meduim-black-12-text">
+                                    12-12-2025
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="tender-footer">
+                          <button class="btn-main btn-primary">التفاصيل</button>
+                          <button
+                            class="btn-main btn-primary-outline purchase-btn"
+                          >
+                            <span>شراء المناقصه</span>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="21"
+                              height="21"
+                              viewBox="0 0 21 21"
+                              fill="none"
+                            >
+                              <path
+                                d="M8.47485 15.5583L3.41652 10.5L8.47485 5.44165"
+                                stroke="#6BAFB8"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                opacity="0.4"
+                                d="M17.583 10.5H3.55801"
+                                stroke="#6BAFB8"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                      <div class="tender-card">
+                        <div class="tender-header">
+                          <label
+                            class="form-check-label tender-number d-flex align-items-center"
+                            for="tender-card-five"
+                          >
+                            <input
+                              type="checkbox"
+                              class="form-check-input mt-0"
+                              id="tender-card-five"
+                            />
+                            <span>رقم/رمز المناقصة </span>
+                            <span class="meduim-black-14-text"
+                              >250739020709</span
+                            >
+                          </label>
+                          <div class="tender-actions">
+                            <button>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="17"
+                                height="16"
+                                viewBox="0 0 17 16"
+                                fill="none"
+                              >
+                                <path
+                                  d="M9.07976 13.8733C8.85309 13.9533 8.47976 13.9533 8.25309 13.8733C6.31976 13.2133 1.99976 10.46 1.99976 5.79332C1.99976 3.73332 3.65976 2.06665 5.70642 2.06665C6.91976 2.06665 7.99309 2.65332 8.66642 3.55998C9.33976 2.65332 10.4198 2.06665 11.6264 2.06665C13.6731 2.06665 15.3331 3.73332 15.3331 5.79332C15.3331 10.46 11.0131 13.2133 9.07976 13.8733Z"
+                                  stroke="#292D32"
+                                  stroke-width="1.5"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                />
+                              </svg>
+                            </button>
+                            <div class="dropdown">
+                              <button
+                                class="dropdown-toggle"
+                                type="button"
+                                id="dropdownMenuButton1"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                              >
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="14"
+                                  height="4"
+                                  viewBox="0 0 14 4"
+                                  fill="none"
+                                >
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M0.833496 2.00008C0.833496 0.987559 1.65431 0.166748 2.66683 0.166748C3.67935 0.166748 4.50016 0.987559 4.50016 2.00008C4.50016 3.0126 3.67935 3.83341 2.66683 3.83341C1.65431 3.83341 0.833496 3.0126 0.833496 2.00008ZM2.66683 1.16675C2.20659 1.16675 1.8335 1.53984 1.8335 2.00008C1.8335 2.46032 2.20659 2.83341 2.66683 2.83341C3.12707 2.83341 3.50016 2.46032 3.50016 2.00008C3.50016 1.53984 3.12707 1.16675 2.66683 1.16675Z"
+                                    fill="black"
+                                  />
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M5.50016 2.00008C5.50016 0.987559 6.32097 0.166748 7.3335 0.166748C8.34602 0.166748 9.16683 0.987559 9.16683 2.00008C9.16683 3.0126 8.34602 3.83341 7.3335 3.83341C6.32097 3.83341 5.50016 3.0126 5.50016 2.00008ZM7.3335 1.16675C6.87326 1.16675 6.50016 1.53984 6.50016 2.00008C6.50016 2.46032 6.87326 2.83341 7.3335 2.83341C7.79373 2.83341 8.16683 2.46032 8.16683 2.00008C8.16683 1.53984 7.79373 1.16675 7.3335 1.16675Z"
+                                    fill="black"
+                                  />
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M12.0002 0.166748C10.9876 0.166748 10.1668 0.987559 10.1668 2.00008C10.1668 3.0126 10.9876 3.83341 12.0002 3.83341C13.0127 3.83341 13.8335 3.0126 13.8335 2.00008C13.8335 0.987559 13.0127 0.166748 12.0002 0.166748ZM11.1668 2.00008C11.1668 1.53984 11.5399 1.16675 12.0002 1.16675C12.4604 1.16675 12.8335 1.53984 12.8335 2.00008C12.8335 2.46032 12.4604 2.83341 12.0002 2.83341C11.5399 2.83341 11.1668 2.46032 11.1668 2.00008Z"
+                                    fill="black"
+                                  />
+                                </svg>
+                              </button>
+                              <ul
+                                class="dropdown-menu"
+                                aria-labelledby="dropdownMenuButton1"
+                              >
+                                <li>
+                                  <a class="dropdown-item b-dash" href="#"
+                                    >option 1
+                                  </a>
+                                </li>
+                                <li>
+                                  <a class="dropdown-item" href="#">
+                                    option 2
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="tender-sections">
+                          <div
+                            class="tender-section d-flex align-items-start justify-content-between position-relative"
+                          >
+                            <div>
+                              <div
+                                class="d-lg-flex align-items-center tender-details"
+                              >
+                                <span class="tender-status">متاحه</span>
+                                <div>
+                                  <span class="sm-gray-text">تاريخ النشر</span>
+                                  <span class="meduim-black-14-text"
+                                    >05-12-2025</span
+                                  >
+                                </div>
+                              </div>
+
+                              <div class="tender-title">
+                                تجهيز المكاتب وأثاثها
+                              </div>
+                              <div class="tender-subtitle">منصة رابط النمو</div>
+                              <div class="tender-price">
+                                <span class="sm-gray-text">سعر الوثائق</span>
+                                <span class="meduim-black-14-text"
+                                  >200.50
+                                  <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="13"
+                                    height="17"
+                                    viewBox="0 0 13 17"
+                                    fill="none"
+                                  >
+                                    <path
+                                      d="M7.52626 3.01847C8.06877 2.36599 8.40218 2.07305 9.05702 1.7027V12.5678L7.52626 12.9067V3.01847Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 8.48092C12.7346 7.76323 12.7719 7.44425 12.8569 6.708L1.12319 9.43785C0.84494 10.1019 0.755374 10.4731 0.712494 11.1324L12.4172 8.48092Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 11.8088C12.7346 11.0912 12.7719 10.7722 12.8569 10.0359L7.58226 11.2321C7.54493 11.89 7.58781 12.2275 7.54493 12.8868L12.4172 11.8088Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 15.1363C12.7346 14.4186 12.7719 14.0996 12.8569 13.3634L8.04896 14.4816C7.80628 14.8405 7.65694 15.4386 7.54493 16.2142L12.4172 15.1363Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M4.78209 14.0032C5.24879 13.3852 5.73415 12.6077 6.07017 11.9697L0.410452 13.2841C0.132202 13.9482 0.0426358 14.3194 -0.000244141 14.9787L4.78209 14.0032Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M4.53941 2.10142C5.08192 1.44893 5.41532 1.156 6.07017 0.785645V12.0096L4.53941 12.3485V2.10142Z"
+                                      fill="black"
+                                    />
+                                  </svg>
+                                </span>
+                              </div>
+                            </div>
+
+                            <div class="d-flex justify-content-center">
+                              <div class="position-relative">
+                                <svg class="rotate-180" width="96" height="96">
+                                  <circle
+                                    cx="50"
+                                    cy="50"
+                                    r="42"
+                                    stroke="#F7F7F7"
+                                    stroke-width="4"
+                                    fill="none"
+                                  ></circle>
+                                  <circle
+                                    cx="50"
+                                    cy="50"
+                                    r="42"
+                                    stroke="#6BAFB8"
+                                    stroke-width="4"
+                                    fill="none"
+                                    stroke-dasharray="134.6 125.6"
+                                  ></circle>
+                                </svg>
+                                <div
+                                  class="position-absolute top-50 start-50 translate-middle text-center"
+                                >
+                                  <div>200</div>
+                                  <div>يوم</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="tender-section d-flex align-items-center justify-content-between position-relative company-details"
+                          >
+                            <div
+                              class="tender-company d-flex align-items-center"
+                            >
+                              <img
+                                src="images/company-logo.png"
+                                class="company-logo"
+                                alt="company"
+                              />
+                              <div>
+                                <span class="sm-gray-text">الجهة المعلنة</span>
+                                <div class="black-14-text">شركة الراجحي</div>
+                              </div>
+                            </div>
+                            <div class="pe-1">
+                              <span class="sm-gray-text">النشاط الأساسي</span>
+                              <div class="black-14-text">
+                                التصميم الداخلي والتجهيزات
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="tender-section d-flex align-items-center justify-content-between"
+                          >
+                            <div class="date-item d-flex align-items-center">
+                              <div class="date-icon">
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="16"
+                                  height="16"
+                                  viewBox="0 0 16 16"
+                                  fill="none"
+                                >
+                                  <path
+                                    d="M14.6663 7.99992C14.6663 11.6799 11.6797 14.6666 7.99967 14.6666C4.31967 14.6666 1.33301 11.6799 1.33301 7.99992C1.33301 4.31992 4.31967 1.33325 7.99967 1.33325C11.6797 1.33325 14.6663 4.31992 14.6663 7.99992Z"
+                                    fill="white"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                  <path
+                                    opacity="0.4"
+                                    d="M10.4732 10.1199L8.40651 8.88659C8.04651 8.67326 7.75317 8.15992 7.75317 7.73992V5.00659"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                </svg>
+                              </div>
+                              <div>
+                                <span class="sm-gray-text"
+                                  >الموعد النهائي لتقديم العروض</span
+                                >
+                                <div>
+                                  <span
+                                    class="meduim-black-12-text d-inline-block me-1"
+                                  >
+                                    04:30 pm
+                                  </span>
+                                  <span class="meduim-black-12-text">
+                                    05-12-2025
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="date-item d-flex align-items-center">
+                              <div class="date-icon">
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="16"
+                                  height="16"
+                                  viewBox="0 0 16 16"
+                                  fill="none"
+                                >
+                                  <path
+                                    d="M14.6663 7.99992C14.6663 11.6799 11.6797 14.6666 7.99967 14.6666C4.31967 14.6666 1.33301 11.6799 1.33301 7.99992C1.33301 4.31992 4.31967 1.33325 7.99967 1.33325C11.6797 1.33325 14.6663 4.31992 14.6663 7.99992Z"
+                                    fill="white"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                  <path
+                                    opacity="0.4"
+                                    d="M10.4732 10.1199L8.40651 8.88659C8.04651 8.67326 7.75317 8.15992 7.75317 7.73992V5.00659"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                </svg>
+                              </div>
+                              <div>
+                                <span class="sm-gray-text"
+                                  >تاريخ الاعلان عن النتائج</span
+                                >
+                                <div>
+                                  <span
+                                    class="meduim-black-12-text d-inline-block me-1"
+                                  >
+                                    09:00 am
+                                  </span>
+                                  <span class="meduim-black-12-text">
+                                    12-12-2025
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="tender-footer">
+                          <button class="btn-main btn-primary">التفاصيل</button>
+                          <button
+                            class="btn-main btn-primary-outline purchase-btn"
+                          >
+                            <span>شراء المناقصه</span>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="21"
+                              height="21"
+                              viewBox="0 0 21 21"
+                              fill="none"
+                            >
+                              <path
+                                d="M8.47485 15.5583L3.41652 10.5L8.47485 5.44165"
+                                stroke="#6BAFB8"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                opacity="0.4"
+                                d="M17.583 10.5H3.55801"
+                                stroke="#6BAFB8"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                      <div class="tender-card">
+                        <div class="tender-header">
+                          <label
+                            class="form-check-label tender-number d-flex align-items-center"
+                            for="tender-card-sex"
+                          >
+                            <input
+                              type="checkbox"
+                              class="form-check-input mt-0"
+                              id="tender-card-sex"
+                            />
+                            <span>رقم/رمز المناقصة </span>
+                            <span class="meduim-black-14-text"
+                              >250739020709</span
+                            >
+                          </label>
+                          <div class="tender-actions">
+                            <button>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="17"
+                                height="16"
+                                viewBox="0 0 17 16"
+                                fill="none"
+                              >
+                                <path
+                                  d="M9.07976 13.8733C8.85309 13.9533 8.47976 13.9533 8.25309 13.8733C6.31976 13.2133 1.99976 10.46 1.99976 5.79332C1.99976 3.73332 3.65976 2.06665 5.70642 2.06665C6.91976 2.06665 7.99309 2.65332 8.66642 3.55998C9.33976 2.65332 10.4198 2.06665 11.6264 2.06665C13.6731 2.06665 15.3331 3.73332 15.3331 5.79332C15.3331 10.46 11.0131 13.2133 9.07976 13.8733Z"
+                                  stroke="#292D32"
+                                  stroke-width="1.5"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                />
+                              </svg>
+                            </button>
+                            <div class="dropdown">
+                              <button
+                                class="dropdown-toggle"
+                                type="button"
+                                id="dropdownMenuButton1"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                              >
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="14"
+                                  height="4"
+                                  viewBox="0 0 14 4"
+                                  fill="none"
+                                >
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M0.833496 2.00008C0.833496 0.987559 1.65431 0.166748 2.66683 0.166748C3.67935 0.166748 4.50016 0.987559 4.50016 2.00008C4.50016 3.0126 3.67935 3.83341 2.66683 3.83341C1.65431 3.83341 0.833496 3.0126 0.833496 2.00008ZM2.66683 1.16675C2.20659 1.16675 1.8335 1.53984 1.8335 2.00008C1.8335 2.46032 2.20659 2.83341 2.66683 2.83341C3.12707 2.83341 3.50016 2.46032 3.50016 2.00008C3.50016 1.53984 3.12707 1.16675 2.66683 1.16675Z"
+                                    fill="black"
+                                  />
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M5.50016 2.00008C5.50016 0.987559 6.32097 0.166748 7.3335 0.166748C8.34602 0.166748 9.16683 0.987559 9.16683 2.00008C9.16683 3.0126 8.34602 3.83341 7.3335 3.83341C6.32097 3.83341 5.50016 3.0126 5.50016 2.00008ZM7.3335 1.16675C6.87326 1.16675 6.50016 1.53984 6.50016 2.00008C6.50016 2.46032 6.87326 2.83341 7.3335 2.83341C7.79373 2.83341 8.16683 2.46032 8.16683 2.00008C8.16683 1.53984 7.79373 1.16675 7.3335 1.16675Z"
+                                    fill="black"
+                                  />
+                                  <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M12.0002 0.166748C10.9876 0.166748 10.1668 0.987559 10.1668 2.00008C10.1668 3.0126 10.9876 3.83341 12.0002 3.83341C13.0127 3.83341 13.8335 3.0126 13.8335 2.00008C13.8335 0.987559 13.0127 0.166748 12.0002 0.166748ZM11.1668 2.00008C11.1668 1.53984 11.5399 1.16675 12.0002 1.16675C12.4604 1.16675 12.8335 1.53984 12.8335 2.00008C12.8335 2.46032 12.4604 2.83341 12.0002 2.83341C11.5399 2.83341 11.1668 2.46032 11.1668 2.00008Z"
+                                    fill="black"
+                                  />
+                                </svg>
+                              </button>
+                              <ul
+                                class="dropdown-menu"
+                                aria-labelledby="dropdownMenuButton1"
+                              >
+                                <li>
+                                  <a class="dropdown-item b-dash" href="#"
+                                    >option 1
+                                  </a>
+                                </li>
+                                <li>
+                                  <a class="dropdown-item" href="#">
+                                    option 2
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="tender-sections">
+                          <div
+                            class="tender-section d-flex align-items-start justify-content-between position-relative"
+                          >
+                            <div>
+                              <div
+                                class="d-lg-flex align-items-center tender-details"
+                              >
+                                <span class="tender-status">متاحه</span>
+                                <div>
+                                  <span class="sm-gray-text">تاريخ النشر</span>
+                                  <span class="meduim-black-14-text"
+                                    >05-12-2025</span
+                                  >
+                                </div>
+                              </div>
+
+                              <div class="tender-title">
+                                تجهيز المكاتب وأثاثها
+                              </div>
+                              <div class="tender-subtitle">منصة رابط النمو</div>
+                              <div class="tender-price">
+                                <span class="sm-gray-text">سعر الوثائق</span>
+                                <span class="meduim-black-14-text"
+                                  >200.50
+                                  <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="13"
+                                    height="17"
+                                    viewBox="0 0 13 17"
+                                    fill="none"
+                                  >
+                                    <path
+                                      d="M7.52626 3.01847C8.06877 2.36599 8.40218 2.07305 9.05702 1.7027V12.5678L7.52626 12.9067V3.01847Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 8.48092C12.7346 7.76323 12.7719 7.44425 12.8569 6.708L1.12319 9.43785C0.84494 10.1019 0.755374 10.4731 0.712494 11.1324L12.4172 8.48092Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 11.8088C12.7346 11.0912 12.7719 10.7722 12.8569 10.0359L7.58226 11.2321C7.54493 11.89 7.58781 12.2275 7.54493 12.8868L12.4172 11.8088Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M12.4172 15.1363C12.7346 14.4186 12.7719 14.0996 12.8569 13.3634L8.04896 14.4816C7.80628 14.8405 7.65694 15.4386 7.54493 16.2142L12.4172 15.1363Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M4.78209 14.0032C5.24879 13.3852 5.73415 12.6077 6.07017 11.9697L0.410452 13.2841C0.132202 13.9482 0.0426358 14.3194 -0.000244141 14.9787L4.78209 14.0032Z"
+                                      fill="black"
+                                    />
+                                    <path
+                                      d="M4.53941 2.10142C5.08192 1.44893 5.41532 1.156 6.07017 0.785645V12.0096L4.53941 12.3485V2.10142Z"
+                                      fill="black"
+                                    />
+                                  </svg>
+                                </span>
+                              </div>
+                            </div>
+
+                            <div class="d-flex justify-content-center">
+                              <div class="position-relative">
+                                <svg class="rotate-180" width="96" height="96">
+                                  <circle
+                                    cx="50"
+                                    cy="50"
+                                    r="42"
+                                    stroke="#F7F7F7"
+                                    stroke-width="4"
+                                    fill="none"
+                                  ></circle>
+                                  <circle
+                                    cx="50"
+                                    cy="50"
+                                    r="42"
+                                    stroke="#6BAFB8"
+                                    stroke-width="4"
+                                    fill="none"
+                                    stroke-dasharray="134.6 125.6"
+                                  ></circle>
+                                </svg>
+                                <div
+                                  class="position-absolute top-50 start-50 translate-middle text-center"
+                                >
+                                  <div>200</div>
+                                  <div>يوم</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="tender-section d-flex align-items-center justify-content-between position-relative company-details"
+                          >
+                            <div
+                              class="tender-company d-flex align-items-center"
+                            >
+                              <img
+                                src="images/company-logo.png"
+                                class="company-logo"
+                                alt="company"
+                              />
+                              <div>
+                                <span class="sm-gray-text">الجهة المعلنة</span>
+                                <div class="black-14-text">شركة الراجحي</div>
+                              </div>
+                            </div>
+                            <div class="pe-1">
+                              <span class="sm-gray-text">النشاط الأساسي</span>
+                              <div class="black-14-text">
+                                التصميم الداخلي والتجهيزات
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            class="tender-section d-flex align-items-center justify-content-between"
+                          >
+                            <div class="date-item d-flex align-items-center">
+                              <div class="date-icon">
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="16"
+                                  height="16"
+                                  viewBox="0 0 16 16"
+                                  fill="none"
+                                >
+                                  <path
+                                    d="M14.6663 7.99992C14.6663 11.6799 11.6797 14.6666 7.99967 14.6666C4.31967 14.6666 1.33301 11.6799 1.33301 7.99992C1.33301 4.31992 4.31967 1.33325 7.99967 1.33325C11.6797 1.33325 14.6663 4.31992 14.6663 7.99992Z"
+                                    fill="white"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                  <path
+                                    opacity="0.4"
+                                    d="M10.4732 10.1199L8.40651 8.88659C8.04651 8.67326 7.75317 8.15992 7.75317 7.73992V5.00659"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                </svg>
+                              </div>
+                              <div>
+                                <span class="sm-gray-text"
+                                  >الموعد النهائي لتقديم العروض</span
+                                >
+                                <div>
+                                  <span
+                                    class="meduim-black-12-text d-inline-block me-1"
+                                  >
+                                    04:30 pm
+                                  </span>
+                                  <span class="meduim-black-12-text">
+                                    05-12-2025
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="date-item d-flex align-items-center">
+                              <div class="date-icon">
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="16"
+                                  height="16"
+                                  viewBox="0 0 16 16"
+                                  fill="none"
+                                >
+                                  <path
+                                    d="M14.6663 7.99992C14.6663 11.6799 11.6797 14.6666 7.99967 14.6666C4.31967 14.6666 1.33301 11.6799 1.33301 7.99992C1.33301 4.31992 4.31967 1.33325 7.99967 1.33325C11.6797 1.33325 14.6663 4.31992 14.6663 7.99992Z"
+                                    fill="white"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                  <path
+                                    opacity="0.4"
+                                    d="M10.4732 10.1199L8.40651 8.88659C8.04651 8.67326 7.75317 8.15992 7.75317 7.73992V5.00659"
+                                    stroke="#0C2030"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                  />
+                                </svg>
+                              </div>
+                              <div>
+                                <span class="sm-gray-text"
+                                  >تاريخ الاعلان عن النتائج</span
+                                >
+                                <div>
+                                  <span
+                                    class="meduim-black-12-text d-inline-block me-1"
+                                  >
+                                    09:00 am
+                                  </span>
+                                  <span class="meduim-black-12-text">
+                                    12-12-2025
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="tender-footer">
+                          <button class="btn-main btn-primary">التفاصيل</button>
+                          <button
+                            class="btn-main btn-primary-outline purchase-btn"
+                          >
+                            <span>شراء المناقصه</span>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="21"
+                              height="21"
+                              viewBox="0 0 21 21"
+                              fill="none"
+                            >
+                              <path
+                                d="M8.47485 15.5583L3.41652 10.5L8.47485 5.44165"
+                                stroke="#6BAFB8"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                opacity="0.4"
+                                d="M17.583 10.5H3.55801"
+                                stroke="#6BAFB8"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Pagination -->
+                  <nav
+                    aria-label="Page navigation"
+                    class="d-flex justify-content-center"
+                  >
+                    <ul class="pagination">
+                      <li class="page-item">
+                        <a class="page-link" href="#" aria-label="Previous">
+                          <span aria-hidden="true"
+                            ><svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="21"
+                              height="20"
+                              viewBox="0 0 21 20"
+                              fill="none"
+                            >
+                              <path
+                                d="M12.5249 15.0586L17.5832 10.0002L12.5249 4.94189"
+                                stroke="#0C2030"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                opacity="0.4"
+                                d="M3.41675 10H17.4417"
+                                stroke="#0C2030"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </span>
+                        </a>
+                      </li>
+                      <li class="page-item">
+                        <span class="page-link">...</span>
+                      </li>
+                      <li class="page-item">
+                        <a class="page-link" href="#">3</a>
+                      </li>
+                      <li class="page-item">
+                        <a class="page-link" href="#">2</a>
+                      </li>
+                      <li class="page-item">
+                        <a class="page-link" href="#">1</a>
+                      </li>
+                      <li class="page-item">
+                        <a class="page-link" href="#" aria-label="Next">
+                          <span aria-hidden="true"
+                            ><svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="21"
+                              height="20"
+                              viewBox="0 0 21 20"
+                              fill="none"
+                            >
+                              <path
+                                d="M8.4751 15.0586L3.41676 10.0002L8.4751 4.94189"
+                                stroke="#0C2030"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              ></path>
+                              <path
+                                opacity="0.4"
+                                d="M17.5833 10H3.55825"
+                                stroke="#0C2030"
+                                stroke-width="1.5"
+                                stroke-miterlimit="10"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              ></path>
+                            </svg>
+                          </span>
+                        </a>
+                      </li>
+                    </ul>
+                  </nav>
+                </div>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="nav-tender"
+                role="tabpanel"
+                aria-labelledby="nav-tender-tab"
+              ></div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="tab-pane fade"
+          id="nav-consultation"
+          role="tabpanel"
+          aria-labelledby="nav-consultation-tab"
+        ></div>
+        <div
+          class="tab-pane fade"
+          id="nav-competetive"
+          role="tabpanel"
+          aria-labelledby="nav-competetive-tab"
+        ></div>
+        <div
+          class="tab-pane fade"
+          id="nav-fav"
+          role="tabpanel"
+          aria-labelledby="nav-fav-tab"
+        ></div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script type="module" src="js/main.js"></script>
+    <script>
+      function handleTabOverflow() {
+        const container = document.getElementById("tabsContainer"); // Tabs container
+        const moreBtn = document.getElementById("moreMenuBtn"); // "..." button
+        const dropdownMenu = document.getElementById("moreMenu"); // Dropdown menu
+        const tabs = Array.from(
+          container.getElementsByClassName("nav-link")
+        ).filter((tab) => !tab.classList.contains("more-btn"));
+
+        let containerWidth = container.clientWidth; // Available width
+        let totalWidth = moreBtn.offsetWidth; // Start with `...` button width
+        let hiddenTabs = [];
+
+        dropdownMenu.innerHTML = ""; // Clear previous dropdown items
+        tabs.forEach((tab) => (tab.style.display = "inline-flex")); // Reset all tabs
+
+        for (let tab of tabs) {
+          totalWidth += tab.offsetWidth;
+          if (totalWidth > containerWidth) {
+            tab.style.display = "none"; // Hide tab
+            hiddenTabs.push(tab);
+          }
+        }
+
+        // Handle dropdown menu
+        if (hiddenTabs.length > 0) {
+          moreBtn.style.display = "inline-flex"; // Show `...` button
+          hiddenTabs.forEach((tab) => {
+            let dropdownItem = document.createElement("button");
+            dropdownItem.className = "dropdown-item";
+            dropdownItem.textContent = tab.textContent;
+            dropdownItem.onclick = () => {
+              tab.click();
+              handleTabOverflow(); // Ensure UI updates
+            };
+            dropdownMenu.appendChild(dropdownItem);
+          });
+        } else {
+          moreBtn.style.display = "none"; // Hide `...` button if no hidden tabs
+        }
+      }
+
+      // Toggle dropdown visibility
+      function toggleDropdown() {
+        document.getElementById("moreMenu").classList.toggle("show");
+      }
+
+      // Ensure it runs on load and resize
+      window.addEventListener("resize", handleTabOverflow);
+      window.addEventListener("load", handleTabOverflow);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        document.querySelectorAll(".purchase-btn").forEach((btn) => {
+          btn.addEventListener("click", function () {
+            if (this.classList.contains("done")) return;
+
+            this.classList.add("done");
+
+            this.innerHTML = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+          <path d="M12.6757 0.5C3.44497 0.5 -2.32423 10.5 2.29114 18.5C6.90649 26.5 18.4449 26.5 23.0602 18.5C24.1127 16.6758 24.6667 14.6064 24.6667 12.5C24.6598 5.87548 19.2953 0.507003 12.6757 0.5ZM17.9402 10.3838L11.4835 16.8454C11.1232 17.2064 10.5386 17.2064 10.1783 16.8454L7.41116 14.0762C6.90879 13.5734 7.13864 12.715 7.82488 12.531C8.14337 12.4456 8.48319 12.5367 8.71634 12.77L10.8309 14.8873L16.635 9.07769C17.1374 8.57495 17.9952 8.80497 18.1791 9.49172C18.2644 9.81045 18.1734 10.1505 17.9402 10.3838Z" fill="#00D252"/>
+        </svg>
+        <span>تم شراء المناقصه</span>
+      `;
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
