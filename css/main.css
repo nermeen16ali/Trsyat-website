@@ -425,6 +425,9 @@ body {
 .why-section{
   padding-block: 80px;
 }
+.why-section .section-top{
+  max-width: 84%;
+}
 .benefits-list li{
   gap: 32px;
 }
