@@ -1,30 +1,22 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const favoriteButtons = document.querySelectorAll(".tender-actions > button");
-
-  favoriteButtons.forEach((btn) => {
-    btn.addEventListener("click", function () {
-      const svg = this.querySelector("svg path");
-      const isActive = this.classList.toggle("active");
-
-      if (isActive) {
-        // Heart filled (active state)
-        svg.setAttribute("fill", "#ef4444");
-        svg.setAttribute("stroke", "#ef4444");
-      } else {
-        // Heart outline (default state)
-        svg.setAttribute("fill", "none");
-        svg.setAttribute("stroke", "#292D32");
-      }
-    });
-  });
   document.addEventListener("scroll", () => {
     const navbar = document.querySelector(".navbar");
+    const isMobile = window.innerWidth <= 768;
+
     if (window.scrollY > 64) {
       navbar.style.padding = "12px 12px 10px";
+      navbar.style.background = "rgba(255, 255, 255, 0.91)";
+      navbar.style.boxShadow = "0px 21px 19px 0px #5e6d8c08";
+      navbar.style.backdropFilter = "blur(15px)";
+      navbar.style.webkitBackdropFilter = "blur(15px)";
     } else {
-      navbar.style.padding = "24px 12px 10px";
+      const topPadding = isMobile ? "24px" : "48px";
+      navbar.style.padding = `${topPadding} 12px 10px`;
+      navbar.style.background = "white";
+      navbar.style.boxShadow = "none";
+      navbar.style.backdropFilter = "none";
+      navbar.style.webkitBackdropFilter = "none";
     }
   });
-  
-  
 });
+
