@@ -54,7 +54,7 @@ a{
 /* Default global usage */
 body {
   font-family: "Expo Arabic", "Cairo", sans-serif;
-  font-weight: 350;
+  font-weight: 400;
   background-color: var(--white-color);
   direction: rtl;
   overflow-x:hidden;
