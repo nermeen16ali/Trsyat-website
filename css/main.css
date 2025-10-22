@@ -54,7 +54,7 @@ a{
 /* Default global usage */
 body {
   font-family: "Expo Arabic", "Cairo", sans-serif;
-  font-weight: 400;
+  font-weight: 350;
   background-color: var(--white-color);
   direction: rtl;
   overflow-x:hidden;
@@ -215,7 +215,7 @@ button{
   z-index: 2;
   text-align: center;
   gap: 24px;
-  max-width: 842px;
+  max-width: 880px;
 }
 .hero-section h1{
   font-size: 54px;
@@ -276,13 +276,12 @@ button{
   border: 1px solid #F2F2F2;
   border-radius: 16px;
   padding: 24px 24px 36px;
+  height: 100%;
 }
 .services-text p{
   font-size: 19px;
   color: var(--black-color);
   line-height: 160%;
-}
-.services-text p:last-of-type{
   margin-bottom: 40px;
 }
 .services-text p span{
@@ -366,6 +365,9 @@ button{
   padding-block: 105px;
   background: #F3F5F7;
 }
+.provided-services .section-top{
+  max-width: 860px;
+}
 .section-decoration{
   top: 0;
   right: 0;
@@ -378,7 +380,7 @@ button{
   background-color: var(--white-color);
   margin-top: 24px;
   border: 1px solid #F2F2F2;
-  min-height: 475px;
+  min-height: 427px;
 }
 .service-card h3{
   font-size: 24px;
@@ -401,7 +403,7 @@ button{
   /* margin-top: 24px; */
 }
 .col-md-6 .service-card{
-  min-height: 497px;
+  min-height: 449px;
 }
 .col-md-6 .soon-part{
   height: 244px;
@@ -426,20 +428,23 @@ button{
   margin-bottom: 48px;
 }
 .provided-services .section-top p{
-  max-width:82%;
+  max-width: 88%;
   margin-inline: auto;
 }
 .why-section{
   padding-block: 80px;
 }
 .why-section .section-top{
-  max-width: 84%;
+  max-width: 932px;
+}
+.benefits-list{
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 .benefits-list li{
   gap: 32px;
-}
-.benefits-list li:not(:last-child){
-  margin-bottom: 31px;
 }
 .benefit-icon{
   background-color: var(--primary-base-color);
@@ -471,6 +476,10 @@ button{
 }
 .blog-card{
   margin-bottom: 27px;
+}
+.blog-card .section-description{
+  line-height: 21.8px;
+  letter-spacing: -0.09px;
 }
 .blog-card-img{
   padding: 4px;
@@ -584,6 +593,12 @@ button{
   font-weight: 700;
   line-height: 140%;
   margin-block:12px 20px;
+  max-width: 590px;
+}
+.contact-text p:not(.bold-text){
+  font-size: 21px;
+  line-height: 150%;
+  max-width: 560px;
 }
 .whatsapp-btn{
   display: block;
