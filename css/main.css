@@ -49,7 +49,9 @@ a{
   --black-color: #000000;
   --text-black-color: #060B13;
   --primary-color: #397D86;
+  --primary-color-alt: #28736E;
   --primary-base-color: #6BAFB8;
+  --orange-color: #FF6600;
 }
 /* Default global usage */
 body {
@@ -68,6 +70,12 @@ h1,h2, h4{
 .colored-section{
   background-color: #075654;
   color: var(--white-color);
+}
+.orange{
+  color: var(--orange-color);
+}
+.bg-prim-alt{
+  background: var(--primary-color-alt);
 }
 .colored-section .section-title{
   color: var(--white-color);
@@ -144,6 +152,24 @@ button{
 }
 .navbar > * {
   font-size: 14px;
+}
+.navbar .dropdown-menu{
+  padding: 9.5px 24px 15.5px;
+}
+.navbar .dropdown-menu .dropdown-item{
+  padding-inline: 0;
+  color: #A1A1A1;
+  font-size: 12px;
+  line-height: 150%;
+  padding-block: 8.5px;
+  transition: all 0.3s ease;
+}
+.navbar .dropdown-menu li:not(:last-child){
+  border-bottom: 1px solid #F2F2F2;
+}
+.navbar .dropdown-menu .dropdown-item:hover{
+  background-color: unset;
+  color: var(--text-black-color);
 }
 .main-content {
   background-color: var(--white-color);
@@ -707,11 +733,89 @@ footer .row + p{
 .register-service{
   padding-block: 80px;
 }
+/* ============================
+   Suitable Plans
+   ============================ */
+.section-nav{
+  background-color: #F6F6F6;
+  border-radius: 12px;
+  width: fit-content;
+  margin-bottom: 48px;
+}
+.section-nav a{
+  flex: 1;
+  text-align: center;
+  white-space: nowrap;
+  color: var(--black-color);
+  font-size: 20px;
+  letter-spacing: -0.18px;
+  line-height: 23.8px;
+  padding: 22px;
+}
+.features-table {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05);
+}
 
+.features-table th {
+  background-color: #f6f6f6;
+  color: #1e1e1e;
+  font-weight: 600;
+  text-align: center;
+  padding: 16px;
+}
 
+.features-table td {
+  text-align: center;
+  padding: 16px;
+  vertical-align: middle;
+  border-top: 1px solid #eee;
+}
 
+.features-table td:first-child {
+  text-align: right;
+  font-weight: 500;
+  color: #333;
+  width: 35%;
+}
 
+.features-table .bi-check-circle-fill {
+  color: #14ae5c;
+  font-size: 20px;
+}
 
+.features-table .bi-x-circle-fill {
+  color: #d93f21;
+  font-size: 20px;
+}
+
+.plan-btn {
+  background-color: #e8f2ef;
+  color: #14ae5c;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.plan-btn:hover {
+  background-color: #14ae5c;
+  color: #fff;
+}
+
+.table-footer td {
+  background: #f6f6f6;
+  border-top: none;
+}
+
+@media (max-width: 768px) {
+  .features-table {
+    font-size: 14px;
+  }
+}
 
 
 
