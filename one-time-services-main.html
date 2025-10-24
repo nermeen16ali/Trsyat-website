@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="images/trsyat-logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ترسيات - خدمات تُقدَّم لمرة واحدة</title>
+    <meta
+      name="description"
+      content=" شركة رائدة متخصصة في تطوير حلول المناقصات المتكاملة"
+    />
+
+    <!-- Bootstrap 5 RTL CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="dashboard">
+    <!-- Top Navigation Bar -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html"
+          ><img src="images/trsyat-logo.svg" alt="Trsyat"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+            >
+              <path d="M2.5 5.83331H17.5H2.5Z" fill="black" />
+              <path
+                d="M2.5 5.83331H17.5"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <path
+                d="M2.5 10H17.5"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <path
+                d="M2.5 14.1667H17.5"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"
+                >الرئيسية</a
+              >
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                الخدمات
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="10"
+                  height="6"
+                  viewBox="0 0 10 6"
+                  fill="none"
+                >
+                  <path
+                    d="M1.04002 1.45502L4.30002 4.71502C4.68502 5.10002 5.31502 5.10002 5.70002 4.71502L8.96002 1.45502"
+                    stroke="#6F6F6F"
+                    stroke-width="1.5"
+                    stroke-miterlimit="10"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">الباقات و الأسعار</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">المقالات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">حول</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">اتصل بنا</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center">
+            <button class="btn-base-primary" type="submit">
+              English
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                fill="none"
+              >
+                <path
+                  d="M18.3333 10C18.3333 14.6024 14.6023 18.3334 9.99996 18.3334M18.3333 10C18.3333 5.39765 14.6023 1.66669 9.99996 1.66669M18.3333 10C18.3333 8.61931 14.6023 7.50002 9.99996 7.50002C5.39759 7.50002 1.66663 8.61931 1.66663 10M18.3333 10C18.3333 11.3807 14.6023 12.5 9.99996 12.5C5.39759 12.5 1.66663 11.3807 1.66663 10M9.99996 18.3334C5.39759 18.3334 1.66663 14.6024 1.66663 10M9.99996 18.3334C11.8409 18.3334 13.3333 14.6024 13.3333 10C13.3333 5.39765 11.8409 1.66669 9.99996 1.66669M9.99996 18.3334C8.15901 18.3334 6.66663 14.6024 6.66663 10C6.66663 5.39765 8.15901 1.66669 9.99996 1.66669M1.66663 10C1.66663 5.39765 5.39759 1.66669 9.99996 1.66669"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+              </svg>
+            </button>
+            <span>
+              <a class="text-decoration-underline more-link" href="#"
+                >اتصل بنا</a
+              >
+              <a href="#">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="14"
+                  viewBox="0 0 18 14"
+                  fill="none"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M7.53033 0.46967C7.82322 0.762563 7.82322 1.23744 7.53033 1.53033L2.81066 6.25H17C17.4142 6.25 17.75 6.58579 17.75 7C17.75 7.41421 17.4142 7.75 17 7.75H2.81066L7.53033 12.4697C7.82322 12.7626 7.82322 13.2374 7.53033 13.5303C7.23744 13.8232 6.76256 13.8232 6.46967 13.5303L0.46967 7.53033C0.176777 7.23744 0.176777 6.76256 0.46967 6.46967L6.46967 0.46967C6.76256 0.176777 7.23744 0.176777 7.53033 0.46967Z"
+                    fill="#6BAFB8"
+                  />
+                </svg>
+              </a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Main Tab Navigation -->
+    <main class="main-content">
+      <section class="plans container">
+        <div class="section-nav d-flex align-items-center mx-auto">
+          <a href="suitable-plans.html">الخطط و الاشتراكات</a>
+          <a href="pricing-service.html"> خدمة تسعير أو تسجيل كمورد</a>
+          <a href="one-time-services.html" class="active"
+            >خدمات تُقدَّم لمرة واحدة</a
+          >
+        </div>
+        <div class="section-top text-center">
+          <h1 class="heading-56">ابدأ رحلتك بثقة في عالم المناقصات</h1>
+          <p class="section-description">
+            نقدّم لك خدمات فورية للتسجيل في اعتماد وتجهيز عروضك الفنية والمالية
+            باحترافية تضمن جاهزيتك من البداية.
+          </p>
+        </div>
+        <div class="packages-details row">
+          <div class="col-md-6">
+            <div class="package-card">
+              <span>خدمة التسجيل في منصة اعتماد</span>
+              <div class="package-price">
+                <strong>500</strong>
+                <span>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="14"
+                    height="17"
+                    viewBox="0 0 14 17"
+                    fill="none"
+                  >
+                    <path
+                      d="M7.94464 2.35687C8.5173 1.66814 8.86922 1.35893 9.56045 0.968001V12.4367L7.94464 12.7944V2.35687Z"
+                      fill="black"
+                    ></path>
+                    <path
+                      d="M13.1073 8.12279C13.4423 7.36523 13.4817 7.02853 13.5714 6.25137L1.18585 9.13288C0.892139 9.83385 0.797597 10.2257 0.752335 10.9216L13.1073 8.12279Z"
+                      fill="black"
+                    ></path>
+                    <path
+                      d="M13.1073 11.6356C13.4423 10.878 13.4817 10.5413 13.5714 9.76419L8.00376 11.0268C7.96435 11.7212 8.00961 12.0775 7.96435 12.7734L13.1073 11.6356Z"
+                      fill="black"
+                    ></path>
+                    <path
+                      d="M13.1073 15.1479C13.4423 14.3903 13.4817 14.0537 13.5714 13.2765L8.49638 14.4569C8.24022 14.8357 8.08258 15.467 7.96435 16.2857L13.1073 15.1479Z"
+                      fill="black"
+                    ></path>
+                    <path
+                      d="M5.04802 13.9518C5.54064 13.2995 6.05297 12.4788 6.40766 11.8054L0.433513 13.1928C0.139804 13.8938 0.0452622 14.2856 0 14.9815L5.04802 13.9518Z"
+                      fill="black"
+                    ></path>
+                    <path
+                      d="M4.79186 1.38887C5.36451 0.700138 5.71643 0.390928 6.40766 0V11.8475L4.79186 12.2052V1.38887Z"
+                      fill="black"
+                    ></path></svg>/مرة واحدة
+                </span>
+              </div>
+              <span class="colored">تشمل</span>
+              <ul class="grayed-text">
+                <li>
+                  إنشاء وتوثيق حساب المنشأة في منصة اعتماد باحترافية لضمان
+                  القبول من أول مرة
+                </li>
+                <li>
+                  توفير 3 ملفات تدريبية احترافية مع التسجيل في منصة اعتماد:
+                  <ol class="grayed-text">
+                    <li>
+                      ملف يشرح طريقة البحث عن المناقصات بشكل مختصر ومفصل حسب
+                      نشاطك وقطاعك والمنافسات المناسبة لك.
+                    </li>
+                    <li>
+                      ملف يشرح طريقة تنزيل جميع مرفقات المناقصة (الكراسة – جدول
+                      الكميات – المتطلبات) مجانًا دون الحاجة لشراء الكراسة.
+                    </li>
+                    <li>
+                      ملف يشرح طريقة رفع العروض الفنية والمالية في منصة اعتماد
+                      خطوة بخطوة.
+                    </li>
+                  </ol>
+                </li>
+              </ul>
+              <p>
+                الخدمة المثالية للشركات الجديدة أو التي لم يسبق لها التسجيل في
+                اعتماد.
+              </p>
+              <a href="#" class="primary-custom-btn">اطلب الخدمة الآن</a>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="package-card">
+              <span>طلب استشاره خاصة في مناقصة</span>
+              <div class="package-price">
+                <strong>250</strong>
+                <span>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="14"
+                    height="17"
+                    viewBox="0 0 14 17"
+                    fill="none"
+                  >
+                    <path
+                      d="M7.94464 2.35687C8.5173 1.66814 8.86922 1.35893 9.56045 0.968001V12.4367L7.94464 12.7944V2.35687Z"
+                      fill="black"
+                    ></path>
+                    <path
+                      d="M13.1073 8.12279C13.4423 7.36523 13.4817 7.02853 13.5714 6.25137L1.18585 9.13288C0.892139 9.83385 0.797597 10.2257 0.752335 10.9216L13.1073 8.12279Z"
+                      fill="black"
+                    ></path>
+                    <path
+                      d="M13.1073 11.6356C13.4423 10.878 13.4817 10.5413 13.5714 9.76419L8.00376 11.0268C7.96435 11.7212 8.00961 12.0775 7.96435 12.7734L13.1073 11.6356Z"
+                      fill="black"
+                    ></path>
+                    <path
+                      d="M13.1073 15.1479C13.4423 14.3903 13.4817 14.0537 13.5714 13.2765L8.49638 14.4569C8.24022 14.8357 8.08258 15.467 7.96435 16.2857L13.1073 15.1479Z"
+                      fill="black"
+                    ></path>
+                    <path
+                      d="M5.04802 13.9518C5.54064 13.2995 6.05297 12.4788 6.40766 11.8054L0.433513 13.1928C0.139804 13.8938 0.0452622 14.2856 0 14.9815L5.04802 13.9518Z"
+                      fill="black"
+                    ></path>
+                    <path
+                      d="M4.79186 1.38887C5.36451 0.700138 5.71643 0.390928 6.40766 0V11.8475L4.79186 12.2052V1.38887Z"
+                      fill="black"
+                    ></path></svg>/مرة واحدة
+                </span>
+              </div>
+              <span class="colored">تشمل</span>
+              <ul class="grayed-text">
+                <li>
+                  في حال كانت لديك مناقصة محددة وتود معرفة ما إذا كانت
+                  شركتك مؤهلة ومستوفية للشروط الفنية والإدارية قبل شراء
+                  الكراسة،فنحن نقدم لك استشارة تحليل الأهلية لتقييم جاهزيتك
+                  وفرصك في المنافسة.
+                </li>
+                <li>
+                  في حال كان لديك عرض فني ومالي جاهز لمناقصة ترغب بالتقديم
+                  عليها، وترغب أن يقوم فريقنا بمراجعته وتقديم استشارة مهنية
+                  حوله دون أن نكون نحن من أعدّ العرض، فنحن نوفر لك استشارة
+                  مراجعة العرض قبل التقديم.
+                </li>
+              </ul>
+              <p>
+                خدمة استشارية يقدمها خبراؤنا لتحليل مناقصتك بدقة ومساعدتك على
+                اتخاذ القرار الصحيح قبل الشراء أو التقديم.
+              </p>
+              <a href="#" class="primary-custom-btn">اطلب الخدمة الآن</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="service-explain container">
+        <div class="section-top text-center">
+          <h4 class="sub-heading">شرح الخدمات</h4>
+          <h2 class="section-title">
+            لتبدأ أولى خطواتك بثقة في عالم المنافسات الحكومية.
+          </h2>
+          <p class="section-description">
+            تعرف على آلية عمل كل خدمة، وكيف تساعدك ترسيات في تحقيق أعلى فرص
+            الفوز في المنافسات الحكومية بكل احترافية وسهولة.
+          </p>
+        </div>
+        <div class="grayed-section">
+          <span class="outlined-gray-link">خدمة التسجيل في منصة اعتماد </span>
+          <p>
+            خدمة مخصصة للشركات الجديدة أو التي لم يسبق لها التسجيل في منصة
+            اعتماد. نقوم بإنشاء وتوثيق حساب منشأتك باحترافية لضمان القبول من أول
+            مرة، مع توفير ملفات تدريبية تُمكّنك من استخدام المنصة بسهولة دون
+            الحاجة لأي خبرة مسبقة. ستتعلم كيف تبحث عن المناقصات المناسبة، وكيف
+            تُحمّل المرفقات المطلوبة (الكراسة – المتطلبات – جداول الكميات)، وكيف
+            ترفع عروضك الفنية والمالية بشكل صحيح لتفادي أي رفض أو تأخير.
+          </p>
+          <span class="colored">تشمل الخدمة:</span>
+          <ul class="grayed-text">
+            <li>
+              إنشاء وتوثيق حساب المنشأة في منصة اعتماد باحترافية لضمان القبول من
+              أول مرة
+            </li>
+            <li>
+              توفير 3 ملفات تدريبية احترافية مع التسجيل في منصة اعتماد:
+              <ol class="grayed-text">
+                <li>
+                  ملف يشرح طريقة البحث عن المناقصات بشكل مختصر ومفصل حسب نشاطك
+                  وقطاعك والمنافسات المناسبة لك.
+                </li>
+                <li>
+                  ملف يشرح طريقة تنزيل جميع مرفقات المناقصة (الكراسة – جدول
+                  الكميات – المتطلبات) مجانًا دون الحاجة لشراء الكراسة.
+                </li>
+                <li>
+                  ملف يشرح طريقة رفع العروض الفنية والمالية في منصة اعتماد خطوة
+                  بخطوة.
+                </li>
+              </ol>
+            </li>
+          </ul>
+          <span class="colored">الفائدة :</span>
+          <p>خدمة مثالية للشركات الجديدة أو التي واجهت صعوبات في التسجيل سابقًا، تمنحك بداية صحيحة وسريعة وتوفّر عليك عناء التجربة والخطأ.</p>
+        </div>
+        <div class="grayed-section">
+            <span class="outlined-gray-link">طلب استشاره خاصة في مناقصة</span>
+            <p>
+                هل لديك مناقصة محددة وتود معرفة ما إذا كانت شركتك مؤهلة ومستوفية للشروط الفنية والإدارية قبل شراء الكراسة؟ نقدّم لك في ترسيات خدمة استشارية متخصصة لتحليل أهليتك وتقييم فرصك الفعلية في المنافسة، ليكون قرارك مبنيًا على تحليل دقيق ونظرة واقعية قبل أي خطوة مالية أو إدارية.
+                وفي حال كنت قد أعددت عرضًا فنيًا أو ماليًا بالفعل وترغب في مراجعته، يقوم فريقنا المتخصص بتحليل العرض والتأكد من مطابقته للمتطلبات قبل التقديم، حتى تتجنّب الأخطاء وتزيد فرص فوزك.
+            </p>
+            <span class="colored">تشمل الخدمة:</span>
+            <ul class="grayed-text">
+              <li>
+                تحليل أهلية شركتك للمنافسة قبل شراء الكراسة.
+              </li>
+              <li>
+                مراجعة العروض الفنية والمالية قبل التقديم لضمان جودتها
+              </li>
+              <li>
+                استشارة تفصيلية من خبراء مختصين في المناقصات الحكومية والخاصة
+              </li>
+              <li>
+                توصيات عملية لرفع جاهزية العرض وتحسين فرص النجاح.
+              </li>
+            </ul>
+            <span class="colored">الفائدة :</span>
+            <p>خدمة مثالية للشركات الجديدة أو التي واجهت صعوبات في التسجيل سابقًا، تمنحك بداية صحيحة وسريعة وتوفّر عليك عناء التجربة والخطأ.</p>
+          </div>
+      </section>
+      <section class="partners container">
+        <div class="section-top text-center">
+          <h4 class="sub-heading">عملاؤنا</h4>
+          <h2 class="section-title">شركات رائدة وثقت بنا</h2>
+          <p class="section-description">
+            نفخر بثقة نخبة الشركات التي اعتمدت على ترسيات لإدارة مناقصاتها.
+          </p>
+        </div>
+        <div class="logo-track d-flex align-items-center">
+          <div class="logo-item img-container">
+            <img src="images/Alkhaleej.png" class="img-fluid" alt="الخليج" />
+          </div>
+          <div class="logo-item img-container">
+            <img
+              src="images/tarkeep.png"
+              class="img-fluid"
+              alt="تركيب الأعمال"
+            />
+          </div>
+          <div class="logo-item img-container">
+            <img
+              src="images/GooDeal.png"
+              class="img-fluid"
+              alt="مؤسسة الأتفاق الجيد للخدمات التسويقية"
+            />
+          </div>
+          <div class="logo-item img-container">
+            <img src="images/Almotwr.png" class="img-fluid" alt="المطور" />
+          </div>
+          <div class="logo-item img-container">
+            <img
+              src="images/AlAkhiar.png"
+              class="img-fluid"
+              alt="مساكن الأخيار للبناء والمقاولات"
+            />
+          </div>
+          <div class="logo-item img-container">
+            <img
+              src="images/Aabian-Vendor.png"
+              class="img-fluid"
+              alt="Arabian Vendor Co"
+            />
+          </div>
+          <div class="logo-item img-container">
+            <img src="images/Albenaa.png" class="img-fluid" alt="طور البناء" />
+          </div>
+          <div class="logo-item img-container">
+            <img src="images/unistep.png" class="img-fluid" alt="Unistep" />
+          </div>
+        </div>
+      </section>
+      <section class="stats-section">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-4">
+              <div
+                class="stats-card d-flex align-items-center justify-content-between"
+              >
+                <p>عدد العروض الخاصة بالمناقصات التي قمنا بتنفيذها</p>
+                <div class="counter-element">
+                  <span class="counter" data-countto="400" data-duration="5000">
+                    0
+                  </span>
+                  <span>+</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div
+                class="stats-card d-flex align-items-center justify-content-between"
+              >
+                <p>عدد الاستشارات المقدمة</p>
+                <div class="counter-element">
+                  <span class="counter" data-countto="500" data-duration="5000">
+                    0
+                  </span>
+                  <span>+</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div
+                class="stats-card d-flex align-items-center justify-content-between"
+              >
+                <p>حجم المشاريع التي شاركنا في تنفيذها</p>
+                <div class="counter-element">
+                  <span class="counter" data-countto="850" data-duration="5000">
+                    0
+                  </span>
+                  <span>+</span>
+                  <small>مليون</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <div class="container">
+          <div class="row">
+            <div class="col-md-2">
+              <div class="img-container">
+                <img
+                  src="images/trsyat-big-logo.svg"
+                  alt="trsyat"
+                  class="img-fluid"
+                />
+              </div>
+            </div>
+            <div class="col-md-9">
+              <div class="footer-upper-part">
+                <p>
+                  هل تبحث عن شريك موثوق لتحقيق النجاح الأمثل وحصولك على أكبر عدد
+                  من المنافسات الحكوميه أو الخاصة؟
+                </p>
+                <h3>
+                  نحن في ترسيات نقدم لك حلولاً مبتكرة لدعم نمو أعمالك بكفاءة
+                  وحصولك على المنافسات
+                </h3>
+                <a href="#" class="light-link"
+                  >تواصل معنا
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="14"
+                    viewBox="0 0 18 14"
+                    fill="none"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M7.62957 0.671818C7.92247 0.964712 7.92247 1.43959 7.62957 1.73248L2.9099 6.45215H17.0992C17.5135 6.45215 17.8492 6.78793 17.8492 7.20215C17.8492 7.61636 17.5135 7.95215 17.0992 7.95215H2.9099L7.62957 12.6718C7.92247 12.9647 7.92247 13.4396 7.62957 13.7325C7.33668 14.0254 6.86181 14.0254 6.56891 13.7325L0.568913 7.73248C0.27602 7.43959 0.27602 6.96471 0.568913 6.67182L6.56891 0.671818C6.86181 0.378925 7.33668 0.378925 7.62957 0.671818Z"
+                      fill="black"
+                    />
+                  </svg>
+                </a>
+              </div>
+              <div class="row">
+                <div class="col-md-6">
+                  <h5>العنوان</h5>
+                  <p>
+                     King Abdulaziz City for Science and Technology
+                    (KACST)Address: Prince Turki Bin Abdulaziz Al Awal Rd, Al
+                    Raed, Riyadh 12354
+                  </p>
+                  <p>
+                    <span>الايميل : </span>
+                    <a
+                      href="mailto:info@trsyat.sa"
+                      class="text-decoration-underline"
+                      >info@trsyat.sa</a
+                    >
+                  </p>
+                  <p>رقم الهاتف : +966555231897</p>
+                </div>
+                <div class="col-md-3">
+                  <h5>الصفحات</h5>
+                  <ul>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="vision.html">رؤيتنا ورسالتنا</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                    <li><a href="pricing.html">الأسعار والباقات</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li><a href="support.html">الدعم والمساعدة</a></li>
+                  </ul>
+                </div>
+                <div class="col-md-3">
+                  <h5>الخدمات</h5>
+                  <ul>
+                    <li>إعداد العروض الفنية والمالية</li>
+                    <li>استشارات قبل شراء المناقصات</li>
+                    <li>تسعير المنتجات والمشاريع</li>
+                    <li>إدارة المناقصات وترشيحات الفرص</li>
+                    <li>التسجيل والتوثيق في منصة اعتماد</li>
+                    <li>سجل معنا كمورد وسوق منتجاتك</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p>حقوق الطبع والنشر © 2025 خاصه بترسيات</p>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script type="module" src="js/main.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const counters = document.querySelectorAll(".counter");
+
+        counters.forEach((counter) => {
+          const countTo = +counter.getAttribute("data-countto");
+          const duration = +counter.getAttribute("data-duration");
+
+          const start = +counter.textContent;
+          const startTime = performance.now();
+
+          function updateCounter(currentTime) {
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+            const currentValue = Math.floor(
+              start + (countTo - start) * progress
+            );
+            counter.textContent = currentValue;
+
+            if (progress < 1) {
+              requestAnimationFrame(updateCounter);
+            } else {
+              counter.textContent = countTo;
+            }
+          }
+
+          requestAnimationFrame(updateCounter);
+        });
+      });
+    </script>
+  </body>
+</html>
