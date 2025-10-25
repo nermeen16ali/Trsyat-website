@@ -77,7 +77,7 @@ h1,h2, h4{
 .orange{
   color: var(--orange-color);
 }
-.grayed-section{
+.grayed-bg{
   background: #F3F5F7;
 }
 .bg-prim-alt{
@@ -118,6 +118,9 @@ h1,h2, h4{
   font-size: 40px;
   color: var(--black-color);
   line-height: 130%;
+}
+.section-title span{
+  color: var(--primary-base-color);
 }
 .section-description{
   font-size: 14px;
@@ -262,6 +265,8 @@ button{
   color: var(--white-color);
   border: 1px solid #FFFFFF3D;
   padding-inline: 24px 20px;
+  display: block;
+  width: fit-content;
 }
 .base-btn svg{
   margin-inline-start: 13.5px;
@@ -745,6 +750,7 @@ footer .row + p{
 .play-icon{
   inset-inline-start: 50%;
   transform: translateX(50%);
+  cursor: pointer;
 }
 .register-service{
   padding-block: 80px;
