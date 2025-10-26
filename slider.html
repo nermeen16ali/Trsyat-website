@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محتوى العرض الفني</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+            min-height: 100vh;
+            padding: 2rem 0;
+        }
+
+        .section {
+            margin-bottom: 4rem;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-label {
+            color: #4db8e8;
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.5px;
+        }
+
+        .section-title {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            color: #7f8c8d;
+            font-size: 1rem;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .carousel-container {
+            position: relative;
+            padding: 0 3rem;
+        }
+
+        .carousel-item-custom {
+            padding: 0 10px;
+        }
+
+        .card-custom {
+            background: white;
+            border-radius: 16px;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid #e9ecef;
+        }
+
+        .card-custom:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .card-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            position: relative;
+        }
+
+        .card-icon::before {
+            content: '';
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            border: 2px solid rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+            border-left-color: transparent;
+        }
+
+        .card-icon i {
+            color: white;
+            font-size: 1.5rem;
+        }
+
+        .card-title {
+            color: #2c3e50;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .btn-request {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 0.9rem 2.5rem;
+            border-radius: 50px;
+            border: none;
+            font-weight: 600;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 4px 15px rgba(44, 62, 80, 0.3);
+            transition: all 0.3s ease;
+            margin-top: 2rem;
+        }
+
+        .btn-request:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(44, 62, 80, 0.4);
+            cursor: pointer;
+        }
+
+        .card-custom-special {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #e9ecef;
+        }
+
+        .card-custom-special:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-image-placeholder {
+            width: 100%;
+            height: 220px;
+            background: linear-gradient(135deg, #e8ecf1 0%, #f5f7fa 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-image-placeholder::before {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #4db8e8 0%, #3aa3d4 100%);
+            border-radius: 50%;
+            opacity: 0.1;
+        }
+
+        .card-image-placeholder i {
+            font-size: 3rem;
+            color: #4db8e8;
+            z-index: 1;
+        }
+
+        .card-special-title {
+            color: #2c3e50;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin: 0;
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .carousel-control-prev,
+        .carousel-control-next {
+            width: 50px;
+            height: 50px;
+            background: white;
+            border-radius: 50%;
+            top: 50%;
+            transform: translateY(-50%);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            opacity: 1;
+            transition: all 0.3s ease;
+        }
+
+        .carousel-control-prev {
+            left: 0;
+        }
+
+        .carousel-control-next {
+            right: 0;
+        }
+
+        .carousel-control-prev:hover,
+        .carousel-control-next:hover {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            width: 20px;
+            height: 20px;
+            background-size: 100%;
+        }
+
+        .carousel-control-prev:hover .carousel-control-prev-icon,
+        .carousel-control-next:hover .carousel-control-next-icon {
+            filter: brightness(0) invert(1);
+        }
+
+        .carousel-indicators {
+            margin-bottom: -2rem;
+        }
+
+        .carousel-indicators [data-bs-target] {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: #4db8e8;
+            border: none;
+            opacity: 0.3;
+            transition: all 0.3s ease;
+        }
+
+        .carousel-indicators .active {
+            opacity: 1;
+            width: 30px;
+            border-radius: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .carousel-container {
+                padding: 0 2rem;
+            }
+
+            .card-custom {
+                height: 180px;
+                padding: 2rem 1rem;
+            }
+
+            .card-custom-special {
+                height: 350px;
+            }
+
+            .carousel-control-prev,
+            .carousel-control-next {
+                width: 40px;
+                height: 40px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            body {
+                padding: 1rem 0;
+            }
+
+            .section-title {
+                font-size: 1.6rem;
+            }
+
+            .section-subtitle {
+                font-size: 0.9rem;
+            }
+
+            .carousel-container {
+                padding: 0 1rem;
+            }
+
+            .btn-request {
+                padding: 0.7rem 2rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- First Section: محتوى العرض الفني -->
+        <section class="section">
+            <div class="section-header">
+                <div class="section-label">المحتوى</div>
+                <h1 class="section-title">محتوى العرض الفني</h1>
+                <p class="section-subtitle">تعرف على محتويات العرض الفني المتعددة من تراخيص وتواصل معنا لمزيد من التفاصيل</p>
+            </div>
+
+            <div class="carousel-container">
+                <div id="contentCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#contentCarousel" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#contentCarousel" data-bs-slide-to="1"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <!-- Slide 1 -->
+                        <div class="carousel-item active">
+                            <div class="row g-3">
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="carousel-item-custom">
+                                        <div class="card-custom">
+                                            <div class="card-icon">
+                                                <i class="bi bi-play-circle"></i>
+                                            </div>
+                                            <h3 class="card-title">فريق العمل</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="carousel-item-custom">
+                                        <div class="card-custom">
+                                            <div class="card-icon">
+                                                <i class="bi bi-play-circle"></i>
+                                            </div>
+                                            <h3 class="card-title">منهجية العمل</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="carousel-item-custom">
+                                        <div class="card-custom">
+                                            <div class="card-icon">
+                                                <i class="bi bi-play-circle"></i>
+                                            </div>
+                                            <h3 class="card-title">إدارة المخاطر</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="carousel-item-custom">
+                                        <div class="card-custom">
+                                            <div class="card-icon">
+                                                <i class="bi bi-play-circle"></i>
+                                            </div>
+                                            <h3 class="card-title">الجدول الزمني</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="carousel-item">
+                            <div class="row g-3">
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="carousel-item-custom">
+                                        <div class="card-custom">
+                                            <div class="card-icon">
+                                                <i class="bi bi-play-circle"></i>
+                                            </div>
+                                            <h3 class="card-title">مرحلة التنفيذ</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="carousel-item-custom">
+                                        <div class="card-custom">
+                                            <div class="card-icon">
+                                                <i class="bi bi-play-circle"></i>
+                                            </div>
+                                            <h3 class="card-title">مرحلة التسليم</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="carousel-item-custom">
+                                        <div class="card-custom">
+                                            <div class="card-icon">
+                                                <i class="bi bi-play-circle"></i>
+                                            </div>
+                                            <h3 class="card-title">المخططات المرجعية</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="carousel-item-custom">
+                                        <div class="card-custom">
+                                            <div class="card-icon">
+                                                <i class="bi bi-play-circle"></i>
+                                            </div>
+                                            <h3 class="card-title">ضمان الجودة</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#contentCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#contentCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <button class="btn-request">
+                    <i class="bi bi-arrow-left"></i>
+                    <span>اطلب الخدمة</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Second Section: العروض الخاصة بنا -->
+        <section class="section">
+            <div class="section-header">
+                <div class="section-label">رحلة في المنصة</div>
+                <h1 class="section-title">العروض الخاصة بنا</h1>
+                <p class="section-subtitle">رحلتك الذكية في جميع المنصات</p>
+            </div>
+
+            <div class="carousel-container">
+                <div id="specialOffersCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#specialOffersCarousel" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#specialOffersCarousel" data-bs-slide-to="1"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <!-- Slide 1 -->
+                        <div class="carousel-item active">
+                            <div class="row g-4">
+                                <div class="col-lg-3 col-md-6">
+                                    <div class="card-custom-special">
+                                        <div class="card-image-placeholder">
+                                            <i class="bi bi-file-earmark-text"></i>
+                                        </div>
+                                        <h3 class="card-special-title">تحليل العروض المقدمة</h3>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-6">
+                                    <div class="card-custom-special">
+                                        <div class="card-image-placeholder">
+                                            <i class="bi bi-envelope-check"></i>
+                                        </div>
+                                        <h3 class="card-special-title">تجميع المناقصات الرسمية</h3>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-6">
+                                    <div class="card-custom-special">
+                                        <div class="card-image-placeholder">
+                                            <i class="bi bi-trophy"></i>
+                                        </div>
+                                        <h3 class="card-special-title">تقييم الأداء والمخاطر</h3>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-6">
+                                    <div class="card-custom-special">
+                                        <div class="card-image-placeholder">
+                                            <i class="bi bi-gear"></i>
+                                        </div>
+                                        <h3 class="card-special-title">إدارة المهام</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="carousel-item">
+                            <div class="row g-4">
+                                <div class="col-lg-3 col-md-6">
+                                    <div class="card-custom-special">
+                                        <div class="card-image-placeholder">
+                                            <i class="bi bi-graph-up"></i>
+                                        </div>
+                                        <h3 class="card-special-title">تحليل الأداء المالي</h3>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-6">
+                                    <div class="card-custom-special">
+                                        <div class="card-image-placeholder">
+                                            <i class="bi bi-shield-check"></i>
+                                        </div>
+                                        <h3 class="card-special-title">إدارة المخاطر</h3>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-6">
+                                    <div class="card-custom-special">
+                                        <div class="card-image-placeholder">
+                                            <i class="bi bi-people"></i>
+                                        </div>
+                                        <h3 class="card-special-title">إدارة الفرق</h3>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-6">
+                                    <div class="card-custom-special">
+                                        <div class="card-image-placeholder">
+                                            <i class="bi bi-clock-history"></i>
+                                        </div>
+                                        <h3 class="card-special-title">التتبع الزمني</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#specialOffersCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#specialOffersCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Initialize carousels with autoplay
+        document.addEventListener('DOMContentLoaded', function() {
+            // First carousel
+            var contentCarousel = new bootstrap.Carousel(document.getElementById('contentCarousel'), {
+                interval: 3000,
+                ride: 'carousel',
+                wrap: true,
+                pause: 'hover'
+            });
+
+            // Second carousel
+            var specialOffersCarousel = new bootstrap.Carousel(document.getElementById('specialOffersCarousel'), {
+                interval: 4000,
+                ride: 'carousel',
+                wrap: true,
+                pause: 'hover'
+            });
+        });
+    </script>
+</body>
+</html>
