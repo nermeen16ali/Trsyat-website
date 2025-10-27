@@ -19,6 +19,29 @@
     <link rel="stylesheet" href="css/main.css" />
   </head>
   <body class="dashboard">
+    <div class="preloader" id="preloader">
+      <div class="logo-container">
+          <!-- Replace the src with your actual logo path -->
+          <img src="images/numo-link.svg" alt="Numo Link Logo" class="logo" id="logo" style="width: 60px;">
+          
+          <!-- Orbiting elements -->
+          <div class="orbit orbit-1">
+              <div class="orbit-circle"></div>
+          </div>
+          <div class="orbit orbit-2">
+              <div class="orbit-circle"></div>
+          </div>
+          <div class="orbit orbit-3">
+              <div class="orbit-circle"></div>
+          </div>
+      </div>
+      
+      <div class="loading-bar-container">
+          <div class="loading-bar"></div>
+      </div>
+      
+      <div class="loading-text">Loading</div>
+  </div>
     <!-- Top Navigation Bar -->
     <nav class="navbar navbar-expand-lg">
       <div class="container">
@@ -966,6 +989,52 @@
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Particle generation
+      function createParticle() {
+          const preloader = document.getElementById('preloader');
+          const particle = document.createElement('div');
+          particle.className = 'particle';
+          
+          // Random position around the logo
+          const angle = Math.random() * Math.PI * 2;
+          const distance = 100 + Math.random() * 50;
+          const x = Math.cos(angle) * distance;
+          const y = Math.sin(angle) * distance;
+          
+          particle.style.left = `calc(50% + ${x}px)`;
+          particle.style.top = `calc(50% + ${y}px)`;
+          particle.style.setProperty('--tx', `${(Math.random() - 0.5) * 100}px`);
+          particle.style.animationDelay = `${Math.random() * 2}s`;
+          
+          preloader.appendChild(particle);
+          
+          // Remove particle after animation
+          setTimeout(() => {
+              particle.remove();
+          }, 3000);
+      }
+
+      // Generate particles periodically
+      setInterval(createParticle, 200);
+
+      // Add glow effect to logo
+      const logo = document.getElementById('logo');
+      logo.style.animation = 'pulse 2s ease-in-out infinite, glow 2s ease-in-out infinite';
+
+      // Simulate loading (remove this in production and trigger when content is actually loaded)
+      window.addEventListener('load', function() {
+          setTimeout(function() {
+              const preloader = document.getElementById('preloader');
+              preloader.classList.add('fade-out');
+              
+              // Remove preloader from DOM after fade out
+              setTimeout(function() {
+                  preloader.style.display = 'none';
+              }, 500);
+          }, 3000); // Adjust timing as needed
+      });
+  </script>
     <!-- Custom JS -->
     <script src="js/main.js"></script>
     <script>
