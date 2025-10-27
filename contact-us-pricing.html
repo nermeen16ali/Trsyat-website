@@ -163,118 +163,132 @@
       </div>
     </nav>
     <!-- Main Tab Navigation -->
-    <main class="main-content">
-        <section class="contact container">
-            <div class="section-top text-center">
-                <h4 class="sub-heading">اتصل بنا</h4>
-                <h2 class="section-title">
-                     تواصل معنا الآن
-                    لطلب تسعيرة أو للتسجيل كمورد
-                </h2>
-                <p class="section-description">
-                    إذا كنت تبحث عن استشارة أو عرض سعر يناسب احتياجك، ابدأ الآن وفريقنا مستعد لمساعدتك خطوة بخطوة نحو النجاح والتميز
-                </p>
+    <main class="main-content contact-content">
+      <section class="contact container">
+        <div class="section-top text-center">
+          <h4 class="sub-heading">اتصل بنا</h4>
+          <h2 class="section-title">
+            تواصل معنا الآن
+            <br />
+            لطلب تسعيرة أو للتسجيل كمورد
+          </h2>
+          <p class="colored-7f maxed-650">
+            إذا كنت تبحث عن استشارة أو عرض سعر يناسب احتياجك، ابدأ الآن وفريقنا
+            مستعد لمساعدتك خطوة بخطوة نحو النجاح والتميز
+          </p>
+        </div>
+        <form class="contact-form mx-auto">
+          <div>
+            <label class="form-label">الاسم *</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="يعقوب مور"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="form-label">رقم الجوال *</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="+966"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="form-label">اسم الشركة *</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="rfrrgr"
+              required
+            />
+          </div>
+          <div>
+            <label class="form-label">اختر نوع الخدمة </label>
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="service"
+                id="serviceOne"
+              />
+              <label class="form-check-label" for="serviceOne"
+                >طلب استشاره خاصة في مناقصة</label
+              >
             </div>
-            <form class="contact-form mx-auto">
-                <div class="mb-3">
-                  <label class="form-label">الاسم</label>
-                  <input type="text" class="form-control" placeholder="يعقوب مور" />
-                </div>
-        
-                <div class="mb-3">
-                  <label class="form-label">رقم الواتساب</label>
-                  <input type="text" class="form-control" placeholder="+966" />
-                </div>
-        
-                <div class="mb-3">
-                  <label class="form-label">اسم الشركة</label>
-                  <input type="text" class="form-control" placeholder="rfrrgr"/>
-                </div>
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="service"
+                id="serviceTwo"
+              />
+              <label class="form-check-label" for="serviceTwo"
+                >خدمة التسجيل في منصة اعتماد</label
+              >
+            </div>
+            <label class="form-label">هل لديكم حساب اعتماد؟</label>
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="account"
+                id="accountYes"
+              />
+              <label class="form-check-label" for="accountYes">نعم</label>
+            </div>
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="account"
+                id="accountNo"
+              />
+              <label class="form-check-label" for="accountNo">لا</label>
+            </div>
+            <label class="form-label">هل دخلتم منافسات حكومية سابقاً ؟</label>
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="tenders"
+                id="tendersYes"
+              />
+              <label class="form-check-label" for="tendersYes">نعم</label>
+            </div>
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="tenders"
+                id="tendersNo"
+              />
+              <label class="form-check-label" for="tendersNo">لا</label>
+            </div>
+          </div>
 
-                <div class="mb-3">
-                    <label class="form-label">اختر نوع الخدمة </label>
-                    <div class="form-check">
-                      <input
-                        class="form-check-input"
-                        type="radio"
-                        name="service"
-                        id="serviceOne"
-                      />
-                      <label class="form-check-label" for="serviceOne">طلب استشاره خاصة في مناقصة</label>
-                    </div>
-                    <div class="form-check">
-                      <input
-                        class="form-check-input"
-                        type="radio"
-                        name="service"
-                        id="serviceTwo"
-                      />
-                      <label class="form-check-label" for="serviceTwo">خدمة التسجيل في منصة اعتماد</label>
-                    </div>
-                </div>
+          <div>
+            <label class="form-label"
+              >اختر قطاع شركتك أو مؤسستك للتحويل للمختص</label
+            >
+            <select class="form-select form-control">
+              <option selected disabled>اختر القطاع</option>
+              <option value="1">القطاع الحكومي</option>
+              <option value="2">القطاع الخاص</option>
+              <option value="3">القطاع الصحي</option>
+              <option value="4">قطاع التعليم</option>
+            </select>
+          </div>
 
-                <div class="mb-3">
-                  <label class="form-label">هل لديكم حساب اعتماد؟</label>
-                  <div class="form-check">
-                    <input
-                      class="form-check-input"
-                      type="radio"
-                      name="account"
-                      id="accountYes"
-                    />
-                    <label class="form-check-label" for="accountYes">نعم</label>
-                  </div>
-                  <div class="form-check">
-                    <input
-                      class="form-check-input"
-                      type="radio"
-                      name="account"
-                      id="accountNo"
-                    />
-                    <label class="form-check-label" for="accountNo">لا</label>
-                  </div>
-                </div>
-        
-                <div class="mb-3">
-                  <label class="form-label">هل دخلتم منافسات حكومية سابقاً ؟</label>
-                  <div class="form-check">
-                    <input
-                      class="form-check-input"
-                      type="radio"
-                      name="tenders"
-                      id="tendersYes"
-                    />
-                    <label class="form-check-label" for="tendersYes">نعم</label>
-                  </div>
-                  <div class="form-check">
-                    <input
-                      class="form-check-input"
-                      type="radio"
-                      name="tenders"
-                      id="tendersNo"
-                    />
-                    <label class="form-check-label" for="tendersNo">لا</label>
-                  </div>
-                </div>
-        
-                <div class="mb-4">
-                    <label class="form-label"
-                      >اختر قطاع شركتك أو مؤسستك للتحويل للمختص</label
-                    >
-                    <select class="form-select">
-                      <option selected disabled>اختر القطاع</option>
-                      <option value="1">القطاع الحكومي</option>
-                      <option value="2">القطاع الخاص</option>
-                      <option value="3">القطاع الصحي</option>
-                      <option value="4">قطاع التعليم</option>
-                    </select>
-                </div>
-        
-                <button type="submit" class="primary-custom-btn">
-                  تواصل معنا على الواتساب
-                </button>
-            </form>
-        </section>
+          <button type="submit" class="primary-custom-btn w-100">
+            تواصل معنا على الواتساب
+          </button>
+        </form>
+      </section>
     </main>
 
     <!-- Bootstrap JS -->
