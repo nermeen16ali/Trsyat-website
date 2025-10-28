@@ -1,0 +1,320 @@
+/* ============================
+   Expo Arabic Custom Font
+   ============================ */
+@font-face {
+  font-family: "Expo Arabic";
+  src: url("../font/Expo-Arabic-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Expo Arabic";
+  src: url("../font/Expo-Arabic-Book.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Expo Arabic";
+  src: url("../font/Expo-Arabic-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Expo Arabic";
+  src: url("../font/Expo-Arabic-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #060b13 0%, #0a1420 50%, #060b13 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.preloader.fade-out {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.logo-container {
+  position: relative;
+  animation: float 3s ease-in-out infinite;
+}
+
+.logo {
+  width: 150px;
+  height: auto;
+  filter: drop-shadow(0 10px 30px rgba(107, 175, 184, 0.4));
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Orbiting circles around logo */
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.orbit-circle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: #6bafb8;
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(107, 175, 184, 0.8),
+    0 0 40px rgba(107, 175, 184, 0.4);
+}
+
+.orbit-1 {
+  width: 180px;
+  height: 180px;
+  animation: rotate 4s linear infinite;
+}
+
+.orbit-2 {
+  width: 220px;
+  height: 220px;
+  animation: rotate 6s linear infinite reverse;
+}
+
+.orbit-3 {
+  width: 260px;
+  height: 260px;
+  animation: rotate 8s linear infinite;
+}
+
+.orbit-1 .orbit-circle {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  animation-delay: 0s;
+}
+
+.orbit-2 .orbit-circle {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  animation-delay: 0.5s;
+}
+
+.orbit-3 .orbit-circle {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  animation-delay: 1s;
+}
+
+/* Loading bar */
+.loading-bar-container {
+  width: 300px;
+  height: 4px;
+  background: rgba(107, 175, 184, 0.2);
+  border-radius: 10px;
+  margin-top: 60px;
+  overflow: hidden;
+  position: relative;
+}
+
+.loading-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #6bafb8, #8dd4dc, #6bafb8);
+  background-size: 200% 100%;
+  border-radius: 10px;
+  width: 0%;
+  box-shadow: 0 0 10px rgba(107, 175, 184, 0.5);
+  animation: shimmer 1.5s infinite, loadBar 3s ease-out forwards;
+}
+
+/* Loading text */
+.loading-text {
+  color: #6bafb8;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px rgba(107, 175, 184, 0.5);
+}
+
+.loading-text::after {
+  content: "";
+  animation: dots 1.5s steps(4, end) infinite;
+}
+
+/* Particle effects */
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #6bafb8;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  box-shadow: 0 0 4px rgba(107, 175, 184, 0.8);
+  animation: particle-float 3s ease-out infinite;
+}
+
+/* Animations */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes loadBar {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes dots {
+  0%,
+  20% {
+    content: "";
+  }
+  40% {
+    content: ".";
+  }
+  60% {
+    content: "..";
+  }
+  80%,
+  100% {
+    content: "...";
+  }
+}
+
+@keyframes particle-float {
+  0% {
+    transform: translateY(0) translateX(0) scale(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100px) translateX(var(--tx)) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes glow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 10px rgba(107, 175, 184, 0.5))
+      drop-shadow(0 0 20px rgba(107, 175, 184, 0.3));
+  }
+  50% {
+    filter: drop-shadow(0 0 20px rgba(107, 175, 184, 0.8))
+      drop-shadow(0 0 40px rgba(107, 175, 184, 0.5));
+  }
+}
+.btn-base-primary svg {
+  margin-inline-start: 5px;
+}
+.navbar .dropdown-menu {
+  right: 50%;
+  transform: translate(50%);
+}
+.hero-section .container {
+  max-width: 880px;
+}
+.counter-element small {
+  font-size: 18px;
+}
+.stats-card p {
+  max-width: 140px;
+}
+.service-card p {
+  margin-block: 18px;
+}
+.outlined-gray-link {
+  padding: 8px 24px 8px 12px;
+}
+.accordion-button {
+  flex-direction: row-reverse;
+}
+.top-circle {
+  transform: translateX(50%);
+}
+.base-btn:not(.watch-link) svg {
+  margin-inline-start: 13.5px;
+}
+.base-btn.watch-link {
+  padding: 12px 16px 12px 24px;
+}
+/* .features-table tr:first-child td:first-child {
+  border-radius: 0 12px 0 0;
+}
+.features-table tr:first-child td:last-child {
+  border-radius: 12px 0 0 0;
+}
+.features-table tr:last-child td:first-child {
+  border-radius: 0 0 12px 0;
+}
+.features-table tr:last-child td:last-child {
+  border-radius: 0 0 0 12px;
+} */
+
+
+
+.features-table tr:first-child td:first-child {
+  border-top-right-radius: 12px;
+}
+.features-table tr:first-child td:last-child {
+  border-top-left-radius: 12px;
+}
+.features-table tr:last-child td:first-child {
+  border-bottom-right-radius: 12px;
+}
+.features-table tr:last-child td:last-child {
+  border-bottom-left-radius: 12px;
+}
+.whatsapp-btn svg {
+  margin-inline-start: 10px;
+}
