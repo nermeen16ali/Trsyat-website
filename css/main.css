@@ -64,7 +64,7 @@ h4 {
 .colored-7f {
   color: var(--gray-7f-color);
 }
-.text-blacked{
+.text-blacked {
   color: var(--black-color);
   line-height: 160%;
 }
@@ -221,7 +221,7 @@ button {
 .navbar .dropdown-menu {
   padding: 9.5px 24px 15.5px;
   border: 1px solid #00000030;
-  box-shadow: 0px 4px 11.8px 0px #0000002B;
+  box-shadow: 0px 4px 11.8px 0px #0000002b;
   top: 150%;
 }
 .navbar .dropdown-menu .dropdown-item {
@@ -276,10 +276,10 @@ button {
 .mb-40 {
   margin-bottom: 40px;
 }
-.mb-48{
+.mb-48 {
   margin-bottom: 48px;
 }
-.mb-12{
+.mb-12 {
   margin-bottom: 12px;
 }
 .py-40 {
@@ -310,7 +310,7 @@ button {
   font-weight: 500;
   color: var(--primary-base-color);
 }
-.navbar-nav .nav-link.active svg path{
+.navbar-nav .nav-link.active svg path {
   stroke: var(--primary-base-color);
 }
 .navbar-nav .nav-link:hover {
@@ -377,7 +377,7 @@ button {
 .hero-section h1 {
   font-size: 54px;
   line-height: 64px;
-  color: var(--black-color)
+  color: var(--black-color);
 }
 .hero-section-img {
   margin-top: -430px;
@@ -816,7 +816,7 @@ footer p:nth-of-type(2) {
 footer .row + p {
   margin-top: 80px;
 }
-.socials{
+.socials {
   gap: 32px;
   margin-top: 16px;
 }
@@ -1533,7 +1533,7 @@ div .opacity-element:not(:last-of-type) {
 .slider-absolute .slider-wrapper {
   height: 640px;
 }
-.slider-container.grayed-bg .slick-list .slick-track{
+.slider-container.grayed-bg .slick-list .slick-track {
   padding-block: 40px;
 }
 /* ============================
@@ -1565,8 +1565,12 @@ div .opacity-element:not(:last-of-type) {
     min-height: 80px;
     padding: 10px 24px;
   }
+  .back_to_top {
+    width: 34px;
+    height: 34px;
+  }
 }
-.slider-title{
+.slider-title {
   padding-top: 24px;
   font-size: 24px;
   color: var(--black-color);
@@ -1580,7 +1584,7 @@ div .opacity-element:not(:last-of-type) {
 .progress-bar {
   width: 100%;
   height: 8px;
-  background: #F5F7F7;
+  background: #f5f7f7;
   border-radius: 8px;
   position: relative;
   overflow: hidden;
@@ -1595,13 +1599,41 @@ div .opacity-element:not(:last-of-type) {
   border-radius: 8px;
   position: relative;
 }
-.slider-with-bar .slick-track{
+.slider-with-bar .slick-track {
   gap: 24px;
   display: flex;
 }
-.slider-img{
+.slider-img {
   height: 384px;
 }
-.financial-offer .outlined-gray-link{
+.financial-offer .outlined-gray-link {
   font-size: 16px;
+}
+
+.back_to_top {
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--primary-base-color);
+  position: fixed;
+  bottom: 50px;
+  inset-inline-end: 50px;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.back_to_top.show {
+  opacity: 1;
+}
+.back_to_top:hover {
+  background-color: var(--primary-color);
+  box-shadow: 0px 9px 10.3px 0px #26507891;
+}
+.back_to_top img {
+  width: 14px;
+  height: 14px;
 }

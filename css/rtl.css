@@ -140,7 +140,8 @@
 
 /* Loading text */
 .loading-text {
-  color: #6bafb8;
+  /* color: #6bafb8; */
+  color: #fff;
   font-size: 18px;
   font-weight: 600;
   margin-top: 20px;

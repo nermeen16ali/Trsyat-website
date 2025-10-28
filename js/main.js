@@ -18,5 +18,21 @@ document.addEventListener("DOMContentLoaded", () => {
       navbar.style.webkitBackdropFilter = "none";
     }
   });
-});
+  document.addEventListener("scroll", function () {
+    const backToTopButton = document.querySelector(".back_to_top");
+    const scrollPosition = window.scrollY;
+    const viewportHeight = window.innerHeight;
 
+    if (scrollPosition > viewportHeight) {
+      backToTopButton.classList.add("show");
+    } else {
+      backToTopButton.classList.remove("show");
+    }
+  });
+  document.querySelector(".back_to_top").addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  });
+});
