@@ -295,9 +295,17 @@
 .top-circle {
   transform: translateX(50%);
 }
-
+.curved-card-start {
+  border-radius: 12px 63px 12px 12px;
+}
+.curved-card-end {
+  border-radius: 12px 12px 12px 46px;
+}
 .base-btn.watch-link {
   padding: 12px 16px 12px 24px;
+}
+.maxed-img img {
+  max-height: 476px;
 }
 /* .features-table tr:first-child td:first-child {
   border-radius: 0 12px 0 0;

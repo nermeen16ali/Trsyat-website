@@ -282,6 +282,9 @@ button {
 .mb-40 {
   margin-bottom: 40px;
 }
+.my-40{
+  margin-block: 40px;
+}
 .mb-48 {
   margin-bottom: 48px;
 }
@@ -308,6 +311,9 @@ button {
 }
 .gap-12 {
   gap: 12px;
+}
+.gap-10{
+  gap: 10px;
 }
 .gap-16 {
   gap: 16px;
@@ -626,6 +632,8 @@ button {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+}
+.why-section .benefits-list{
   gap: 24px;
 }
 .benefits-list li {
@@ -648,6 +656,8 @@ button {
 .benefits-list p {
   color: #474747;
   line-height: 150%;
+}
+.why-section .benefits-list p{
   max-width: 420px;
 }
 .logo-track {
@@ -883,10 +893,11 @@ footer .row + p {
    ============================ */
 .about-hero {
   padding-block: 70px;
+  overflow: hidden
 }
-.about-hero + .services-section {
+/* .about-hero + .services-section {
   margin-block: 40px;
-}
+} */
 .about-hero .row {
   --bs-gutter-x: 0.5rem;
 }
@@ -910,15 +921,12 @@ footer .row + p {
 .services-section .bordered-text:nth-of-type(2) {
   flex: 1;
 }
-.maxed-img img {
-  max-height: 476px;
-}
-.our-values {
+/* .our-values {
   padding-block: 80px;
-}
-.different {
+} */
+/* .different {
   padding-block: 80px;
-}
+} */
 .different .section-description {
   max-width: 830px;
 }
@@ -928,12 +936,6 @@ footer .row + p {
   border: 1px solid #0000000a;
   background: rgba(107, 175, 184, 0.08);
   border-radius: 12px;
-}
-.curved-card-start {
-  border-radius: 12px 63px 12px 12px;
-}
-.curved-card-end {
-  border-radius: 12px 12px 12px 46px;
 }
 .service-departments .row {
   --bs-gutter-x: 12px;
@@ -1617,6 +1619,13 @@ div .opacity-element:not(:last-of-type) {
     box-shadow: 0px 4px 11.8px 0px #0000002b;
     border-radius: 6px;
     padding: 24px;
+  }
+  .different .row{
+    --bs-gutter-y: 12px;
+  }
+  .our-values.our-values .img-container img{
+    width: 100%;
+    margin-top: 12px;
   }
   .services-row .slider-content {
     margin-bottom: 48px;

@@ -55,6 +55,19 @@
   font-size: 53px;
   line-height: 62px;
 }
+.our-values .benefits-list h3 {
+  margin-bottom: 6px;
+}
+.curved-card-start {
+  border-radius: 63px 12px 12px 12px;
+}
+.curved-card-end {
+  border-radius: 12px 12px 46px 12px;
+}
+.service-department {
+  padding: 42px 16px;
+  min-height: 252px;
+}
 @media(max-width: 991px){
   .hero-section-img {
     margin-top: -200px;
