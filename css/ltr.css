@@ -66,6 +66,10 @@
   .soon-badge {
     font-size: 15px;
   }
+  .big-heading{
+    font-size: 53px;
+    line-height: 62px;
+  }
 }
 @media(max-width: 767px){
   .hero-section-img {
