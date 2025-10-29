@@ -1673,6 +1673,9 @@ div .opacity-element:not(:last-of-type) {
   .logo-track {
     gap: 2px;
   }
+  .my-40{
+    margin-block: 20px;
+  }
   .py-80 {
     padding-block: 40px;
   }
