@@ -247,7 +247,7 @@ button {
   margin-top: 132px;
   /* border-radius: 32px; */
 }
-.home-content.main-content{
+.home-content.main-content {
   padding-top: 14px;
 }
 .btn-base-primary {
@@ -288,28 +288,28 @@ button {
 .mb-12 {
   margin-bottom: 12px;
 }
-.mb-60{
+.mb-60 {
   margin-bottom: 60px;
 }
-.mb-64{
+.mb-64 {
   margin-bottom: 64px;
 }
 .py-40 {
   padding-block: 40px;
 }
-.pt-40{
+.pt-40 {
   padding-top: 40px;
 }
 .pb-40 {
   padding-bottom: 40px;
 }
-.mb-48{
+.mb-48 {
   margin-bottom: 48px;
 }
 .gap-12 {
   gap: 12px;
 }
-.gap-16{
+.gap-16 {
   gap: 16px;
 }
 .mt-60 {
@@ -602,14 +602,14 @@ button {
   /* gap: 16px; */
   /* margin-bottom: 48px; */
 }
-.provided-services .row{
+.provided-services .row {
   --bs-gutter-y: 20px;
-} 
+}
 .provided-services .section-top p {
   max-width: 88%;
   margin-inline: auto;
 }
-.partners .slick-slide{
+.partners .slick-slide {
   min-height: 92px;
   max-height: 92px;
   display: flex !important;
@@ -1588,17 +1588,17 @@ div .opacity-element:not(:last-of-type) {
     padding: 24px 24px 36px;
     height: 100%;
   }
-  .col-md-6 .service-card {
+  .col-lg-6 .service-card {
     min-height: 449px;
   }
-  .col-md-6 .soon-part {
+  .col-lg-6 .soon-part {
     height: 244px;
   }
   .why-img {
     margin-inline-start: 50px;
   }
 }
-@media(min-width: 767px){
+@media (min-width: 767px) {
   .section-top {
     max-width: 86%;
     margin-inline: auto;
@@ -1615,6 +1615,12 @@ div .opacity-element:not(:last-of-type) {
     border-radius: 6px;
     padding: 24px;
   }
+  .services-row .slider-content {
+    margin-bottom: 48px;
+  }
+  .stats-section .row > *:not(:last-child) {
+    margin-bottom: 12px;
+  }
   .blog-card {
     margin-bottom: 32px;
   }
@@ -1622,10 +1628,10 @@ div .opacity-element:not(:last-of-type) {
     gap: 12px;
     margin-bottom: 24px;
   }
-  .navbar-nav > li:first-of-type{
+  .navbar-nav > li:first-of-type {
     margin-bottom: 12px;
   }
-  .navbar-nav h6{
+  .navbar-nav h6 {
     font-weight: 700;
     color: var(--black-color);
   }
@@ -1634,45 +1640,45 @@ div .opacity-element:not(:last-of-type) {
     border: 0;
     display: block !important;
   }
-  .navbar .dropdown-menu .dropdown-item{
+  .navbar .dropdown-menu .dropdown-item {
     white-space: normal;
   }
-  .accordion-button{
+  .accordion-button {
     white-space: normal;
   }
   .why-img {
-    margin-bottom: 40px
+    margin-bottom: 40px;
   }
-  .benefits-list li{
+  .benefits-list li {
     gap: 12px;
   }
-  .benefits-list h3{
+  .benefits-list h3 {
     font-size: 18px;
   }
-  .why-section{
+  .why-section {
     padding-block: 40px;
   }
-  .logo-track{
+  .logo-track {
     gap: 2px;
   }
-  .py-80{
+  .py-80 {
     padding-block: 40px;
   }
-  .faq-card{
+  .faq-card {
     padding: 12px;
   }
-  .accordion-button{
+  .accordion-button {
     gap: 16px;
     font-size: 15px;
     padding: 12px;
   }
-  .accordion-button::after{
+  .accordion-button::after {
     height: 24px;
     width: 24px;
     min-width: 24px;
     background-size: 10px;
   }
-  .accordion-body{
+  .accordion-body {
     font-size: 14px;
     padding: 10px 12px 12px 12px;
   }
@@ -1680,23 +1686,23 @@ div .opacity-element:not(:last-of-type) {
     border-top-right-radius: 12px;
     border-top-left-radius: 12px;
   }
-  .accordion-button.collapsed{
+  .accordion-button.collapsed {
     border-radius: 12px;
   }
-  .contact-us.container{
+  .contact-us.container {
     padding-inline: 31px 0;
     margin-top: 48px;
     margin-block: 48px 40px;
     padding-top: 52px;
   }
-  .faq{
+  .faq {
     margin-block: 40px;
   }
-  footer{
+  footer {
     margin-top: 40px;
     padding-block: 80px 40px;
   }
-  .footer-upper-part p{
+  .footer-upper-part p {
     font-size: 18px;
     padding-top: 50px;
   }
@@ -1706,55 +1712,62 @@ div .opacity-element:not(:last-of-type) {
     line-height: 150%;
     letter-spacing: -0.32px;
   }
-  .light-link{
+  .light-link {
     margin-bottom: 56px;
   }
   .socials {
     gap: 18px;
     margin-block: 16px 32px;
   }
-  .socials svg{
+  .socials svg {
     width: 24px;
-  }
-  footer .row > div:last-child{
-    margin-top: 75px;
   }
   footer .row + p {
     margin-top: 90px;
   }
-  .contact-text span{
+  .contact-text span {
     font-size: 12px;
   }
-  .contact-us .whatsapp-btn{
+  .contact-us .whatsapp-btn {
     margin-top: 18px;
     font-size: 10px;
     padding: 10px 16px;
   }
-  .contact-img{
+  .contact-img {
     margin-top: 40px;
   }
   .whatsapp-btn svg {
     width: 18px;
   }
-  .contact-text .bold-text{
+  .contact-text .bold-text {
     font-size: 20px;
     margin-block: 6px 8px;
   }
-  .contact-text p:not(.bold-text){
+  .contact-text p:not(.bold-text) {
     font-size: 16px;
   }
-  .blog-title{
+  .blog-title {
     font-size: 19px;
     line-height: 26px;
     margin-block: 17px;
   }
-  .provided-services{
+  .provided-services {
     padding-block: 80px;
   }
+  .section-title-description h2 {
+    padding-bottom: 12px;
+  }
 }
-@media (max-width: 768px) {
-  body{
+@media (max-width: 991px) {
+  body {
     font-size: 14px;
+  }
+  .benefit-icon {
+    min-width: 36px;
+    height: 36px;
+  }
+  .benefit-icon svg {
+    width: 17px;
   }
   .slider-wrapper {
     height: 300px;
@@ -1768,7 +1781,7 @@ div .opacity-element:not(:last-of-type) {
   .home-content.main-content {
     padding-top: 32px;
   }
-  .pt-40.main-content{
+  .pt-40.main-content {
     padding-top: 21px;
     padding-bottom: 46px;
   }
@@ -1778,6 +1791,7 @@ div .opacity-element:not(:last-of-type) {
   }
   .hero-section-img {
     margin-top: unset;
+    margin-bottom: 26px;
   }
   .stats-card {
     min-height: 80px;
@@ -1787,93 +1801,104 @@ div .opacity-element:not(:last-of-type) {
     width: 34px;
     height: 34px;
   }
-  .section-title{
+  .section-title {
     font-size: 26px;
   }
-  .section-title-description h2{
-    padding-bottom: 12px;
-  }
-  .services-row .slider-content{
-    margin-bottom: 48px;
-  }
-  .services-text p{
+  .services-text p {
     font-size: 16px;
     margin-bottom: 20px;
   }
-  .services-text p span{
+  .services-text p span {
     font-size: 16px;
   }
-  .contact-content .section-title{
+  .contact-content .section-title {
     font-size: 32px;
     line-height: 120%;
   }
-  .mb-60{
+  .mb-60 {
     margin-bottom: 40px;
   }
-  .contact-form{
+  .contact-form {
     padding: 16px;
   }
-  .stats-section{
-    padding-block: 26px;
-    margin-block: 12px;
-  }
-  .stats-section .row>*:not(:last-child){
-    margin-bottom: 12px;
-  }
-  .stats-card p{
+  .stats-card p {
     font-size: 13px;
     line-height: 20px;
   }
-  .counter-element span{
+  .counter-element span {
     font-size: 32px;
     line-height: 20px;
   }
-  .counter-element small{
+  .counter-element small {
     display: block;
     font-size: 11px;
     line-height: 14px;
     text-align: end;
   }
-  .service-card h3{
+  .service-card h3 {
     font-size: 18px;
     line-height: 29.13px;
   }
-  .service-card p{
+  .service-card p {
     margin-block: 12px !important;
   }
-  .soon-part{
+  .soon-part {
     height: 178px;
   }
-  .service-card{
+  .service-card {
     min-height: 380px;
     max-height: 380px;
     margin-top: 20px;
   }
 
-
-
-
-
-
-
-
-
-  .bottom-circle svg{
+  .bottom-circle svg {
     width: 34px;
     height: 34px;
   }
-  .top-circle{
+  .top-circle {
     width: 34px;
     height: 34px;
-    top: -18px
+    top: -18px;
   }
 }
-@media(max-width: 540px){
+@media (max-width: 767px) {
+  .stats-section {
+    padding-block: 26px;
+    margin-block: 12px;
+  }
+  footer .row > div:last-child {
+    margin-top: 75px;
+  }
+}
+@media (max-width: 540px) {
   .navbar {
     padding-inline: 0;
   }
-  .container{
+  .container {
     padding-inline: 16px;
+  }
+}
+@media(min-width: 992px) and (max-width: 1280px){
+  .stats-card p {
+    font-size: 13px;
+    line-height: 19px;
+  }
+  .counter-element span {
+    font-size: 36px;
+    line-height: 48px;
+  }
+  .counter-element small {
+    font-size: 15px;
+  }
+}
+@media (min-width: 992px) and (max-width: 1024px) {
+  .hero-section-img {
+    margin-top: -270px;
+  }
+}
+@media (min-width: 1025px) and (max-width: 1280px) {
+  .hero-section-img {
+    margin-top: -330px;
   }
 }
 .slider-title {
@@ -1943,7 +1968,7 @@ div .opacity-element:not(:last-of-type) {
   width: 14px;
   height: 14px;
 }
-@media(max-width: 340px){
+@media (max-width: 340px) {
   .hero-section h1 {
     font-size: 32px;
     line-height: 48px;
@@ -1957,10 +1982,10 @@ div .opacity-element:not(:last-of-type) {
   .section-description {
     font-size: 12px;
   }
-  .gap-12{
+  .gap-12 {
     gap: 8px;
   }
-  .gap-16{
+  .gap-16 {
     gap: 12px;
   }
 }

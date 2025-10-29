@@ -320,3 +320,8 @@
 .whatsapp-btn svg {
   margin-inline-start: 10px;
 }
+@media(max-width: 991px){
+  .hero-section .container {
+    max-width: 655px;
+  }
+}
