@@ -51,6 +51,10 @@
 .whatsapp-btn svg {
   margin-inline-end: 10px;
 }
+.big-heading{
+  font-size: 53px;
+  line-height: 62px;
+}
 @media(max-width: 991px){
   .hero-section-img {
     margin-top: -200px;
@@ -65,10 +69,6 @@
   }
   .soon-badge {
     font-size: 15px;
-  }
-  .big-heading{
-    font-size: 53px;
-    line-height: 62px;
   }
 }
 @media(max-width: 767px){
