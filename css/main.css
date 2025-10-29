@@ -621,9 +621,9 @@ button {
   display: flex !important;
   align-items: center;
 }
-.why-section {
+/* .why-section {
   padding-block: 80px;
-}
+} */
 .why-section .section-top {
   max-width: 932px;
 }
@@ -1667,9 +1667,9 @@ div .opacity-element:not(:last-of-type) {
   .benefits-list h3 {
     font-size: 18px;
   }
-  .why-section {
+  /* .why-section {
     padding-block: 40px;
-  }
+  } */
   .logo-track {
     gap: 2px;
   }
@@ -1771,6 +1771,12 @@ div .opacity-element:not(:last-of-type) {
   }
   .section-title-description h2 {
     padding-bottom: 12px;
+  }
+  .main-text {
+    line-height: 21px;
+  }
+  .services-section .img-container img{
+    margin-top: 32px;
   }
 }
 @media (max-width: 991px) {

@@ -51,10 +51,6 @@
 .whatsapp-btn svg {
   margin-inline-end: 10px;
 }
-.big-heading{
-  font-size: 53px;
-  line-height: 62px;
-}
 .our-values .benefits-list h3 {
   margin-bottom: 6px;
 }
@@ -83,9 +79,19 @@
   .soon-badge {
     font-size: 15px;
   }
+  .big-heading {
+    font-size: 34px;
+    line-height: 47px;
+  } 
 }
 @media(max-width: 767px){
   .hero-section-img {
     margin-top: -80px;
+  }
+}
+@media(min-width: 992px){
+  .big-heading{
+    font-size: 53px;
+    line-height: 62px;
   }
 }
