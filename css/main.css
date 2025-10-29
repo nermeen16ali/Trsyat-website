@@ -1703,9 +1703,12 @@ div .opacity-element:not(:last-of-type) {
   }
   .contact-us.container {
     padding-inline: 31px 0;
-    margin-top: 48px;
     margin-block: 48px 40px;
     padding-top: 52px;
+    border-radius: 9.15px;
+  }
+  .about-hero .img-container{
+    margin-top: 40px;
   }
   .faq {
     margin-block: 40px;
