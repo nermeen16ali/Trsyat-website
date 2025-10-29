@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="css/main.css" />
     <link rel="stylesheet" href="css/ltr.css" />
   </head>
-  <body class="dashboard">
+  <body>
     <!-- Top Navigation Bar -->
     <nav class="navbar navbar-expand-lg">
       <div class="container">
@@ -55,9 +55,35 @@
     
         <!-- Menu -->
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <ul class="navbar-nav mx-auto">
+            <li
+              class="d-flex align-items-center justify-content-between d-lg-none"
+            >
+              <h6>Menu</h6>
+              <button
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                >
+                  <path
+                    d="M5.33333 15.8333L4.16667 14.6666L8.83333 9.99996L4.16667 5.33329L5.33333 4.16663L10 8.83329L14.6667 4.16663L15.8333 5.33329L11.1667 9.99996L15.8333 14.6666L14.6667 15.8333L10 11.1666L5.33333 15.8333Z"
+                    fill="black"
+                  />
+                </svg>
+              </button>
+            </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+              <a class="nav-link" aria-current="page" href="index.html">Home</a>
             </li>
     
             <li class="nav-item dropdown">
@@ -107,12 +133,12 @@
               <a class="nav-link" href="about.html">About</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="contact-us.html">Contact</a>
+              <a class="nav-link active" href="contact-us.html">Contact</a>
             </li>
           </ul>
     
           <div class="d-flex align-items-center">
-            <a href="index.html" class="btn-base-primary">
+            <a href="contact-us-one-time-service.html" class="btn-base-primary">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="20"
@@ -126,7 +152,7 @@
                   stroke-width="1.5"
                 />
               </svg>
-              English
+              عربي
             </a>
             <span class="ms-3">
               <a class="text-decoration-underline more-link" href="#">Contact Us</a>
@@ -141,9 +167,9 @@
       </div>
     </nav> 
     <!-- Main Tab Navigation -->
-    <main class="main-content contact-content">
+    <main class="main-content contact-content pt-40">
       <section class="contact container">
-        <div class="section-top text-center">
+        <div class="section-top text-center mb-60 gap-12">
           <h4 class="sub-heading">Contact Us</h4>
           <h2 class="section-title">Get in Touch to Request a One-Time Service</h2>
           <p class="colored-7f">
@@ -156,6 +182,7 @@
             <input
               type="text"
               class="form-control"
+              name="name"
               placeholder="Jacob Moore"
               required
             />
@@ -166,6 +193,7 @@
             <input
               type="text"
               class="form-control"
+              name="phone"
               placeholder="+966"
               required
             />
@@ -176,6 +204,7 @@
             <input
               type="text"
               class="form-control"
+              name="company name"
               placeholder="Company Name"
               required
             />
@@ -264,13 +293,14 @@
             Contact Us via WhatsApp
           </button>
         </form>
-        
       </section>
     </main>
-
+    <div class="back_to_top">
+      <img src="images/up.svg" class="img-fluid" alt="back to top">
+    </div>
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <!-- Custom JS -->
-    <script type="module" src="js/main.js"></script>
+    <script src="js/main.js"></script>
   </body>
 </html>

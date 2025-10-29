@@ -112,7 +112,7 @@
           </ul>
     
           <div class="d-flex align-items-center">
-            <a href="index.html" class="btn-base-primary">
+            <a href="contact-us-pricing.html" class="btn-base-primary">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="20"
@@ -126,10 +126,10 @@
                   stroke-width="1.5"
                 />
               </svg>
-              English
+              عربي
             </a>
             <span class="ms-3">
-              <a class="text-decoration-underline more-link" href="#">Contact Us</a>
+              <a class="text-decoration-underline more-link" href="contact-us-ltr.html">Contact Us</a>
               <a href="#">
                   <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
                       <path fill-rule="evenodd" clip-rule="evenodd" d="M3.75 1.5C3.33579 1.5 3 1.16421 3 0.75C3 0.335786 3.33579 0 3.75 0H12.75C13.1642 0 13.5 0.335786 13.5 0.75V9.75C13.5 10.1642 13.1642 10.5 12.75 10.5C12.3358 10.5 12 10.1642 12 9.75V2.56066L1.28033 13.2803C0.987437 13.5732 0.512563 13.5732 0.21967 13.2803C-0.0732233 12.9874 -0.0732233 12.5126 0.21967 12.2197L10.9393 1.5H3.75Z" fill="#6BAFB8"/>
@@ -141,9 +141,9 @@
       </div>
     </nav> 
     <!-- Main Tab Navigation -->
-    <main class="main-content contact-content">
+    <main class="main-content contact-content pt-40">
       <section class="contact container">
-        <div class="section-top text-center">
+        <div class="section-top text-center mb-60 gap-12">
           <h4 class="sub-heading">Contact Us</h4>
           <h2 class="section-title">
             Get in Touch Now
@@ -162,6 +162,7 @@
               type="text"
               class="form-control"
               placeholder="Jacob Moore"
+              name="name"
               required
             />
           </div>
@@ -172,6 +173,7 @@
               type="text"
               class="form-control"
               placeholder="+966"
+              name="phone"
               required
             />
           </div>
@@ -181,6 +183,7 @@
             <input
               type="text"
               class="form-control"
+              name="company name"
               placeholder="Your Company"
               required
             />
@@ -271,10 +274,13 @@
         </form>
       </section>
     </main>
+    <div class="back_to_top">
+      <img src="images/up.svg" class="img-fluid" alt="back to top">
+    </div>
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <!-- Custom JS -->
-    <script type="module" src="js/main.js"></script>
+    <script src="js/main.js"></script>
   </body>
 </html>

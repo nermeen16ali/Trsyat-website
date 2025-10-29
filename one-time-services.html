@@ -366,53 +366,87 @@
         </div>
       </section>
       <section class="partners container">
-        <div class="section-top text-center">
+        <div class="section-top text-center gap-16 mb-64">
           <h4 class="sub-heading">عملاؤنا</h4>
           <h2 class="section-title">شركات رائدة وثقت بنا</h2>
           <p class="section-description">
             نفخر بثقة نخبة الشركات التي اعتمدت على ترسيات لإدارة مناقصاتها.
           </p>
         </div>
-        <div class="logo-track d-flex align-items-center">
-          <div class="logo-item img-container">
+        <div class="slider-no-controls">
+          <div class="slide-item logo-item">
             <img src="images/Alkhaleej.png" class="img-fluid" alt="الخليج" />
           </div>
-          <div class="logo-item img-container">
+          <div class="slide-item logo-item">
             <img
               src="images/tarkeep.png"
               class="img-fluid"
               alt="تركيب الأعمال"
             />
           </div>
-          <div class="logo-item img-container">
+          <div class="slide-item logo-item">
             <img
               src="images/GooDeal.png"
               class="img-fluid"
               alt="مؤسسة الأتفاق الجيد للخدمات التسويقية"
             />
           </div>
-          <div class="logo-item img-container">
+          <div class="slide-item logo-item">
             <img src="images/Almotwr.png" class="img-fluid" alt="المطور" />
           </div>
-          <div class="logo-item img-container">
+          <div class="slide-item logo-item">
             <img
               src="images/AlAkhiar.png"
               class="img-fluid"
               alt="مساكن الأخيار للبناء والمقاولات"
             />
           </div>
-          <div class="logo-item img-container">
+          <div class="slide-item logo-item">
             <img
               src="images/Aabian-Vendor.png"
               class="img-fluid"
               alt="Arabian Vendor Co"
             />
           </div>
-          <div class="logo-item img-container">
+          <div class="slide-item logo-item">
             <img src="images/Albenaa.png" class="img-fluid" alt="طور البناء" />
           </div>
-          <div class="logo-item img-container">
-            <img src="images/unistep.png" class="img-fluid" alt="Unistep" />
+          <div class="slide-item logo-item">
+            <img src="images/Alkhaleej.png" class="img-fluid" alt="الخليج" />
+          </div>
+          <div class="slide-item logo-item">
+            <img
+              src="images/tarkeep.png"
+              class="img-fluid"
+              alt="تركيب الأعمال"
+            />
+          </div>
+          <div class="slide-item logo-item">
+            <img
+              src="images/GooDeal.png"
+              class="img-fluid"
+              alt="مؤسسة الأتفاق الجيد للخدمات التسويقية"
+            />
+          </div>
+          <div class="slide-item logo-item">
+            <img src="images/Almotwr.png" class="img-fluid" alt="المطور" />
+          </div>
+          <div class="slide-item logo-item">
+            <img
+              src="images/AlAkhiar.png"
+              class="img-fluid"
+              alt="مساكن الأخيار للبناء والمقاولات"
+            />
+          </div>
+          <div class="slide-item logo-item">
+            <img
+              src="images/Aabian-Vendor.png"
+              class="img-fluid"
+              alt="Arabian Vendor Co"
+            />
+          </div>
+          <div class="slide-item logo-item">
+            <img src="images/Albenaa.png" class="img-fluid" alt="طور البناء" />
           </div>
         </div>
       </section>
@@ -616,6 +650,13 @@
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery (required for Slick) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Slick Slider JS -->
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"
+    ></script>
     <!-- Custom JS -->
     <script type="module" src="js/main.js"></script>
     <script>
@@ -648,5 +689,46 @@
         });
       });
     </script>
+        <script>
+          $(document).ready(function () {
+            // First Slider - No Controls, Autoplay
+            $(".slider-no-controls").slick({
+              rtl: true,
+              slidesToShow: 7,
+              slidesToScroll: 1,
+              autoplay: true,
+              autoplaySpeed: 1000,
+              arrows: false,
+              dots: false,
+              infinite: true,
+              speed: 500,
+              cssEase: "ease-in-out",
+              pauseOnHover: true,
+              responsive: [
+                {
+                  breakpoint: 1024,
+                  settings: {
+                    slidesToShow: 5,
+                    slidesToScroll: 1,
+                  },
+                },
+                {
+                  breakpoint: 768,
+                  settings: {
+                    slidesToShow: 3,
+                    slidesToScroll: 1,
+                  },
+                },
+                {
+                  breakpoint: 480,
+                  settings: {
+                    slidesToShow: 3,
+                    slidesToScroll: 1,
+                  },
+                },
+              ],
+            });
+          });
+        </script>
   </body>
 </html>
