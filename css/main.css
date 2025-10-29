@@ -1566,6 +1566,9 @@ div .opacity-element:not(:last-of-type) {
     height: 400px;
   }
 } */
+.base-btn:not(.watch-link) svg {
+  margin-inline-start: 13.5px;
+}
 @media (min-width: 992px) {
   .navbar .dropdown-menu {
     padding: 9.5px 24px 15.5px;
@@ -1848,7 +1851,7 @@ div .opacity-element:not(:last-of-type) {
   .service-card {
     min-height: 380px;
     max-height: 380px;
-    margin-top: 20px;
+    /* margin-top: 20px; */
   }
 
   .bottom-circle svg {
@@ -1866,7 +1869,14 @@ div .opacity-element:not(:last-of-type) {
     padding-block: 26px;
     margin-block: 12px;
   }
-  footer .row > div:last-child {
+  .service-card {
+    min-height: unset;
+    max-height: unset;
+  }
+  .soon-part{
+     margin-top: 20px;
+  }
+  footer .row .row > div:last-child {
     margin-top: 75px;
   }
 }
@@ -1878,7 +1888,7 @@ div .opacity-element:not(:last-of-type) {
     padding-inline: 16px;
   }
 }
-@media(min-width: 992px) and (max-width: 1280px){
+@media (min-width: 992px) and (max-width: 1280px) {
   .stats-card p {
     font-size: 13px;
     line-height: 19px;

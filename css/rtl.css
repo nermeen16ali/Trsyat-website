@@ -141,15 +141,26 @@
 
 /* Loading text */
 .loading-text {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #6bafb8, #8dd4dc, #6bafb8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
   color: #6bafb8;
-  /* color: #fff; */
+}
+
+/* .loading-text {
+  color: #6bafb8;
   font-size: 18px;
   font-weight: 600;
   margin-top: 20px;
   letter-spacing: 2px;
   text-transform: uppercase;
   text-shadow: 0 0 10px rgba(107, 175, 184, 0.5);
-}
+} */
 
 .loading-text::after {
   content: "";
@@ -284,9 +295,7 @@
 .top-circle {
   transform: translateX(50%);
 }
-.base-btn:not(.watch-link) svg {
-  margin-inline-start: 13.5px;
-}
+
 .base-btn.watch-link {
   padding: 12px 16px 12px 24px;
 }
