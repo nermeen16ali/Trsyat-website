@@ -669,14 +669,13 @@ button {
   background-color: rgba(255, 255, 255, 0);
   box-shadow: 0px 0px 0px 1px #e9ebf1;
   border-radius: 12px;
-  margin-bottom: 32px;
   text-align: center;
 }
 .blog-title {
   font-size: 22.13px;
   letter-spacing: -0.47px;
   line-height: 28.8px;
-  margin-bottom: 17px;
+  margin-block: 17px 32px;
   color: var(--text-black-color);
 }
 .outlined-gray-link {
@@ -1688,6 +1687,7 @@ div .opacity-element:not(:last-of-type) {
     padding-inline: 31px 0;
     margin-top: 48px;
     margin-block: 48px 40px;
+    padding-top: 52px;
   }
   .faq{
     margin-block: 40px;
@@ -1742,6 +1742,14 @@ div .opacity-element:not(:last-of-type) {
   }
   .contact-text p:not(.bold-text){
     font-size: 16px;
+  }
+  .blog-title{
+    font-size: 19px;
+    line-height: 26px;
+    margin-block: 17px;
+  }
+  .provided-services{
+    padding-block: 80px;
   }
 }
 @media (max-width: 768px) {
@@ -1934,4 +1942,25 @@ div .opacity-element:not(:last-of-type) {
 .back_to_top img {
   width: 14px;
   height: 14px;
+}
+@media(max-width: 340px){
+  .hero-section h1 {
+    font-size: 32px;
+    line-height: 48px;
+  }
+  .section-title {
+    font-size: 21px;
+  }
+  .sub-heading {
+    font-size: 16px;
+  }
+  .section-description {
+    font-size: 12px;
+  }
+  .gap-12{
+    gap: 8px;
+  }
+  .gap-16{
+    gap: 12px;
+  }
 }
