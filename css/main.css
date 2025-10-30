@@ -314,6 +314,9 @@ button {
 .my-40 {
   margin-block: 40px;
 }
+.py-64{
+  padding-block: 64px;
+}
 .mb-48 {
   margin-bottom: 48px;
 }
@@ -1009,9 +1012,9 @@ footer .row + p {
 .plans {
   padding-block: 24px 64px;
 }
-.plans + .service-explain {
+/* .plans + .service-explain {
   padding-block: 60px;
-}
+} */
 .plans + .service-explain .section-top {
   max-width: 650px;
   margin-bottom: unset;
@@ -1231,7 +1234,8 @@ footer .row + p {
   border-bottom-width: 0;
 }
 .packages-details .bg-prim-alt {
-  padding: 66px 16px;
+  padding: 82px 16px;
+  /* padding: 66px 16px; */
   border-radius: 12px;
 }
 .bg-prim-alt h4 {
@@ -1749,8 +1753,8 @@ div .opacity-element:not(:last-of-type) {
     border-radius: 6px;
     padding: 24px;
   }
-  .plans + .service-explain .row > div.col-lg-5 {
-    margin-top: 60px;
+  .py-64{
+    padding-block: 32px;
   }
   .package-text{
     gap: 32px;
@@ -2131,9 +2135,9 @@ div .opacity-element:not(:last-of-type) {
     width: 100%;
     min-width: 162px;
   }
-  .plans + .service-explain{
+  /* .plans + .service-explain{
     padding-bottom: 16px;
-  }
+  } */
 }
 @media (max-width: 767px) {
   .stats-section {
