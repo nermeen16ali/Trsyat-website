@@ -1012,12 +1012,15 @@ footer .row + p {
 .plans {
   padding-block: 24px 64px;
 }
+.grayed-box ul{
+  padding-inline-start: 24px;
+}
 /* .plans + .service-explain {
   padding-block: 60px;
 } */
 .plans + .service-explain .section-top {
   max-width: 650px;
-  margin-bottom: unset;
+  /* margin-bottom: unset; */
 }
 .service-explain .outlined-gray-link {
   padding: 8px 12px;
