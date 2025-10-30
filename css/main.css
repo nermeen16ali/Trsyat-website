@@ -52,6 +52,11 @@ h2,
 h4 {
   font-weight: 500;
 }
+@media (min-width: 1400px){
+  .container{
+    max-width: 1200px;
+  }
+}
 :focus-visible {
   outline: none;
 }
@@ -247,7 +252,10 @@ button {
   margin-top: 132px;
   /* border-radius: 32px; */
 }
-.home-content.main-content {
+.main-content:not(.home-content){
+  padding-top: 40px;
+}
+.main-content.home-content {
   padding-top: 14px;
 }
 .btn-base-primary {
@@ -673,6 +681,9 @@ button {
 .blog-card .section-description {
   line-height: 21.8px;
   letter-spacing: -0.09px;
+}
+.blog-card-body .grayed-text{
+  line-height: 30px;
 }
 .blog-card-img {
   padding: 4px;
@@ -1620,6 +1631,15 @@ div .opacity-element:not(:last-of-type) {
     border-radius: 6px;
     padding: 24px;
   }
+  .blog-details .section-top .d-flex{
+    gap: 14px;
+  }
+  .main-content:not(.home-content){
+    padding-top: 21px;
+  }
+  .blog-details{
+    padding-top: 9px;
+  }
   .different .row{
     --bs-gutter-y: 12px;
   }
@@ -1633,8 +1653,11 @@ div .opacity-element:not(:last-of-type) {
   .stats-section .row > *:not(:last-child) {
     margin-bottom: 12px;
   }
-  .blog-card {
+  .our-blog .blog-card {
     margin-bottom: 32px;
+  }
+  .blog-card-body > ul li{
+    margin-inline-start: 24px;
   }
   .navbar-nav {
     gap: 12px;
