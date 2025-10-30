@@ -1482,6 +1482,9 @@ footer .row + p {
 .video-section {
   height: 645px;
 }
+.video-section .main-text{
+  max-width: 614px;
+}
 .section-text .base-btn {
   margin-top: 24px;
 }
