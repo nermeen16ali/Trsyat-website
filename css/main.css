@@ -2068,6 +2068,10 @@ div .opacity-element:not(:last-of-type) {
     font-size: 32px;
     line-height: 48px;
   }
+  .srv-content .big-heading {
+    font-size: 28px;
+    line-height: 41px;
+  }
   .section-title {
     font-size: 21px;
   }
