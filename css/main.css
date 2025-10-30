@@ -252,12 +252,6 @@ button {
   margin-top: 132px;
   /* border-radius: 32px; */
 }
-.main-content:not(.home-content), .main-content:not(.srv-content){
-  padding-top: 40px;
-}
-.main-content.home-content {
-  padding-top: 14px;
-}
 .btn-base-primary {
   background-color: var(--primary-base-color);
   border: 1px solid #0000001a;
@@ -1588,6 +1582,12 @@ div .opacity-element:not(:last-of-type) {
     box-shadow: 0px 4px 11.8px 0px #0000002b;
     top: 150%;
   }
+  .main-content:not(.home-content), .main-content:not(.srv-content){
+    padding-top: 40px;
+  }
+  .main-content.home-content {
+    padding-top: 14px;
+  }
   .video-section {
     height: 645px;
   }
@@ -1652,8 +1652,11 @@ div .opacity-element:not(:last-of-type) {
   .blog-details .section-top .d-flex{
     gap: 14px;
   }
-  .main-content:not(.home-content), .main-content:not(.srv-content){
+  /* .main-content:not(.home-content), .main-content:not(.srv-content){
     padding-top: 21px;
+  } */
+  .main-content{
+    padding-top: 32px;
   }
   .blog-details{
     padding-top: 9px;
@@ -1835,10 +1838,6 @@ div .opacity-element:not(:last-of-type) {
   .mt-80{
     margin-top: 40px;
   }
-  .about-content .big-heading {
-    font-size: 40px;
-    line-height: 56px;
-  }
   .benefit-icon {
     min-width: 36px;
     height: 36px;
@@ -1858,13 +1857,13 @@ div .opacity-element:not(:last-of-type) {
   .main-content {
     margin-top: 64px;
   }
-  .home-content.main-content {
+  /* .home-content.main-content {
     padding-top: 32px;
-  }
-  .pt-40.main-content {
+  } */
+  /* .pt-40.main-content {
     padding-top: 21px;
     padding-bottom: 46px;
-  }
+  } */
   .hero-section h1 {
     font-size: 40px;
     line-height: 56px;
@@ -1940,9 +1939,9 @@ div .opacity-element:not(:last-of-type) {
     height: 34px;
     top: -18px;
   }
-  .main-content.srv-content{
+  /* .main-content.srv-content{
     padding-top: 32px;
-  }
+  } */
 }
 @media (max-width: 767px) {
   .stats-section {
@@ -1955,6 +1954,9 @@ div .opacity-element:not(:last-of-type) {
   }
   .soon-part{
      margin-top: 20px;
+  }
+  .consulting-services .row > div:not(:last-child){
+    margin-bottom: 60px;
   }
   footer .row .row > div:last-child {
     margin-top: 75px;
