@@ -1345,9 +1345,9 @@ footer .row + p {
 .promotion .section-top {
   gap: 32px;
 }
-.promotion + .service-explain .row > div {
+/* .promotion + .service-explain .row > div {
   margin-top: 64px;
-}
+} */
 .promotion + .service-explain .section-top p {
   max-width: 600px;
 }
@@ -1739,6 +1739,14 @@ div .opacity-element:not(:last-of-type) {
     max-width: 86%;
     margin-inline: auto;
   }
+  .section-top{
+    max-width: 100%;
+  }
+  .promotion .img-container{
+    max-width: 90%;
+    margin-inline: auto;
+    margin-top: 40px;
+  }
 }
 @media (min-width: 767px) and (max-width: 991px) {
   .package {
@@ -1755,6 +1763,11 @@ div .opacity-element:not(:last-of-type) {
     box-shadow: 0px 4px 11.8px 0px #0000002b;
     border-radius: 6px;
     padding: 24px;
+  }
+  .promotion{
+    padding-top: 38px;
+    padding-inline-start: 15px;
+    border-radius: 0;
   }
   .py-64{
     padding-block: 32px;
@@ -2163,6 +2176,9 @@ div .opacity-element:not(:last-of-type) {
   .stats-section {
     padding-block: 26px;
     margin-block: 12px;
+  }
+  .promotion .img-container{
+    margin-top: 30px;
   }
   .service-card {
     min-height: unset;
