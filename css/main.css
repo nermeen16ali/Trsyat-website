@@ -252,7 +252,7 @@ button {
   margin-top: 132px;
   /* border-radius: 32px; */
 }
-.main-content:not(.home-content){
+.main-content:not(.home-content), .main-content:not(.srv-content){
   padding-top: 40px;
 }
 .main-content.home-content {
@@ -1637,7 +1637,7 @@ div .opacity-element:not(:last-of-type) {
   .blog-details .section-top .d-flex{
     gap: 14px;
   }
-  .main-content:not(.home-content){
+  .main-content:not(.home-content), .main-content:not(.srv-content){
     padding-top: 21px;
   }
   .blog-details{
@@ -1960,6 +1960,11 @@ div .opacity-element:not(:last-of-type) {
 @media (min-width: 1025px) and (max-width: 1280px) {
   .hero-section-img {
     margin-top: -330px;
+  }
+}
+@media(min-width: 992px){
+  .main-content.srv-content{
+    padding-top: 0;
   }
 }
 .slider-title {
