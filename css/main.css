@@ -916,12 +916,12 @@ footer .row + p {
   inset-inline-start: 50%;
   cursor: pointer;
 }
-.register-service {
+/* .register-service {
   padding-block: 80px;
 }
 .register-service {
   padding-block: 80px;
-}
+} */
 /* ============================
    About
    ============================ */
@@ -1764,6 +1764,22 @@ div .opacity-element:not(:last-of-type) {
     border-radius: 6px;
     padding: 24px;
   }
+  .opacity-element{
+    font-size: 14px;
+  }
+  .opacity-element .icon{
+    margin-inline-end: 20px;
+  }
+  .register-service .whatsapp-btn{
+    margin-bottom: 48px;
+  }
+  .opacity-element .icon svg{
+    width: 45px;
+    height: 45px;
+  }
+  .register-service{
+    margin-top: 60px;
+  } 
   .promotion{
     padding-top: 38px;
     padding-inline-start: 15px;
