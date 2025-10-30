@@ -1686,15 +1686,15 @@ div .opacity-element:not(:last-of-type) {
 .section-top + nav {
   margin-top: 32px;
 }
+.plans + .service-explain .srv-explain-row{
+  margin-top: 60px;
+}
 @media (min-width: 992px) {
   .navbar .dropdown-menu {
     padding: 9.5px 24px 15.5px;
     border: 1px solid #00000030;
     box-shadow: 0px 4px 11.8px 0px #0000002b;
     top: 150%;
-  }
-  .plans + .service-explain .srv-explain-row{
-    margin-top: 60px;
   }
   .section-nav {
     min-width: 870px;
