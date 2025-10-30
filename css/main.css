@@ -1843,6 +1843,9 @@ div .opacity-element:not(:last-of-type) {
     min-width: 36px;
     height: 36px;
   }
+  .about-hero{
+    padding-top: 47px;
+  }
   .benefit-icon svg {
     width: 17px;
   }
