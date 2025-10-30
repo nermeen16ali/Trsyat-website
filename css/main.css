@@ -1772,6 +1772,23 @@ div .opacity-element:not(:last-of-type) {
   }
   .section-nav a {
     width: 100%;
+    font-size: 14px;
+    padding: 18px;
+    border-radius: 5.69px;
+  }
+  .py-40{
+    padding-block: 20px;
+  }
+  .packages-details.row > div:first-child{
+    margin-bottom: 24px;
+  }
+  .package-card div > p{
+    margin-bottom: 43px;
+  }
+  .grayed-box{
+    padding: 16px;
+    border-radius: 28px;
+    font-size: 13px;
   }
   .slider-title {
     font-size: 12px;

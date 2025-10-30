@@ -79,6 +79,9 @@
   .soon-badge {
     font-size: 15px;
   }
+  .grayed-box .outlined-gray-link{
+    font-size: 14px;
+  }
   /* .big-heading {
     font-size: 34px;
     line-height: 47px;
