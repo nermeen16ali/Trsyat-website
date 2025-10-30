@@ -61,6 +61,9 @@
   padding: 42px 16px;
   min-height: 252px;
 }
+.play-icon {
+  transform: translateX(-50%);
+}
 @media (max-width: 991px) {
   .hero-section-img {
     margin-top: -200px;

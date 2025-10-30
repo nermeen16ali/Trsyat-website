@@ -307,6 +307,9 @@
 .maxed-img img {
   max-height: 476px;
 }
+.play-icon {
+  transform: translateX(50%);
+}
 /* .features-table tr:first-child td:first-child {
   border-radius: 0 12px 0 0;
 }
