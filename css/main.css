@@ -1012,12 +1012,8 @@ footer .row + p {
 .plans + .service-explain {
   padding-block: 60px;
 }
-.plans + .service-explain .row > div {
-  margin-top: 60px;
-}
 .plans + .service-explain .section-top {
   max-width: 650px;
-  gap: 12px;
   margin-bottom: unset;
 }
 .service-explain .outlined-gray-link {
@@ -1690,6 +1686,9 @@ div .opacity-element:not(:last-of-type) {
     box-shadow: 0px 4px 11.8px 0px #0000002b;
     top: 150%;
   }
+  .plans + .service-explain .srv-explain-row{
+    margin-top: 60px;
+  }
   .section-nav {
     min-width: 870px;
   }
@@ -1734,7 +1733,7 @@ div .opacity-element:not(:last-of-type) {
     margin-inline: auto;
   }
 }
-@media (min-width: 767px) and (max-width: 1280px) {
+@media (min-width: 767px) and (max-width: 991px) {
   .package {
     width: 48%;
   }
@@ -1749,6 +1748,12 @@ div .opacity-element:not(:last-of-type) {
     box-shadow: 0px 4px 11.8px 0px #0000002b;
     border-radius: 6px;
     padding: 24px;
+  }
+  .plans + .service-explain .row > div.col-lg-5 {
+    margin-top: 60px;
+  }
+  .package-text{
+    gap: 32px;
   }
   .heading-56 {
     font-size: 26px;
