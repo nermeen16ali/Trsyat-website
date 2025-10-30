@@ -1939,6 +1939,22 @@ div .opacity-element:not(:last-of-type) {
     height: 34px;
     top: -18px;
   }
+  .service-details .img-container{
+    margin-bottom: 32px;
+  }
+  .bg-gray-light, .inner-card{
+    border-radius: 12px;
+    padding: 12px;
+  }
+  .bg-gray-light{
+    margin-top: 0;
+  }
+  .big-text{
+    font-size: 24px;
+  }
+  .inner-card .img-container{
+    margin-bottom: 48px;
+  }
   /* .main-content.srv-content{
     padding-top: 32px;
   } */
