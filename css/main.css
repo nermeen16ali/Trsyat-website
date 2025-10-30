@@ -1667,6 +1667,9 @@ div .opacity-element:not(:last-of-type) {
   width: 14px;
   height: 14px;
 }
+.section-top + nav{
+  margin-top: 32px;
+}
 @media (min-width: 992px) {
   .navbar .dropdown-menu {
     padding: 9.5px 24px 15.5px;
