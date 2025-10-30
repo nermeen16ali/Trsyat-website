@@ -105,7 +105,7 @@
   background-size: 200% 100%;
   border-radius: 10px;
   width: 0%;
-  box-shadow: 0 0 10px rgba(107, 175, 184, 0.5);
+  /* box-shadow: 0 0 10px rgba(107, 175, 184, 0.5); */
   animation: shimmer 1.5s infinite, loadBar 3s ease-out forwards;
 }
 
@@ -116,10 +116,10 @@
   margin-top: 20px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  background: linear-gradient(90deg, #6bafb8, #8dd4dc, #6bafb8);
+  /* background: linear-gradient(90deg, #6bafb8, #8dd4dc, #6bafb8);
   -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: #6bafb8;
+  -webkit-text-fill-color: transparent; */
+  color: var(--primary-base-color);
 }
 
 /* .loading-text {
