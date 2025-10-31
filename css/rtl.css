@@ -234,10 +234,6 @@
 .btn-base-primary svg {
   margin-inline-start: 5px;
 }
-.navbar .dropdown-menu {
-  right: 50%;
-  transform: translate(50%);
-}
 .hero-section .container {
   max-width: 880px;
 }
