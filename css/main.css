@@ -1774,6 +1774,9 @@ div .opacity-element:not(:last-of-type) {
     border-radius: 6px;
     padding: 24px;
   }
+  .about-hero > img{
+    height: 165px;
+  }
   .about-hero .img-container img{
     width: 100%;
   }
