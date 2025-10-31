@@ -105,7 +105,7 @@
   .about-hero .main-text {
     max-width: 524px;
   }
-  .service-department {
+  .service-department.bg-gray-srv {
     min-height: 290px;
   }
 }
