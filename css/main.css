@@ -1689,6 +1689,9 @@ div .opacity-element:not(:last-of-type) {
 .plans + .service-explain .srv-explain-row{
   margin-top: 60px;
 }
+.whatsapp-btn svg {
+  margin-inline-start: 10px;
+}
 /* .about-shadow-img{
   top: 220px;
   inset-inline-start: -124px;

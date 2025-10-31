@@ -1,4 +1,4 @@
-.preloader {
+/* .preloader {
   position: fixed;
   top: 0;
   left: 0;
@@ -30,8 +30,6 @@
   filter: drop-shadow(0 10px 30px rgba(107, 175, 184, 0.4));
   animation: pulse 2s ease-in-out infinite;
 }
-
-/* Orbiting circles around logo */
 .orbit {
   position: absolute;
   top: 50%;
@@ -87,8 +85,6 @@
   transform: translateX(-50%);
   animation-delay: 1s;
 }
-
-/* Loading bar */
 .loading-bar-container {
   width: 300px;
   height: 4px;
@@ -97,7 +93,7 @@
   margin-top: 60px;
   overflow: hidden;
   position: relative;
-}
+} */
 
 .loading-bar {
   height: 100%;
@@ -108,8 +104,6 @@
   /* box-shadow: 0 0 10px rgba(107, 175, 184, 0.5); */
   animation: shimmer 1.5s infinite, loadBar 3s ease-out forwards;
 }
-
-/* Loading text */
 .loading-text {
   font-size: 18px;
   font-weight: 600;
@@ -306,9 +300,6 @@
 }
 .features-table tr:last-child td:last-child {
   border-bottom-left-radius: 12px;
-}
-.whatsapp-btn svg {
-  margin-inline-start: 10px;
 }
 .service-department.bg-gray-srv {
   max-height: 220px;
