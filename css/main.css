@@ -1733,6 +1733,13 @@ div .opacity-element:not(:last-of-type) {
   .why-img {
     margin-inline-start: 50px;
   }
+  .about-hero .main-text{
+    max-width: 537px;
+  }
+  .about-shadow-img{
+      top: 200px;
+      margin-inline-start: -115px;
+  }
 }
 @media (min-width: 767px) {
   .section-top {
