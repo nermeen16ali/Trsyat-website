@@ -1686,7 +1686,7 @@ div .opacity-element:not(:last-of-type) {
 .section-top + nav {
   margin-top: 32px;
 }
-.plans + .service-explain .srv-explain-row{
+.srv-explain-row{
   margin-top: 60px;
 }
 .whatsapp-btn svg {
@@ -2314,6 +2314,9 @@ div .opacity-element:not(:last-of-type) {
 @media (min-width: 992px) {
   .main-content.srv-content {
     padding-top: 0;
+  }
+  .service-explain .outlined-gray-link {
+    margin-top: 0;
   }
   .features-table td:nth-child(2),
   .features-table td:nth-child(3),
