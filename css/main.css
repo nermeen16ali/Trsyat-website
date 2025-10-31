@@ -1689,6 +1689,10 @@ div .opacity-element:not(:last-of-type) {
 .plans + .service-explain .srv-explain-row{
   margin-top: 60px;
 }
+/* .about-shadow-img{
+  top: 220px;
+  inset-inline-start: -124px;
+} */
 @media (min-width: 992px) {
   .navbar .dropdown-menu {
     padding: 9.5px 24px 15.5px;
@@ -1735,10 +1739,6 @@ div .opacity-element:not(:last-of-type) {
   }
   .about-hero .main-text{
     max-width: 537px;
-  }
-  .about-shadow-img{
-    top: 220px;
-    inset-inline-start: -124px;
   }
   .master-hero-about{
     height: 384px;
@@ -2057,6 +2057,7 @@ div .opacity-element:not(:last-of-type) {
   }
   .about-hero {
     padding-top: 47px;
+    padding-bottom: 137px;
   }
   .benefit-icon svg {
     width: 17px;
