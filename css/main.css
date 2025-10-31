@@ -1946,6 +1946,7 @@ div .opacity-element:not(:last-of-type) {
     gap: 16px;
     font-size: 15px;
     padding: 12px;
+    line-height: 140%;
   }
   .accordion-button::after {
     height: 24px;

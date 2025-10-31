@@ -105,6 +105,9 @@
   .about-hero .main-text {
     max-width: 524px;
   }
+  .service-department {
+    min-height: 290px;
+  }
 }
 @media(min-width: 1281px){
   .big-heading {
