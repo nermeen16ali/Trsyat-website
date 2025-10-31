@@ -102,6 +102,9 @@
   .global-decor {
     right: -250px;
   }
+  .about-hero .main-text {
+    max-width: 524px;
+  }
 }
 @media(min-width: 1281px){
   .big-heading {

@@ -1737,8 +1737,11 @@ div .opacity-element:not(:last-of-type) {
     max-width: 537px;
   }
   .about-shadow-img{
-      top: 200px;
-      margin-inline-start: -115px;
+    top: 220px;
+    inset-inline-start: -124px;
+  }
+  .master-hero-about{
+    height: 384px;
   }
 }
 @media (min-width: 767px) {
