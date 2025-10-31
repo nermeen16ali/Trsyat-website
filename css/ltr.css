@@ -67,7 +67,7 @@
 .play-icon {
   transform: translateX(-50%);
 }
-.section-description{
+.section-description, .colored-7f{
   max-width: 900px;
 }
 @media (max-width: 991px) {
