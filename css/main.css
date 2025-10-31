@@ -2230,6 +2230,9 @@ div .opacity-element:not(:last-of-type) {
     padding-block: 26px;
     margin-block: 12px;
   }
+  .package-text .outlined-gray-link{
+    width: 100%;
+  }
   .slider-img{
     height: 166px;
   }

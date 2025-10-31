@@ -68,7 +68,7 @@
   transform: translateX(-50%);
 }
 .section-description, .colored-7f{
-  max-width: 900px;
+  max-width: 760px;
 }
 @media (max-width: 991px) {
   .hero-section-img {
