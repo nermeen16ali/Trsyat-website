@@ -67,7 +67,7 @@
 .play-icon {
   transform: translateX(-50%);
 }
-.section-description, .colored-7f{
+.section-description, .colored-7f, .grayed-text{
   max-width: 760px;
 }
 @media (max-width: 991px) {
@@ -81,6 +81,9 @@
   .counter-element span {
     font-size: 25px;
     line-height: 21px;
+  }
+  .bg-prim-alt h4 {
+    font-size: 18px;
   }
   .soon-badge {
     font-size: 15px;

@@ -1175,10 +1175,10 @@ footer .row + p {
 .features-table th:nth-child(4) {
   padding-inline-start: 12px;
 }
-.features-table th:first-child {
+/* .features-table th:first-child {
   font-size: 32px;
   color: #1e1e1e;
-}
+} */
 .features-table td > * {
   display: block;
 }
@@ -2229,6 +2229,21 @@ div .opacity-element:not(:last-of-type) {
   .stats-section {
     padding-block: 26px;
     margin-block: 12px;
+  }
+  .packages-details .bg-prim-alt{
+    padding: 12px;
+  }
+  .features-table th{
+    padding-bottom: 16px;
+  }
+  .features-table th:first-child{
+    font-size: 25px;
+  }
+  .big-package .primary-custom-btn {
+    margin-top: 21px;
+  }
+  .bg-prim-alt li{
+    font-size: 12px;
   }
   .package-text .outlined-gray-link{
     width: 100%;
