@@ -2246,6 +2246,9 @@ div .opacity-element:not(:last-of-type) {
   .consulting-services .row > div:not(:last-child) {
     margin-bottom: 60px;
   }
+  .contact-content{
+    padding-bottom: 64px;
+  }
   footer .row .row > div:last-child {
     margin-top: 75px;
   }
