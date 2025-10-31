@@ -1652,9 +1652,6 @@ div .opacity-element:not(:last-of-type) {
   gap: 24px;
   display: flex;
 }
-.slider-img {
-  height: 384px;
-}
 .financial-offer .outlined-gray-link {
   font-size: 16px;
 }
@@ -1780,6 +1777,12 @@ div .opacity-element:not(:last-of-type) {
     border-radius: 6px;
     padding: 24px;
   }
+  .slide-title{
+    font-size: 12px;
+  }
+  .slider-with-bar .slick-track{
+    gap: 10px;
+  }
   .slide-card{
     padding: 14px;
     font-size: 12px;
@@ -1854,7 +1857,7 @@ div .opacity-element:not(:last-of-type) {
   .slider-title {
     font-size: 12px;
     line-height: 14px;
-    padding-top: 4px;
+    padding-top: 10px;
   }
   .progress-bar-container {
     margin-top: 32px;
@@ -2227,6 +2230,9 @@ div .opacity-element:not(:last-of-type) {
     padding-block: 26px;
     margin-block: 12px;
   }
+  .slider-img{
+    height: 166px;
+  }
   .promotion .img-container{
     margin-top: 30px;
   }
@@ -2316,6 +2322,9 @@ div .opacity-element:not(:last-of-type) {
   }
   .features-table td:first-child {
     width: 30%;
+  }
+  .slider-img {
+    height: 384px;
   }
 }
 @media (max-width: 340px) {
