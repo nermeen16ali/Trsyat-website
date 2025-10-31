@@ -1780,6 +1780,16 @@ div .opacity-element:not(:last-of-type) {
     border-radius: 6px;
     padding: 24px;
   }
+  .slide-card{
+    padding: 14px;
+    font-size: 12px;
+  }
+  .slider-container.grayed-bg .slick-list .slick-track{
+    padding-block: 30px;
+  }
+  .slide-item{
+    padding: 0 6px;
+  }
   .about-hero > img{
     height: 165px;
   }
