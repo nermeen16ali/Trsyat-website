@@ -2202,9 +2202,9 @@ div .opacity-element:not(:last-of-type) {
   .service-card p {
     margin-block: 12px !important;
   }
-  .soon-part {
+  /* .soon-part {
     height: 178px;
-  }
+  } */
   .service-card {
     min-height: 380px;
     max-height: 380px;
