@@ -114,6 +114,9 @@
   .service-department.bg-gray-srv {
     min-height: 290px;
   }
+  .packages-details .bg-prim-alt{
+    padding-block: 217px;
+  }
 }
 @media(min-width: 1281px){
   .big-heading {
