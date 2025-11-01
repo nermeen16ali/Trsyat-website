@@ -900,12 +900,12 @@ footer .row + p {
   line-height: 35.2px;
 }
 .footer-upper-part h3 {
-  margin-block: 20px 30px;
+  margin-block: 20px 96px;
   font-size: 32px;
   line-height: 150%;
   letter-spacing: -0.32px;
 }
-.light-link {
+/* .light-link {
   display: block;
   width: fit-content;
   margin-bottom: 96px;
@@ -916,7 +916,7 @@ footer .row + p {
 }
 .light-link svg {
   margin-inline-start: 10px;
-}
+} */
 .play-icon {
   inset-inline-start: 50%;
   cursor: pointer;
@@ -2025,14 +2025,15 @@ div .opacity-element:not(:last-of-type) {
     padding-top: 50px;
   }
   .footer-upper-part h3 {
-    margin-block: 20px;
+    margin-top: 20px;
+    margin-bottom: 56px;
     font-size: 26px;
     line-height: 150%;
     letter-spacing: -0.32px;
   }
-  .light-link {
+  /* .light-link {
     margin-bottom: 56px;
-  }
+  } */
   .socials {
     gap: 18px;
     margin-block: 16px 32px;
