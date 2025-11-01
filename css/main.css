@@ -749,6 +749,7 @@ button {
 }
 .blog-card-img img {
   border-radius: 12px;
+  height: 240px;
 }
 .faq {
   margin-block: 40px 110px;
