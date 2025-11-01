@@ -1102,7 +1102,9 @@ footer .row + p {
   padding: 14px;
   border-radius: 11px;
   min-width: 213px;
-  min-height: 200px;
+}
+#nav-half .package, #nav-yearly .package{
+  min-height: 232.6px;
 }
 .package.package-orange {
   background: #fffcf7;
@@ -1130,6 +1132,10 @@ footer .row + p {
 }
 .packages-cards .package:nth-of-type(4) .primary-custom-btn {
   background-color: #28736e;
+}
+#nav-half .packages-cards .package:nth-of-type(4) .primary-custom-btn,
+#nav-yearly .packages-cards .package:nth-of-type(4) .primary-custom-btn {
+  margin-top: 50px;
 }
 .bg-gred-prim .primary-custom-btn {
   background-color: var(--white-color);
