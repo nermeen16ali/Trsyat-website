@@ -82,6 +82,7 @@ h4 {
 @media (min-width: 1400px) {
   .container {
     max-width: 1200px;
+    padding-inline: 0;
   }
 }
 :focus-visible {
@@ -267,7 +268,7 @@ button {
   padding-block: 8.5px;
   transition: all 0.3s ease;
 }
-.navbar .dropdown-menu li:not(:last-child) {
+.navbar .dropdown-menu li{
   border-bottom: 1px solid #f2f2f2;
 }
 .navbar .dropdown-menu .dropdown-item:hover {
@@ -368,6 +369,7 @@ button {
   padding: 0;
 }
 .navbar-nav .nav-link.active {
+  width: fit-content;
   position: relative;
   font-weight: 500;
   color: var(--primary-base-color);
@@ -384,10 +386,10 @@ button {
 .navbar-nav .nav-link.active::after {
   position: absolute;
   content: " ";
-  bottom: 0;
+  bottom: -4px;
   inset-inline-start: 0;
   height: 2px;
-  width: 24px;
+  width: 100%;
   border-radius: 20px;
   background-color: var(--primary-base-color);
 }
@@ -615,7 +617,7 @@ button {
   line-height: 32.61px;
   color: var(--black-color);
 }
-.soon-part {
+/* .soon-part {
   border: 1px solid #00000012;
   background-color: #f3f5f7;
   border-radius: 12px;
@@ -624,24 +626,24 @@ button {
   display: flex;
   align-items: center;
   justify-content: center;
-  /* margin-top: 24px; */
-}
-.soon-badge {
+} */
+/* .soon-badge {
+  position: absolute;
+  inset-inline-start: 50%;
+  top: 50%;
+  transform: translateX(-50%);
   background: #d893002e;
   color: #9d7701;
   border-radius: 59.09px;
   padding: 6px 15.76px;
   font-size: 23.64px;
-  /* letter-spacing: 19.7px; */
   line-height: 39.39px;
-}
+} */
 .section-top {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  /* gap: 16px; */
-  /* margin-bottom: 48px; */
 }
 .provided-services .row {
   --bs-gutter-y: 20px;
