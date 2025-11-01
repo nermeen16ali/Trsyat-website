@@ -2410,4 +2410,7 @@ div .opacity-element:not(:last-of-type) {
   .gap-16 {
     gap: 12px;
   }
+  .sub-nav-tab .nav-link{
+    min-width: unset;
+  }
 }
