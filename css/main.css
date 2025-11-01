@@ -2291,8 +2291,7 @@ div .opacity-element:not(:last-of-type) {
     margin-block: 12px;
   }
   .discount{
-    margin-inline: auto;
-    width: 85%;
+    width: 100%;
   }
   .packages-details .bg-prim-alt {
     padding: 12px;
