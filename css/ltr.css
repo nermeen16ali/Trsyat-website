@@ -5,12 +5,12 @@
   left: 50%;
   transform: translate(-50%);
 }
-.gray-badge a {
+/* .gray-badge a {
   color: var(--primary-base-color);
 }
 .gray-badge a svg {
   margin-inline-start: 4px;
-}
+} */
 .counter-element small {
   font-size: 10px;
 }
