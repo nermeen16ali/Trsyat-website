@@ -593,6 +593,7 @@ button {
 .provided-services {
   padding-block: 105px;
   background: #f3f5f7;
+  overflow: hidden;
 }
 .provided-services .section-top {
   max-width: 860px;
@@ -824,6 +825,7 @@ button {
   gap: 46px;
   color: var(--white-color);
   margin-block: 110px 120px;
+  overflow: hidden;
 }
 .contact-text .bold-text {
   font-size: 38px;
@@ -1396,13 +1398,6 @@ footer .row + p {
   justify-content: center;
   gap: 24px;
 }
-
-.slide-card:hover {
-  transform: translateY(-5px);
-  /* box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); */
-  border-color: var(--primary-color);
-}
-
 .slide-icon {
   width: 44px;
   height: 44px;
