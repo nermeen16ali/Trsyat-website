@@ -1696,6 +1696,22 @@ div .opacity-element:not(:last-of-type) {
   top: 220px;
   inset-inline-start: -124px;
 } */
+ .discount{
+  padding: 2px 8px;
+    background: #6bafb8bf;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 10px;
+    text-align: center;
+    width: 70%;
+ }
+ .bg-gred-prim .discount{
+  background: #ffffff40;
+ }
+ .package-orange .discount{
+  background: #ff660070;
+ }
 @media (min-width: 992px) {
   .navbar-expand-lg .navbar-nav .dropdown-menu{
     min-width: 900px;
