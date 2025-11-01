@@ -1801,6 +1801,12 @@ div .opacity-element:not(:last-of-type) {
     border-radius: 6px;
     padding: 24px;
   }
+  .tool-card{
+    margin-bottom: 32px;
+  }
+  .tool-card .blog-card-img {
+    margin-bottom: 16px;
+  }
   .register-service > span svg{
     width: 38px;
     height: 38px;
