@@ -1697,10 +1697,10 @@ div .opacity-element:not(:last-of-type) {
   inset-inline-start: -124px;
 } */
 .discount {
-  padding: 4px 8px;
+  padding: 3px 8px;
   background: #6bafb8bf;
   color: #fff;
-  border-radius: 6px;
+  border-radius: 999px;
   font-size: 13px;
   margin-bottom: 10px;
   text-align: center;
