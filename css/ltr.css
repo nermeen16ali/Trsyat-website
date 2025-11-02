@@ -120,6 +120,9 @@
   .packages-details .bg-prim-alt{
     padding-block: 217px;
   }
+  .discount{
+    top: 68px;
+  }
 }
 @media(min-width: 1281px){
   .big-heading {
