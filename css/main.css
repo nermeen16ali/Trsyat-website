@@ -1668,9 +1668,12 @@ div .opacity-element:not(:last-of-type) {
   font-size: 16px;
   box-shadow: none;
 }
+.financial-offer .img-container{
+  text-align: center;
+}
 .financial-offer .img-container img{
   width: 55%;
-  margin-bottom: 32px;
+  /* margin-bottom: 32px; */
 }
 .back_to_top {
   border-radius: 50%;
