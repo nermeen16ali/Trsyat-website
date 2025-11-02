@@ -1102,6 +1102,7 @@ footer .row + p {
   padding: 14px;
   border-radius: 11px;
   min-width: 213px;
+  position: relative;
 }
 
 .package.package-orange {
@@ -1697,33 +1698,40 @@ div .opacity-element:not(:last-of-type) {
   inset-inline-start: -124px;
 } */
 .discount {
-  padding: 3px 8px;
-  background: #6bafb8bf;
+  background: #63a7b0;
   color: #fff;
-  border-radius: 999px;
-  font-size: 13px;
+  border-radius: 50%;
+  font-size: 12px;
   margin-bottom: 10px;
   text-align: center;
-  width: 70%;
+  width: 63px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 54px;
+  inset-inline-end: 15px;
 }
 .bg-gred-prim .discount {
   background: #ffffff40;
 }
 .package-orange .discount {
-  background: #ff6600a1;
+  /* background: #ff6600a1; */
+  background: #ff6600;
 }
 @media (min-width: 992px) {
   .navbar-expand-lg .navbar-nav .dropdown-menu {
     min-width: 900px;
   }
-  #nav-half .packages-cards .package:nth-of-type(4) .primary-custom-btn,
+  /* #nav-half .packages-cards .package:nth-of-type(4) .primary-custom-btn,
   #nav-yearly .packages-cards .package:nth-of-type(4) .primary-custom-btn {
     margin-top: 50px;
   }
   #nav-half .package,
   #nav-yearly .package {
     min-height: 232.6px;
-  }
+  } */
   .navbar-expand-lg .navbar-nav .dropdown-menu > div {
     min-width: 100%;
     display: flex;
@@ -2290,9 +2298,9 @@ div .opacity-element:not(:last-of-type) {
     padding-block: 26px;
     margin-block: 12px;
   }
-  .discount{
+  /* .discount{
     width: 100%;
-  }
+  } */
   .packages-details .bg-prim-alt {
     padding: 12px;
   }
