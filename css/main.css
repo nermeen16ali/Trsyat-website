@@ -896,7 +896,7 @@ footer a {
   transition: color 0.3s ease;
 }
 footer ul li:hover a{
-  color: #eaedf699;
+  color: #ffffffa3;
 }
 footer ul li:not(:last-child) {
   margin-bottom: 16px;
