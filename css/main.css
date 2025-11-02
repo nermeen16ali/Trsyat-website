@@ -2392,14 +2392,12 @@ div .opacity-element:not(:last-of-type) {
   .features-table .table-footer td {
     padding-inline: 2px !important;
     text-align: center;
+    padding-top: 24px;
   }
   .features-table .primary-custom-btn{
     min-width: unset;
     font-size: 12px;
     max-width: 70px;
-  }
-  .features-table .table-footer td {
-    padding-top: 32px;
   }
   .features-table td:first-child{
     padding-inline-start: 8px;
