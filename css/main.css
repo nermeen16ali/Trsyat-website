@@ -1717,7 +1717,7 @@ div .opacity-element:not(:last-of-type) {
 } */
 
 
-
+/* 
 .slider-section {
   position: relative;
   width: 100%;
@@ -1737,7 +1737,7 @@ div .opacity-element:not(:last-of-type) {
   scrollbar-color: var(--primary-base-color) #F5F7F7;
   scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
-}
+} */
 /* Make the slider horizontally scrollable with native scrollbar */
 /* .slider-scroll-wrapper {
   overflow-x: auto;
