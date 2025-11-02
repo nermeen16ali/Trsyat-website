@@ -2384,7 +2384,7 @@ div .opacity-element:not(:last-of-type) {
     font-size: 12px !important;
   }  
   .features-table td{
-    padding: 12px !important;
+    padding: 12px;
   }
   .table-responsive.features-table{
     overflow: hidden;
@@ -2396,6 +2396,13 @@ div .opacity-element:not(:last-of-type) {
   .features-table .primary-custom-btn{
     min-width: unset;
     font-size: 12px;
+    max-width: 70px;
+  }
+  .features-table .table-footer td {
+    padding-top: 32px;
+  }
+  .features-table td:first-child{
+    padding-inline-start: 8px;
   }
   .features-table td h5 {
     font-size: 12px;
