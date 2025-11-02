@@ -622,6 +622,7 @@ button {
 .soon-part{
   overflow: hidden;
 }
+
 /* .soon-part {
   border: 1px solid #00000012;
   background-color: #f3f5f7;
@@ -1711,17 +1712,17 @@ div .opacity-element:not(:last-of-type) {
   background: #63a7b0;
   color: #fff;
   border-radius: 50%;
-  font-size: 12px;
+  font-size: 10px;
   margin-bottom: 10px;
   text-align: center;
-  width: 63px;
+  width: 58px;
   height: 58px;
   display: flex;
   align-items: center;
   justify-content: center;
   position: absolute;
   top: 54px;
-  inset-inline-end: 15px;
+  inset-inline-end: 10px;
 }
 .bg-gred-prim .discount {
   background: #ffffff40;
