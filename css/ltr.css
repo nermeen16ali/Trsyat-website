@@ -70,6 +70,9 @@
 .section-description, .colored-7f, .grayed-text{
   max-width: 760px;
 }
+.navbar .dropdown-menu .dropdown-item{
+  font-size: 12px;
+}
 @media (max-width: 991px) {
   .hero-section-img {
     margin-top: -200px;
