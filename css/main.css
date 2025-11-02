@@ -655,10 +655,17 @@ button {
   margin-inline: auto;
 }
 .partners .slick-slide {
-  min-height: 140px;
-  max-height: 140px;
+  min-height: 98px;
+  max-height: 98px;
   display: flex !important;
   align-items: center;
+}
+.partners .slick-slide img{
+  width: 100px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.partners .slick-slide:hover img {
+  transform: scale(1.15);
 }
 /* .why-section {
   padding-block: 80px;
