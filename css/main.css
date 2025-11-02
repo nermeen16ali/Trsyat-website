@@ -1911,6 +1911,9 @@ div .opacity-element:not(:last-of-type) {
     border-radius: 6px;
     padding: 24px;
   }
+  .partners .slick-slide img{
+    width: 58px;
+  }
   .pricing-srv {
     padding-bottom: 80px;
   }
