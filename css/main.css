@@ -2464,6 +2464,9 @@ div .opacity-element:not(:last-of-type) {
   footer .row .row > div:last-child {
     margin-top: 75px;
   }
+  .slider-img {
+    height: 135px;
+  }
 }
 @media (min-width: 540px) and (max-width: 991px) {
   .slider-absolute {
@@ -2486,6 +2489,9 @@ div .opacity-element:not(:last-of-type) {
   }
   .slider-item {
     flex: 0 0 140px;
+  }
+  .financial-offer .img-container img {
+    width: 132px;
   }
 }
 @media (min-width: 992px) and (max-width: 1280px) {
