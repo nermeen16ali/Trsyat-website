@@ -1717,66 +1717,62 @@ div .opacity-element:not(:last-of-type) {
   overflow: hidden;
   padding: 40px 0;
 }
-
-/* Make the slider horizontally scrollable with native scrollbar */
+.slider-with-scroll{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 60px; 
+  width: max-content; 
+}
 .slider-scroll-wrapper {
   overflow-x: auto;
   overflow-y: hidden;
-  scrollbar-color: #0d6efd #e5e7eb;
+  scrollbar-color: var(--primary-base-color) #F5F7F7;
   scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
 }
-
+/* Make the slider horizontally scrollable with native scrollbar */
+/* .slider-scroll-wrapper {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-color: var(--primary-base-color) #d1d5db;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
 .slider-scroll-wrapper::-webkit-scrollbar {
   height: 8px;
 }
 
 .slider-scroll-wrapper::-webkit-scrollbar-track {
-  background: #e5e7eb;
-  border-radius: 10px;
+  background: #F5F7F7;
+  border-radius: 8px;
+}
+.slider-scroll-wrapper::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 .slider-scroll-wrapper::-webkit-scrollbar-thumb {
-  background: #0d6efd;
-  border-radius: 10px;
+  background: var(--primary-base-color);
+  border-radius: 8px;
   transition: background 0.3s ease;
 }
 
 .slider-scroll-wrapper::-webkit-scrollbar-thumb:hover {
-  background: #0b5ed7;
+  background: var(--primary-color);
 }
 
-/* Horizontal Flex Layout */
 .slider-with-scroll {
   display: flex;
   gap: 20px;
-  padding-bottom: 15px; /* so scrollbar doesn’t overlap */
-  width: max-content; /* ensures scrollbar appears naturally */
-}
+  padding-bottom: 60px; 
+  width: max-content; 
+} */
 
 .slider-item {
-  flex: 0 0 350px; /* adjust card width */
-  background: #fff;
-  border-radius: 16px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-  text-align: center;
-  transition: transform 0.3s ease;
+  flex: 0 0 350px; 
 }
-
-.slider-item:hover {
-  transform: translateY(-5px);
-}
-
-.slider-item img {
-  width: 100%;
-  border-radius: 16px 16px 0 0;
-}
-
-.slider-item h3 {
-  padding: 15px;
-  font-size: 18px;
-}
-
 
 
 .discount {
@@ -2463,6 +2459,9 @@ div .opacity-element:not(:last-of-type) {
     width: 80%;
     margin-inline: auto;
   }
+  .slider-item {
+    flex: 0 0 280px;
+  }
 }
 @media (max-width: 540px) {
   .navbar {
@@ -2473,6 +2472,9 @@ div .opacity-element:not(:last-of-type) {
   }
   .slider-absolute {
     width: 100%;
+  }
+  .slider-item {
+    flex: 0 0 140px;
   }
 }
 @media (min-width: 992px) and (max-width: 1280px) {
