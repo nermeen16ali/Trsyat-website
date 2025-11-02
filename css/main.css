@@ -1708,6 +1708,77 @@ div .opacity-element:not(:last-of-type) {
   top: 220px;
   inset-inline-start: -124px;
 } */
+
+
+
+.slider-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 40px 0;
+}
+
+/* Make the slider horizontally scrollable with native scrollbar */
+.slider-scroll-wrapper {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-color: #0d6efd #e5e7eb;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+.slider-scroll-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.slider-scroll-wrapper::-webkit-scrollbar-track {
+  background: #e5e7eb;
+  border-radius: 10px;
+}
+
+.slider-scroll-wrapper::-webkit-scrollbar-thumb {
+  background: #0d6efd;
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+.slider-scroll-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #0b5ed7;
+}
+
+/* Horizontal Flex Layout */
+.slider-with-scroll {
+  display: flex;
+  gap: 20px;
+  padding-bottom: 15px; /* so scrollbar doesn’t overlap */
+  width: max-content; /* ensures scrollbar appears naturally */
+}
+
+.slider-item {
+  flex: 0 0 350px; /* adjust card width */
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.slider-item:hover {
+  transform: translateY(-5px);
+}
+
+.slider-item img {
+  width: 100%;
+  border-radius: 16px 16px 0 0;
+}
+
+.slider-item h3 {
+  padding: 15px;
+  font-size: 18px;
+}
+
+
+
 .discount {
   background: #63a7b0;
   color: #fff;
@@ -2283,10 +2354,10 @@ div .opacity-element:not(:last-of-type) {
   /* .main-content.srv-content{
     padding-top: 32px;
   } */
-  .features-table td,
+  /* .features-table td,
   .features-table th {
     white-space: nowrap;
-  }
+  } */
   .features-table td span {
     display: none;
   }
@@ -2308,6 +2379,26 @@ div .opacity-element:not(:last-of-type) {
   .stats-section {
     padding-block: 26px;
     margin-block: 12px;
+  }
+  .features-table th{
+    font-size: 12px !important;
+  }  
+  .features-table td{
+    padding: 12px !important;
+  }
+  .table-responsive.features-table{
+    overflow: hidden;
+  }
+  .features-table .table-footer td {
+    padding-inline: 2px !important;
+    text-align: center;
+  }
+  .features-table .primary-custom-btn{
+    min-width: unset;
+    font-size: 12px;
+  }
+  .features-table td h5 {
+    font-size: 12px;
   }
   /* .discount{
     width: 100%;

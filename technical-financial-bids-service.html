@@ -265,7 +265,7 @@
           <p class="grayed-text">رحلتك الذكية في عالم المناقصات</p>
         </div>
         <!-- Second Slider Section - With Progress Bar -->
-        <div class="slider-section">
+        <!-- <div class="slider-section">
           <div class="slider-container">
             <div class="slider-with-bar">
               <div class="slider-item">
@@ -293,16 +293,30 @@
                 </div>
               </div>
             </div>
-
-            <!-- Progress Bar -->
             <div class="progress-bar-container">
               <div class="progress-bar">
                 <div class="progress-bar-fill"></div>
               </div>
             </div>
           </div>
-        </div>
+        </div> -->
       </section>
+<!-- Slider Section -->
+<div class="slider-section">
+  <div class="slider-scroll-wrapper">
+    <div class="slider-with-scroll">
+      <div class="slider-item"><img src="images/big-slider-iframe.svg" alt=""><h3>تحليل العروض المقدمة</h3></div>
+      <div class="slider-item"><img src="images/big-slider-iframe.svg" alt=""><h3>تجميع المناقصات الرسمية</h3></div>
+      <div class="slider-item"><img src="images/big-slider-iframe.svg" alt=""><h3>تقييم الأداء والمخاطر</h3></div>
+      <div class="slider-item"><img src="images/big-slider-iframe.svg" alt=""><h3>إدارة المهام</h3></div>
+      <div class="slider-item"><img src="images/big-slider-iframe.svg" alt=""><h3>إعداد التقارير</h3></div>
+      <div class="slider-item"><img src="images/big-slider-iframe.svg" alt=""><h3>مراجعة المناقصات</h3></div>
+    </div>
+  </div>
+</div>
+
+      
+      
       <section class="py-40">
         <div class="section-top text-center container gap-10 mb-48">
           <h4 class="sub-heading">المحتوى</h4>
@@ -1218,119 +1232,148 @@
           ],
         });
         // Second Slider - With Progress Bar, Autoplay
-        const $sliderWithBar = $(".slider-with-bar");
-        const $progressBarFill = $(".progress-bar-fill");
-        const $progressBar = $(".progress-bar");
+        // const $sliderWithBar = $(".slider-with-bar");
+        // const $progressBarFill = $(".progress-bar-fill");
+        // const $progressBar = $(".progress-bar");
 
-        $sliderWithBar.slick({
-          rtl: true,
-          slidesToShow: 3.5,
-          slidesToScroll: 1,
-          autoplay: true,
-          autoplaySpeed: 3000,
-          arrows: false,
-          dots: false,
-          infinite: true,
-          speed: 600,
-          cssEase: "ease-in-out",
-          pauseOnHover: false,
-          responsive: [
-            {
-              breakpoint: 1024,
-              settings: {
-                slidesToShow: 3,
-                slidesToScroll: 1,
-              },
-            },
-            {
-              breakpoint: 768,
-              settings: {
-                slidesToShow: 2.2,
-                slidesToScroll: 1,
-              },
-            },
-          ],
-        });
+        // $sliderWithBar.slick({
+        //   rtl: true,
+        //   slidesToShow: 3.5,
+        //   slidesToScroll: 1,
+        //   autoplay: true,
+        //   autoplaySpeed: 3000,
+        //   arrows: false,
+        //   dots: false,
+        //   infinite: true,
+        //   speed: 600,
+        //   cssEase: "ease-in-out",
+        //   pauseOnHover: false,
+        //   responsive: [
+        //     {
+        //       breakpoint: 1024,
+        //       settings: {
+        //         slidesToShow: 3,
+        //         slidesToScroll: 1,
+        //       },
+        //     },
+        //     {
+        //       breakpoint: 768,
+        //       settings: {
+        //         slidesToShow: 2.2,
+        //         slidesToScroll: 1,
+        //       },
+        //     },
+        //   ],
+        // });
 
-        // Update progress bar
-        function updateProgressBar() {
-          const slideCount = $sliderWithBar.slick("getSlick").slideCount;
-          const currentSlide = $sliderWithBar.slick("slickCurrentSlide");
-          const progress = ((currentSlide + 1) / slideCount) * 100;
-          $progressBarFill.css("width", progress + "%");
-        }
+        // // Update progress bar
+        // function updateProgressBar() {
+        //   const slideCount = $sliderWithBar.slick("getSlick").slideCount;
+        //   const currentSlide = $sliderWithBar.slick("slickCurrentSlide");
+        //   const progress = ((currentSlide + 1) / slideCount) * 100;
+        //   $progressBarFill.css("width", progress + "%");
+        // }
 
-        // Initialize progress bar
-        updateProgressBar();
+        // // Initialize progress bar
+        // updateProgressBar();
 
-        // Update progress on slide change
-        $sliderWithBar.on("afterChange", function (event, slick, currentSlide) {
-          updateProgressBar();
-        });
+        // // Update progress on slide change
+        // $sliderWithBar.on("afterChange", function (event, slick, currentSlide) {
+        //   updateProgressBar();
+        // });
 
-        // Click on progress bar to navigate
-        $progressBar.on("click", function (e) {
-          const progressBarWidth = $(this).width();
-          const clickPosition = e.offsetX;
-          const slideCount = $sliderWithBar.slick("getSlick").slideCount;
-          const targetSlide = Math.floor(
-            (clickPosition / progressBarWidth) * slideCount
-          );
+        // // Click on progress bar to navigate
+        // $progressBar.on("click", function (e) {
+        //   const progressBarWidth = $(this).width();
+        //   const clickPosition = e.offsetX;
+        //   const slideCount = $sliderWithBar.slick("getSlick").slideCount;
+        //   const targetSlide = Math.floor(
+        //     (clickPosition / progressBarWidth) * slideCount
+        //   );
 
-          $sliderWithBar.slick("slickGoTo", targetSlide);
-        });
+        //   $sliderWithBar.slick("slickGoTo", targetSlide);
+        // });
 
-        // Drag progress bar handle
-        let isDragging = false;
+        // // Drag progress bar handle
+        // let isDragging = false;
 
-        $progressBar.on("mousedown touchstart", function (e) {
-          isDragging = true;
-          updateSlideFromProgressBar(e);
-        });
+        // $progressBar.on("mousedown touchstart", function (e) {
+        //   isDragging = true;
+        //   updateSlideFromProgressBar(e);
+        // });
 
-        $(document).on("mousemove touchmove", function (e) {
-          if (isDragging) {
-            updateSlideFromProgressBar(e);
-          }
-        });
+        // $(document).on("mousemove touchmove", function (e) {
+        //   if (isDragging) {
+        //     updateSlideFromProgressBar(e);
+        //   }
+        // });
 
-        $(document).on("mouseup touchend", function () {
-          isDragging = false;
-        });
+        // $(document).on("mouseup touchend", function () {
+        //   isDragging = false;
+        // });
 
-        function updateSlideFromProgressBar(e) {
-          const progressBarWidth = $progressBar.width();
-          const progressBarOffset = $progressBar.offset().left;
+        // function updateSlideFromProgressBar(e) {
+        //   const progressBarWidth = $progressBar.width();
+        //   const progressBarOffset = $progressBar.offset().left;
 
-          let clickPosition;
-          if (e.type === "touchmove" || e.type === "touchstart") {
-            clickPosition =
-              e.originalEvent.touches[0].pageX - progressBarOffset;
-          } else {
-            clickPosition = e.pageX - progressBarOffset;
-          }
+        //   let clickPosition;
+        //   if (e.type === "touchmove" || e.type === "touchstart") {
+        //     clickPosition =
+        //       e.originalEvent.touches[0].pageX - progressBarOffset;
+        //   } else {
+        //     clickPosition = e.pageX - progressBarOffset;
+        //   }
 
-          clickPosition = Math.max(
-            0,
-            Math.min(clickPosition, progressBarWidth)
-          );
+        //   clickPosition = Math.max(
+        //     0,
+        //     Math.min(clickPosition, progressBarWidth)
+        //   );
 
-          const slideCount = $sliderWithBar.slick("getSlick").slideCount;
-          const targetSlide = Math.floor(
-            (clickPosition / progressBarWidth) * slideCount
-          );
+        //   const slideCount = $sliderWithBar.slick("getSlick").slideCount;
+        //   const targetSlide = Math.floor(
+        //     (clickPosition / progressBarWidth) * slideCount
+        //   );
 
-          $sliderWithBar.slick("slickGoTo", targetSlide);
-        }
+        //   $sliderWithBar.slick("slickGoTo", targetSlide);
+        // }
 
-        // Pause autoplay when dragging
-        $progressBar.on("mousedown touchstart", function () {
-          $sliderWithBar.slick("slickPause");
-        });
+        // // Pause autoplay when dragging
+        // $progressBar.on("mousedown touchstart", function () {
+        //   $sliderWithBar.slick("slickPause");
+        // });
 
-        $(document).on("mouseup touchend", function () {
-          $sliderWithBar.slick("slickPlay");
-        });
+        // $(document).on("mouseup touchend", function () {
+        //   $sliderWithBar.slick("slickPlay");
+        // });
+        const $scrollWrapper = $(".slider-scroll-wrapper");
+let autoScrollActive = true;
+let scrollSpeed = 1; // adjust speed
+
+function autoScroll() {
+  if (!autoScrollActive) return;
+  const maxScroll = $scrollWrapper[0].scrollWidth - $scrollWrapper.outerWidth();
+  const currentScroll = $scrollWrapper.scrollLeft();
+
+  if (currentScroll >= maxScroll) {
+    $scrollWrapper.scrollLeft(0); // loop to start
+  } else {
+    $scrollWrapper.scrollLeft(currentScroll + scrollSpeed);
+  }
+  requestAnimationFrame(autoScroll);
+}
+
+// Start auto scroll
+autoScroll();
+
+// Pause auto scroll on user interaction
+$scrollWrapper.on("mousedown touchstart", () => (autoScrollActive = false));
+$scrollWrapper.on("mouseup touchend", () => {
+  autoScrollActive = true;
+  requestAnimationFrame(autoScroll);
+});
+
+
+
       });
     </script>
   </body>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Scrolling Slider</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 50px;
+            color: #1f2937;
+            font-size: 32px;
+        }
+
+        .slider-section {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            padding: 40px 0;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+        }
+
+        .slider-scroll-wrapper {
+            overflow-x: auto;
+            overflow-y: hidden;
+            scrollbar-color: #0d6efd #e5e7eb;
+            scrollbar-width: thin;
+            -webkit-overflow-scrolling: touch;
+            cursor: grab;
+            scroll-behavior: smooth;
+        }
+
+        .slider-scroll-wrapper:active {
+            cursor: grabbing;
+        }
+
+        .slider-scroll-wrapper::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        .slider-scroll-wrapper::-webkit-scrollbar-track {
+            background: #e5e7eb;
+            border-radius: 10px;
+        }
+
+        .slider-scroll-wrapper::-webkit-scrollbar-thumb {
+            background: #0d6efd;
+            border-radius: 10px;
+            transition: background 0.3s ease;
+        }
+
+        .slider-scroll-wrapper::-webkit-scrollbar-thumb:hover {
+            background: #0b5ed7;
+        }
+
+        .slider-with-scroll {
+            display: flex;
+            gap: 20px;
+            padding: 0 20px 15px 20px;
+            width: max-content;
+        }
+
+        .slider-item {
+            flex: 0 0 320px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: all 0.3s ease;
+            padding: 40px 20px 30px;
+            border: 1px solid #f0f0f0;
+        }
+
+        .slider-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+            border-color: #0d6efd;
+        }
+
+        .slider-item-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 60px;
+            height: 80px;
+            background: linear-gradient(135deg, #0d6efd15, #0d6efd25);
+            border-radius: 12px;
+        }
+
+        .slider-item h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1f2937;
+            direction: rtl;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>منصة الاستثمار الآلية</h1>
+        
+        <div class="slider-section">
+            <div class="slider-scroll-wrapper" id="scrollWrapper">
+                <div class="slider-with-scroll" id="sliderContent">
+                    <div class="slider-item">
+                        <div class="slider-item-icon">📊</div>
+                        <h3>تحليل العروض المقدمة</h3>
+                    </div>
+                    <div class="slider-item">
+                        <div class="slider-item-icon">📋</div>
+                        <h3>تجميع المناقصات الرسمية</h3>
+                    </div>
+                    <div class="slider-item">
+                        <div class="slider-item-icon">📈</div>
+                        <h3>تقييم الأداء والمخاطر</h3>
+                    </div>
+                    <div class="slider-item">
+                        <div class="slider-item-icon">✅</div>
+                        <h3>إدارة المهام</h3>
+                    </div>
+                    <div class="slider-item">
+                        <div class="slider-item-icon">📑</div>
+                        <h3>إعداد التقارير</h3>
+                    </div>
+                    <div class="slider-item">
+                        <div class="slider-item-icon">🔍</div>
+                        <h3>مراجعة المناقصات</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const scrollWrapper = document.getElementById('scrollWrapper');
+
+        let autoScrollActive = true;
+        let scrollSpeed = 0.8;
+        let animationFrameId = null;
+
+        function autoScroll() {
+            if (!autoScrollActive) return;
+
+            const maxScroll = scrollWrapper.scrollWidth - scrollWrapper.clientWidth;
+            const currentScroll = scrollWrapper.scrollLeft;
+
+            if (currentScroll >= maxScroll) {
+                scrollWrapper.scrollLeft = 0;
+            } else {
+                scrollWrapper.scrollLeft = currentScroll + scrollSpeed;
+            }
+
+            animationFrameId = requestAnimationFrame(autoScroll);
+        }
+
+        animationFrameId = requestAnimationFrame(autoScroll);
+    </script>
+</body>
+</html>
