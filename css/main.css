@@ -1911,10 +1911,10 @@ div .opacity-element:not(:last-of-type) {
     border-radius: 6px;
     padding: 24px;
   }
-  .navbar-toggler:not(.collapsed) .burger-icon{
+  .navbar-toggler[aria-expanded="true"] .burger-icon{
     display: none;
   }
-  .navbar-toggler.collapsed .close-icon{
+  .navbar-toggler[aria-expanded="false"] .close-icon{
     display: none;
   }
   .partners .slick-slide img{

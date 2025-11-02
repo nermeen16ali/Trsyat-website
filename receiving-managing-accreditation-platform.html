@@ -28,54 +28,60 @@
           ><img src="images/trsyat-logo.svg" alt="Trsyat"
         /></a>
         <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span>
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="20"
-              height="20"
-              viewBox="0 0 20 20"
-              fill="none"
-            >
-              <path d="M2.5 5.83331H17.5H2.5Z" fill="black" />
-              <path
-                d="M2.5 5.83331H17.5"
-                stroke="black"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-              <path
-                d="M2.5 10H17.5"
-                stroke="black"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-              <path
-                d="M2.5 14.1667H17.5"
-                stroke="black"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-            </svg>
-          </span>
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span>
+          <svg class="burger-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 20 20"
+            fill="none"
+          >
+            <path d="M2.5 5.83331H17.5H2.5Z" fill="black" />
+            <path
+              d="M2.5 5.83331H17.5"
+              stroke="black"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+            <path
+              d="M2.5 10H17.5"
+              stroke="black"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+            <path
+              d="M2.5 14.1667H17.5"
+              stroke="black"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+          </svg>
+          <svg class="close-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M5.33333 15.8333L4.16667 14.6666L8.83333 9.99996L4.16667 5.33329L5.33333 4.16663L10 8.83329L14.6667 4.16663L15.8333 5.33329L11.1667 9.99996L15.8333 14.6666L14.6667 15.8333L10 11.1666L5.33333 15.8333Z" fill="black"></path>
+          </svg>
+        </span>
         </button>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <ul class="navbar-nav mx-auto">
             <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="index.html"
+              <a class="nav-link active" aria-current="page" href="index.html"
                 >الرئيسية</a
               >
             </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">من نحن</a>
+            </li>
             <li class="nav-item dropdown">
               <a
-                class="nav-link dropdown-toggle active"
+                class="nav-link dropdown-toggle"
                 href="#"
                 role="button"
                 data-bs-toggle="dropdown"
@@ -100,36 +106,60 @@
                 </svg>
               </a>
               <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="one-time-services.html">خدمات تُقدَّم لمرة واحدة</a></li>
-                <li><a class="dropdown-item" href="pricing-service.html"> خدمة تسعير أو تسجيل كمورد</a></li>
-                <li>
-                  <a class="dropdown-item" href="technical-financial-bids-service.html">خدمه العروض الفنية والمالية </a>
-                </li>
-                <li>
-                  <a class="dropdown-item" href="Consulting-service.html">خدمه الاستشارات قبل شراء الكراسة</a>
-                </li>
-                <li>
-                  <a class="dropdown-item" href="notification-service.html">خدمة الإشعارات للمناقصات الحكومية</a>
-                </li>
-                <li>
-                  <a class="dropdown-item" href="nominating-suitable-tenders.html">ترشيح المناقصات المناسبة</a>
-                </li>
-                <li>
-                  <a class="dropdown-item" href="receiving-managing-accreditation-platform.html">⁠استلام وإدارة منصة اعتماد</a>
-                </li>
-                <li>
-                  <a class="dropdown-item" href="view-previous-award-prices-similar-tenders">الاطلاع على اسعار الترسيات السابقة للمناقصات المشابهة</a>
-                </li>
+                <div>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="technical-financial-bids-service.html"
+                      >اعداد العروض الفنية والمالية
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="notification-service.html"
+                      >خدمة الإشعارات للمناقصات الحكومية</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="Consulting-service.html"
+                      >خدمه الاستشارات قبل شراء الكراسة</a
+                    >
+                  </li>
+                </div>
+                <div>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="receiving-managing-accreditation-platform.html"
+                      >⁠استلام وإدارة منصة اعتماد</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="competitor-prices-names.html"
+                      >الاطلاع على اسعار المناقصات السابقة</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="pricing-service.html">
+                      خدمة تسعير أو تسجيل كمورد</a
+                    >
+                  </li>
+                </div>
+                <div>
+                  <li>
+                    <a class="dropdown-item" href="one-time-services.html"
+                      >خدمات تُقدَّم لمرة واحدة</a
+                    >
+                  </li>
+                </div>
               </ul>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="suitable-plans.html">الباقات و الأسعار</a>
+              <a class="nav-link" href="suitable-plans.html"
+                >الباقات و الأسعار</a
+              >
             </li>
             <li class="nav-item">
               <a class="nav-link" href="blog-details.html">المقالات</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="about.html">حول</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="contact-us.html">اتصل بنا</a>
