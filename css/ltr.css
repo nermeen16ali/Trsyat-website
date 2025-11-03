@@ -73,6 +73,10 @@
 .navbar .dropdown-menu .dropdown-item{
   font-size: 12px;
 }
+.soon-badge {
+  inset-inline-start: 50%;
+  letter-spacing: 0;
+}
 @media (max-width: 991px) {
   .hero-section h1 {
     font-size: 30px;

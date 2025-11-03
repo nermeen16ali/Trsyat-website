@@ -119,8 +119,15 @@
       drop-shadow(0 0 40px rgba(107, 175, 184, 0.5));
   }
 } */
+.soon-badge {
+  inset-inline-end: 50%;
+  font-size: 23.64px;
+}
 .btn-base-primary svg {
   margin-inline-start: 5px;
+}
+.hero-section {
+  padding-top: 14px;
 }
 .hero-section .container {
   max-width: 880px;
