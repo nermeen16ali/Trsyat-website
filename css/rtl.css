@@ -180,6 +180,13 @@
 .service-department.bg-gray-srv {
   max-height: 220px;
 }
+.package-price {
+  padding-inline-end: 35px;
+}
+.features-table th:nth-child(3),
+.features-table th:nth-child(4) {
+  padding-inline-start: 12px;
+}
 @media(max-width: 991px){
   .hero-section .container {
     max-width: 655px;

@@ -77,6 +77,15 @@
   inset-inline-start: 50%;
   letter-spacing: 0;
 }
+.features-table th:nth-child(3) {
+  padding-inline-start: 24px;
+}
+.features-table th:nth-child(4) {
+  padding-inline-start: 68px;
+}
+.big-package .primary-custom-btn {
+  margin-top: 51px;
+}
 @media (max-width: 991px) {
   .hero-section h1 {
     font-size: 30px;
@@ -89,16 +98,9 @@
   .bg-prim-alt h4 {
     font-size: 18px;
   }
-  /* .soon-badge {
-    font-size: 15px;
-  } */
   .grayed-box .outlined-gray-link{
     font-size: 14px;
   }
-  /* .big-heading {
-    font-size: 34px;
-    line-height: 47px;
-  } */
   .global-decor {
     left: -50px;
   }
@@ -118,6 +120,9 @@
   }
   .discount{
     top: 68px;
+  }
+  .features-table th, .big-package h5{
+    font-size: 14px;
   }
 }
 @media(min-width: 1281px){
