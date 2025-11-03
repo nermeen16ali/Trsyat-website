@@ -729,13 +729,13 @@ button {
 .blog-card-body .grayed-text {
   line-height: 30px;
 }
-/* .blog-card-img {
+.blog-card .blog-card-img {
   padding: 4px;
   background-color: rgba(255, 255, 255, 0);
   box-shadow: 0px 0px 0px 1px #e9ebf1;
   border-radius: 12px;
   text-align: center;
-} */
+}
 .blog-title {
   font-size: 22.13px;
   letter-spacing: -0.47px;
