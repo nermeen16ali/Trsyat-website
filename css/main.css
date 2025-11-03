@@ -935,10 +935,10 @@ footer .row + p {
 .light-link svg {
   margin-inline-start: 10px;
 } */
-/* .play-icon {
+.play-icon {
   inset-inline-start: 50%;
   cursor: pointer;
-} */
+}
 /* .register-service {
   padding-block: 80px;
 }
@@ -2391,6 +2391,9 @@ div .opacity-element:not(:last-of-type) {
   .stats-section {
     padding-block: 26px;
     margin-block: 12px;
+  }
+  .video-box{
+    height: 320px;
   }
   .hero-section-img {
     margin-top: -80px;
