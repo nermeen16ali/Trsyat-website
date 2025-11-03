@@ -86,6 +86,9 @@
 .big-package .primary-custom-btn {
   margin-top: 51px;
 }
+.tool-card .blog-card-img img {
+  margin-inline-start: -40px;
+}
 @media (max-width: 991px) {
   .hero-section h1 {
     font-size: 30px;
