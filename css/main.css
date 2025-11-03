@@ -608,8 +608,8 @@ button {
   border-radius: 25.09px;
   background-color: var(--white-color);
   border: 1px solid #f2f2f2;
-  min-height: 427px;
-  max-height: 427px;
+  min-height: 400px;
+  max-height: 400px;
 }
 .service-card h3 {
   font-size: 24px;
@@ -641,6 +641,7 @@ button {
   padding: 5px 15.76px;
   font-size: 18px;
   line-height: 39.39px;
+  white-space: nowrap;
 }
 .section-top {
   display: flex;
@@ -1866,7 +1867,7 @@ div .opacity-element:not(:last-of-type) {
     height: 100%;
   }
   .col-lg-6 .service-card {
-    min-height: 449px;
+    min-height: 430px;
   }
   .col-lg-6 .soon-part {
     height: 244px;
