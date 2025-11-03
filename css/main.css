@@ -661,10 +661,14 @@ button {
   max-height: 98px;
   display: flex !important;
   align-items: center;
+  justify-content: center;
 }
 .partners .slick-slide img{
-  width: 100px;
+  width: 90px;
   transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.partners .slick-slide img.diwidth{
+  width: 100px;
 }
 .partners .slick-slide:hover img {
   transform: scale(1.15);
